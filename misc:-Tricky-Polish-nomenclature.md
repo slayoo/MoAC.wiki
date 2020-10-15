@@ -30,6 +30,8 @@
   * parametrisation = parametryzacja
   * particle-based (model, microphysics, ...)
   * Pitot tube
+## R
+  * radiative transfer
 ## S
   * scavenging
   * sink term
