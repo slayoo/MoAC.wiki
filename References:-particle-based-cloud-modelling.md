@@ -16,11 +16,16 @@
 - [Andrejczuk et al. 2008 (J. Geophys. Res. (113))](http://dx.doi.org/10.1029/2007JD009445) 
 
 ### 2D warm particle-based cloud simulations (condensation + coalescence)
-- [Shima et al. 2009 (QJRMS 135)](http://doi.org/10.1002/qj.441) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=12021494517260972750)
-- [Riechelmann et al. 2012](http://doi.org/10.1088/1367-2630/14/6/065008)
-- [Andrejczuk et al. 2014](https://doi.org/10.1016/j.atmosres.2014.01.006)
-- [Arabas et al. 2015](http://dx.doi.org/10.5194/gmd-8-1677-2015)
-- [Jaruga et al. 2018](http://doi.org/10.5194/gmd-11-3623-2018)
+- [Shima et al. 2009 (QJRMS 135)](http://doi.org/10.1002/qj.441) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=12021494517260972750)    
+  "_The super‐droplet method for the numerical simulation of clouds and precipitation: a particle‐based and probabilistic microphysics model coupled with a non‐hydrostatic model_"
+- [Riechelmann et al. 2012](http://doi.org/10.1088/1367-2630/14/6/065008)    
+  "_A new method for large-eddy simulations of clouds with Lagrangian droplets including the effects of turbulent collision_"
+- [Andrejczuk et al. 2014](https://doi.org/10.1016/j.atmosres.2014.01.006)    
+  "_Numerical simulations of stratocumulus cloud response to aerosol perturbation_"
+- [Arabas et al. 2015](http://dx.doi.org/10.5194/gmd-8-1677-2015)    
+  "_libcloudph++ 1.0: a single-moment bulk, double-moment bulk, and particle-based warm-rain microphysics library in C++_"
+- [Jaruga et al. 2018](http://doi.org/10.5194/gmd-11-3623-2018)    
+  "_libcloudph++ 2.0: aqueous-phase chemistry extension of the particle-based cloud microphysics scheme_"
 
 ### 3D warm particle-based cloud simulations
 - [Andrejczuk et al. 2010 (J. Geophys. Res.)](https://doi.org/10.1029/2010JD014248)
