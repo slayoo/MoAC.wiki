@@ -65,7 +65,7 @@
   "_Radially symmetric phase growth controlled by diffusion_"
 - [Anderson & Gustafson 1951](https://apps.dtic.mil/docs/citations/ADA374155)     
   "_Operation Greenhouse: Scientific Director’s Report, Annex 4.1, Cloud Studies_"
-- [Gunn, W Hitschfeld 1951 (J. Meteor. 8)](https://doi.org/10.1175/1520-0469(1951)008%3C0007:ALIOTC%3E2.0.CO;2)       
+- [Gunn & Hitschfeld 1951 (J. Meteor. 8)](https://doi.org/10.1175/1520-0469(1951)008%3C0007:ALIOTC%3E2.0.CO;2)       
   "_A laboratory investigation of the coalescence between large and small water-drops_"
 - [Ludlam 1951 (QJRMS 77)](https://doi.org/10.1002/qj.49707733306)   
   "_The production of showers by the coalescence of cloud droplets_"
