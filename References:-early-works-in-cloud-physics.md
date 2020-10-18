@@ -97,3 +97,5 @@
   "_On a Special Aspect of the Condensation Processand its Importance in the Treatment of Cloud Particle Growth_"
 - [Twomey 1959 (Pure Appl. Geophys.)](http://doi.org/10.1007/BF01993560)   
   "_The nuclei of natural cloud formation part II: The supersaturation in natural clouds and the variation of cloud droplet concentration_"
+- [Welander 1959 (Tellus 11)](https://doi.org/10.3402/tellusa.v11i2.9299)   
+  "_A theoretical power-law for the size distribution of small particles falling through the atmosphere_" 
