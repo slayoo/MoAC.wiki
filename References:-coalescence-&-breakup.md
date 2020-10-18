@@ -14,7 +14,8 @@
 
 ### Smoluchowski equation:
 - [Smoluchowski 1916a (Phys. Z. 17(22))](https://jbc.bj.uj.edu.pl/dlibra/publication/411756/edition/387534/content) 
-- [Smoluchowski 1916b (Phys. Z. 17(23))](https://jbc.bj.uj.edu.pl/dlibra/publication/411755/edition/387533/content?)
+- [Smoluchowski 1916b (Phys. Z. 17(23))](https://jbc.bj.uj.edu.pl/dlibra/publication/411755/edition/387533/content)
+- [Chandrasekhar 1943 (Rev. Mod. Phys. 15)](https://doi.org/10.1103/RevModPhys.15.1)
 - Golovin 1963 (Bull. Acad. Sci. SSSR Geophys. Ser.)
 - [Long 1974 (J. Atmos. Sci.)](http://doi.org/10.1175/1520-0469%281974%29031<1040%3ASTTDCE>2.0.CO%3B2)
 - [Scott 1968 (J. Atmos. Sci. 25)](http://doi.org/10.1175/1520-0469%281968%29025<0054%3AASOCDC>2.0.CO%3B2)
