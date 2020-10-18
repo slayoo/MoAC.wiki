@@ -49,7 +49,7 @@
 - [Unterstrasser & Sölch 2014](http://doi.org/10.5194/gmd-7-695-2014)
 - [Unterstrasser 2014](https://doi.org/10.1002/2013JD021418)    
 - [Unterstrasser 2016 (Atmos. Chem. Phys.)](http://doi.org/10.5194/acp-16-2059-2016)    
-  "_Properties of young contrails – a parametrisation based on large-eddy simulations _"
+  "_Properties of young contrails – a parametrisation based on large-eddy simulations_"
 - [Brdar & Seifert 2018](https://doi.org/10.1002/2017MS001167)    
   "_McSnow: A Monte‐Carlo Particle Model for Riming and Aggregation of Ice Particles in a Multidimensional Microphysical Phase Space_"
 - [Shima et al. 2020 (Geosci. Model Dev.)](https://doi.org/10.5194/gmd-13-4107-2020)   
