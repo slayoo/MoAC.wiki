@@ -6,11 +6,11 @@
 
 - [Hatch & and Choate 1929 (J. Franklin Inst. 207)](https://doi.org/10.1016/S0016-0032(29)91451-4)    
   "_Statistical description of the size properties of non uniform particulate substances_"    
-  ``Recent investigations by Drinker (1925) and by Loveland and Trivelli (1927), however, 
+  > Recent investigations by Drinker (1925) and by Loveland and Trivelli (1927), however, 
     have shown that the asymmetrical or "skewed" frequency curves of non-uniform particulate 
     materials can, in general, be transformed into symmetrical curves following the ordinary 
     "law of chance," or normal probability curve, when the logarithms of the sizes are substituted 
-    for the sizes themselves."
+    for the sizes themselves.`
 
 ### 2020-ties:
 - [Taleb 2020 (arXiv)](https://arxiv.org/pdf/2001.10488.pdf)   
