@@ -2,3 +2,4 @@
 - MetPy: https://unidata.github.io/MetPy/
 - pyrcel: https://pyrcel.readthedocs.io/
 - py-cloud-parcel-model: https://github.com/emmasimp/py-cloud-parcel-model
+- PyBox: https://github.com/loftytopping/PyBox
