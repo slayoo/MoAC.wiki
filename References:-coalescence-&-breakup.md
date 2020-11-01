@@ -52,7 +52,7 @@
   "Condensation and activation in sectional cloud microphysical models"   
   _The use of a fixed grid allows for an easy implementation of collision processes, which is not
 possible for a moving grid (Lagrangian) approach._
-- Jacobson 2005   
+- [Jacobson 2005](https://doi.org/10.1017/CBO9781139165389.014)      
   "Fundamentals of Atmospheric Modeling"   
   "Because of the problems described, the full-moving structure is not used in three-dimensional models"
 
