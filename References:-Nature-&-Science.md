@@ -60,16 +60,27 @@
 - [Stevens & Feingold 2009 (Nature 461)](http://doi.org/10.1038/nature08281)
 
 ### 2010-s
-- [Bodenschatz et al. 2010 (Science 327)](http://doi.org/10.1126/science.1185138)
+- [Bodenschatz et al. 2010 (Science 327)](http://doi.org/10.1126/science.1185138)   
+  "_Can We Understand Clouds Without Turbulence?_"
 - [Stevens & Boucher 2012 (Nature 490)](https://doi.org/10.1038/490040a)    
   "_The aerosol effect_"
-- [Cziczo et al. 2013 (Science 340)](https://doi.org/10.1126/science.1234145)
-- [Koren et al. (Science 344)](https://doi.org/10.1126/science.1252595)
-- [Gramling 2015](http://doi.org/10.1126/science.aac8874)
-- [Dunne et al. 2016 (Science 345)](https://doi.org/10.1126/science.aaf2649)
-- [Ruehl et al. 2016 (Science 351)](https://doi.org/10.1126/science.aad4889)
-- [Malavelle et al. 2017 (Nature 546)](https://doi.org/10.1038/nature22974)
-- [Ovadnevaite et al. 2017 (Nature 546)](https://doi.org/10.1038/nature22806)
-- [Lohmann & Gasparini 2017 (Science 357)](https://doi.org/10.1126/science.aan3325)
-- [Yuter et al. 2018 (Science 361)](https://doi.org/10.1126/science.aar5836)
-- [Rosenfeld et al. 2019 (Science 363)](http://doi.org/10.1126/science.aav0566)
+- [Cziczo et al. 2013 (Science 340)](https://doi.org/10.1126/science.1234145)    
+  "_Clarifying the Dominant Sources and Mechanisms of Cirrus Cloud Formation_"
+- [Koren et al. (Science 344)](https://doi.org/10.1126/science.1252595)   
+  "_From aerosol-limited to invigoration of warm convective clouds_"
+- [Gramling 2015](http://doi.org/10.1126/science.aac8874)    
+  "_Tiny sea creatures are making clouds over the Southern Ocean_"
+- [Dunne et al. 2016 (Science 345)](https://doi.org/10.1126/science.aaf2649)   
+  "_Global atmospheric particle formation from CERN CLOUD measurements_"
+- [Ruehl et al. 2016 (Science 351)](https://doi.org/10.1126/science.aad4889)    
+  "_An interfacial mechanism for cloud droplet formation on organic aerosols_"
+- [Malavelle et al. 2017 (Nature 546)](https://doi.org/10.1038/nature22974)    
+  "_Strong constraints on aerosol–cloud interactions from volcanic eruptions_"
+- [Ovadnevaite et al. 2017 (Nature 546)](https://doi.org/10.1038/nature22806)    
+  "_Surface tension prevails over solute effect in organic-influenced cloud droplet activation_"
+- [Lohmann & Gasparini 2017 (Science 357)](https://doi.org/10.1126/science.aan3325)    
+  "_A cirrus cloud climate dial?_"
+- [Yuter et al. 2018 (Science 361)](https://doi.org/10.1126/science.aar5836)    
+  "_Abrupt cloud clearing of marine stratocumulus in the subtropical southeast Atlantic_"
+- [Rosenfeld et al. 2019 (Science 363)](http://doi.org/10.1126/science.aav0566)    
+  "_Aerosol-driven droplet concentrations dominate coverage and water of oceanic low-level clouds_"
