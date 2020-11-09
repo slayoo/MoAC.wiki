@@ -41,7 +41,6 @@
   "_Effect of Ship-Stack Effluents on Cloud Reflectivity_"
 - [Crutzen & Arnold 1986 (Nature 324)](https://doi.org/10.1038/324651a0)   
   "_Nitric-Acid Cloud Formation in the Cold Antarctic Stratosphere – a Major Cause for the Springtime Ozone Hole_"
-
 - [Charlson et al. 1987 (Nature 326)](https://doi.org/10.1038/326655a0)    
   "_Oceanic phytoplankton, atmospheric sulphur, cloud albedo and climate_"
 - [Albrecht 1989 (Science 245)](https://doi.org/10.1126/science.245.4923.1227)    
@@ -60,10 +59,14 @@
   "_Clouds without supersaturation_"
 - [Chuang et al. 1997 (Nature 390)](https://doi.org/10.1038/37576)    
   "_Kinetic limitations on droplet formation in clouds_"
+- [Baker 1997 (Science 276)](https://doi.org/10.1126%2Fscience.276.5315.1072)    
+  "_Cloud microphysics and climate_"
 - [Facchini et al. 1999 (Nature 401)](https://doi.org/10.1038/45758)   
   "_Cloud albedo enhancement by surface-active organic solutes in growing droplets_"
 
 ### 2000-s
+- [Koop et al. 2000 (Nature 406)](https://doi.org/10.1038/35020537)   
+  "_Water activity as the determinant for homogeneous ice nucleation in aqueous solutions_"
 - [Rosenfeld 2000 (Science 287)](https://doi.org/10.1126/science.287.5459.1793)    
   "_Suppression of Rain and Snow by Urban and Industrial Air Pollution_"
 - [Ackerman 2000 (Science 288)](https://doi.org/10.1126/science.288.5468.1042)    
