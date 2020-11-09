@@ -30,17 +30,26 @@
 ### 1980-s
 - [Joussaume et al. 1984 (Nature 311)](https://doi.org/10.1038/311024a0)   
   "_A general circulation model of water isotope cycles in the atmosphere_"
-- [Coakley et al. 1987 (Science 237)](https://doi.org/10.1126/science.237.4818.1020)
-- [Charlson et al. 1987 (Nature 326)](https://doi.org/10.1038/326655a0)
-- [Albrecht 1989 (Science 245)](https://doi.org/10.1126/science.245.4923.1227)
+- [Coakley et al. 1987 (Science 237)](https://doi.org/10.1126/science.237.4818.1020)    
+  "_Effect of Ship-Stack Effluents on Cloud Reflectivity_"
+- [Charlson et al. 1987 (Nature 326)](https://doi.org/10.1038/326655a0)    
+  "_Oceanic phytoplankton, atmospheric sulphur, cloud albedo and climate_"
+- [Albrecht 1989 (Science 245)](https://doi.org/10.1126/science.245.4923.1227)    
+  "_Aerosols, Cloud Microphysics, and Fractional Cloudiness_"
 
 ### 1990-s
-- [Baker & Charlson 1990 (Nature 345)](https://doi.org/10.1038/345142a0)
-- [Charlson et al. 1990 (Nature 348)](https://doi.org/10.1038/348022a0)
-- [Charlson 1992 (Science 255)](https://doi.org/10.1126/science.255.5043.423)
-- [Novakov & Penner 1993 (Nature 365)](https://doi.org/10.1038/365823a0)
-- [Kulmala et al. 1997 (Nature 388)](http://doi.org/10.1038/41000)
-- [Chuang et al. 1997 (Nature 390)](https://doi.org/10.1038/37576)
+- [Baker & Charlson 1990 (Nature 345)](https://doi.org/10.1038/345142a0)    
+  "_Bistability of CCN concentrations and thermodynamics in the cloud-topped boundary layer_"
+- [Charlson et al. 1990 (Nature 348)](https://doi.org/10.1038/348022a0)    
+  "_Sulphate aerosol and climate_"
+- [Charlson 1992 (Science 255)](https://doi.org/10.1126/science.255.5043.423)    
+  "_Climate Forcing by Anthropogenic Aerosols_"
+- [Novakov & Penner 1993 (Nature 365)](https://doi.org/10.1038/365823a0)    
+  "_Large contribution of organic aerosols to cloud-condensation-nuclei concentrations_"
+- [Kulmala et al. 1997 (Nature 388)](http://doi.org/10.1038/41000)    
+  "_Clouds without supersaturation_"
+- [Chuang et al. 1997 (Nature 390)](https://doi.org/10.1038/37576)    
+  "_Kinetic limitations on droplet formation in clouds_"
 - [Facchini et al. 1999 (Nature 401)](https://doi.org/10.1038/45758)   
   "_Cloud albedo enhancement by surface-active organic solutes in growing droplets_"
 
