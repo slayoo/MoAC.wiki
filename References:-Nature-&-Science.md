@@ -111,6 +111,8 @@
   "_Can We Understand Clouds Without Turbulence?_"
 - [Stevens & Boucher 2012 (Nature 490)](https://doi.org/10.1038/490040a)    
   "_The aerosol effect_"
+- [Atkinson et al. 2013 (Nature 498)](https://doi.org/10.1038/nature12278)   
+  "_The importance of feldspar for ice nucleation by mineral dust in mixed-phase clouds_"
 - [Carlslaw et al. 2013 (Nature 503)](https://doi.org/10.1038/nature12674)   
   "_Large contribution of natural aerosols to uncertainty in indirect forcing_"
 - [Stevens 2013 (Nature 503)](https://doi.org/10.1038/503047a)   
