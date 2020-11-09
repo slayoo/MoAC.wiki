@@ -49,6 +49,8 @@
   "_Negative or positive cloud optical depth feedback?_"
 - [Schlesinger 1988 (Nature 336)](https://doi.org/10.1038/336315b0)   
   "_How to make models for behaviour of clouds_"
+- [Ramanathan et al. 1989 (Science 243)](https://doi.org/10.1126/science.243.4887.57)   
+  "_Cloud-Radiative Forcing and Climate: Results from the Earth Radiation Budget Experiment_"
 - [Albrecht 1989 (Science 245)](https://doi.org/10.1126/science.245.4923.1227)    
   "_Aerosols, Cloud Microphysics, and Fractional Cloudiness_"
 
