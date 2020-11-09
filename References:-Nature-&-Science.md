@@ -39,6 +39,9 @@
   "_A general circulation model of water isotope cycles in the atmosphere_"
 - [Coakley et al. 1987 (Science 237)](https://doi.org/10.1126/science.237.4818.1020)    
   "_Effect of Ship-Stack Effluents on Cloud Reflectivity_"
+- [Crutzen & Arnold 1986 (Nature 324)](https://doi.org/10.1038/324651a0)   
+  "_Nitric-Acid Cloud Formation in the Cold Antarctic Stratosphere – a Major Cause for the Springtime Ozone Hole_"
+
 - [Charlson et al. 1987 (Nature 326)](https://doi.org/10.1038/326655a0)    
   "_Oceanic phytoplankton, atmospheric sulphur, cloud albedo and climate_"
 - [Albrecht 1989 (Science 245)](https://doi.org/10.1126/science.245.4923.1227)    
