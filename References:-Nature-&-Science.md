@@ -51,6 +51,8 @@
   "_Sensitivity of the Earth's radiation budget to changes in low clouds_"
 - [Baker & Charlson 1990 (Nature 345)](https://doi.org/10.1038/345142a0)    
   "_Bistability of CCN concentrations and thermodynamics in the cloud-topped boundary layer_"
+- [Latham 1990 (Nature 347)](https://doi.org/10.1038/347339b0)   
+  "_Control of global warming?_"
 - [Charlson et al. 1990 (Nature 348)](https://doi.org/10.1038/348022a0)    
   "_Sulphate aerosol and climate_"
 - [Charlson 1992 (Science 255)](https://doi.org/10.1126/science.255.5043.423)    
