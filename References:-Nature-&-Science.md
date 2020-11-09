@@ -47,6 +47,8 @@
   "_Aerosols, Cloud Microphysics, and Fractional Cloudiness_"
 
 ### 1990-s
+- [Slingo 1990 (Nature 343)](https://doi.org/10.1038/343049a0)   
+  "_Sensitivity of the Earth's radiation budget to changes in low clouds_"
 - [Baker & Charlson 1990 (Nature 345)](https://doi.org/10.1038/345142a0)    
   "_Bistability of CCN concentrations and thermodynamics in the cloud-topped boundary layer_"
 - [Charlson et al. 1990 (Nature 348)](https://doi.org/10.1038/348022a0)    
