@@ -42,22 +42,31 @@
 - [Kulmala et al. 1997 (Nature 388)](http://doi.org/10.1038/41000)
 - [Chuang et al. 1997 (Nature 390)](https://doi.org/10.1038/37576)
 - [Facchini et al. 1999 (Nature 401)](https://doi.org/10.1038/45758)   
-  _Cloud albedo enhancement by surface-active organic solutes in growing droplets_
+  "_Cloud albedo enhancement by surface-active organic solutes in growing droplets_"
 
 ### 2000-s
-- [Rosenfeld 2000 (Science 287)](https://doi.org/10.1126/science.287.5459.1793)
-- [Ackerman 2000 (Science 288)](https://doi.org/10.1126/science.288.5468.1042)
-- [Rosenfeld and Woodley 2000 (Nature 405)](https://doi.org/10.1038/35013030)
-- [Liu & Daum 2002 (Nature 419)](http://doi.org/10.1038/419580a)
-- [Rosenfeld et al. 2002 (Science 297)](https://doi.org/10.1126/science.1073869)
-- [Andreae et al. 2004 (Science 303)](https://doi.org/10.1126/science.1092779)
-- [Fridlind et al. 2004 (Science 304)](https://doi.org/10.1126/science.1094947)
+- [Rosenfeld 2000 (Science 287)](https://doi.org/10.1126/science.287.5459.1793)    
+  "_Suppression of Rain and Snow by Urban and Industrial Air Pollution_"
+- [Ackerman 2000 (Science 288)](https://doi.org/10.1126/science.288.5468.1042)    
+  "_Reduction of Tropical Cloudiness by Soot_"
+- [Rosenfeld and Woodley 2000 (Nature 405)](https://doi.org/10.1038/35013030)    
+  "_Deep convective clouds with sustained supercooled liquid water down to -37.5 °C_"
+- [Liu & Daum 2002 (Nature 419)](http://doi.org/10.1038/419580a)    
+  "_Indirect warming effect from dispersion forcing_"
+- [Rosenfeld et al. 2002 (Science 297)](https://doi.org/10.1126/science.1073869)    
+  "_The Role of Sea Spray in Cleansing Air Pollution over Ocean via Cloud Processes_"
+- [Andreae et al. 2004 (Science 303)](https://doi.org/10.1126/science.1092779)    
+  "_Smoking Rain Clouds over the Amazon_"
+- [Fridlind et al. 2004 (Science 304)](https://doi.org/10.1126/science.1094947)    
+  "_Evidence for the Predominance of Mid-Tropospheric Aerosols as Subtropical Anvil Cloud Nuclei_"
 - [Penner et al. 2004 (Nature 427)](https://doi.org/10.1038/nature02234)   
   "_Observational evidence of a change in radiative forcing due to the indirect aerosol effect_"
 - [Worden et al. 2007 (Nature 445)](http://doi.org/10.1038/nature05508)   
   "_Importance of rain evaporation and continental convection in the tropical water cycle_"
-- [Rosenfeld et al. 2008 (Science 321)](https://doi.org/10.1126/science.1160606)
-- [Stevens & Feingold 2009 (Nature 461)](http://doi.org/10.1038/nature08281)
+- [Rosenfeld et al. 2008 (Science 321)](https://doi.org/10.1126/science.1160606)    
+  "_Flood or Drought: How Do Aerosols Affect Precipitation?_"
+- [Stevens & Feingold 2009 (Nature 461)](http://doi.org/10.1038/nature08281)    
+  "_Untangling aerosol effects on clouds and precipitation in a buffered system_"
 
 ### 2010-s
 - [Bodenschatz et al. 2010 (Science 327)](http://doi.org/10.1126/science.1185138)   
