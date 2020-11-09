@@ -69,6 +69,8 @@
   "_Climate Forcing by Anthropogenic Aerosols_"
 - [Novakov & Penner 1993 (Nature 365)](https://doi.org/10.1038/365823a0)    
   "_Large contribution of organic aerosols to cloud-condensation-nuclei concentrations_"
+- [Pincus & Baker 1994 (Nature 372)](https://doi.org/10.1038/372250a0)   
+  "_Effect of precipitation on the albedo susceptibility of clouds in the marine boundary layer_"
 - [Kulmala et al. 1997 (Nature 388)](http://doi.org/10.1038/41000)    
   "_Clouds without supersaturation_"
 - [Chuang et al. 1997 (Nature 390)](https://doi.org/10.1038/37576)    
@@ -123,6 +125,8 @@
   "_From aerosol-limited to invigoration of warm convective clouds_"
 - [Gramling 2015](http://doi.org/10.1126/science.aac8874)    
   "_Tiny sea creatures are making clouds over the Southern Ocean_"
+- [Witze 2016 (Nature 529)](https://doi.org/10.1038/529012a)   
+  "_Antarctic clouds studied for first time in five decades_"
 - [Dunne et al. 2016 (Science 345)](https://doi.org/10.1126/science.aaf2649)   
   "_Global atmospheric particle formation from CERN CLOUD measurements_"
 - [Ruehl et al. 2016 (Science 351)](https://doi.org/10.1126/science.aad4889)    
