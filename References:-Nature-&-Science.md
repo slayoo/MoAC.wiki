@@ -97,6 +97,8 @@
   "_Evidence for the Predominance of Mid-Tropospheric Aerosols as Subtropical Anvil Cloud Nuclei_"
 - [Penner et al. 2004 (Nature 427)](https://doi.org/10.1038/nature02234)   
   "_Observational evidence of a change in radiative forcing due to the indirect aerosol effect_"
+- [Ackerman et al. 2004 (Nature 432)](https://doi.org/10.1038/nature03174)   
+  "The impact of humidity above stratiform clouds on indirect aerosol climate forcing"
 - [Worden et al. 2007 (Nature 445)](http://doi.org/10.1038/nature05508)   
   "_Importance of rain evaporation and continental convection in the tropical water cycle_"
 - [Rosenfeld et al. 2008 (Science 321)](https://doi.org/10.1126/science.1160606)    
@@ -109,9 +111,13 @@
   "_Can We Understand Clouds Without Turbulence?_"
 - [Stevens & Boucher 2012 (Nature 490)](https://doi.org/10.1038/490040a)    
   "_The aerosol effect_"
+- [Carlslaw et al. 2013 (Nature 503)](https://doi.org/10.1038/nature12674)   
+  "_Large contribution of natural aerosols to uncertainty in indirect forcing_"
+- [Stevens 2013 (Nature 503)](https://doi.org/10.1038/503047a)   
+  "_Uncertain then, irrelevant now_"
 - [Cziczo et al. 2013 (Science 340)](https://doi.org/10.1126/science.1234145)    
   "_Clarifying the Dominant Sources and Mechanisms of Cirrus Cloud Formation_"
-- [Koren et al. (Science 344)](https://doi.org/10.1126/science.1252595)   
+- [Koren et al. 2014 (Science 344)](https://doi.org/10.1126/science.1252595)   
   "_From aerosol-limited to invigoration of warm convective clouds_"
 - [Gramling 2015](http://doi.org/10.1126/science.aac8874)    
   "_Tiny sea creatures are making clouds over the Southern Ocean_"
