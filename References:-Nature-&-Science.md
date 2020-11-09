@@ -45,6 +45,8 @@
   "_Oceanic phytoplankton, atmospheric sulphur, cloud albedo and climate_"
 - [Roeckner et al. 1987 (Nature 329)](https://doi.org/10.1038/329138a0)   
   "_Cloud optical depth feedbacks and climate modelling_"
+- [Coakley et al. 1987 (Science 237)](https://doi.org/10.1126/science.237.4818.1020)   
+  "_Effect of Ship-Stack Effluents on Cloud Reflectivity_"
 - [Schlesinger 1988 (Nature 335)](https://doi.org/10.1038/335303c0)   
   "_Negative or positive cloud optical depth feedback?_"
 - [Schlesinger 1988 (Nature 336)](https://doi.org/10.1038/336315b0)   
@@ -55,6 +57,12 @@
   "_Cloud-Radiative Forcing and Climate: Results from the Earth Radiation Budget Experiment_"
 - [Albrecht 1989 (Science 245)](https://doi.org/10.1126/science.245.4923.1227)    
   "_Aerosols, Cloud Microphysics, and Fractional Cloudiness_"
+- [Cess et al. 1989 (Science 245)](https://doi.org/10.1126/science.245.4917.513)    
+  "_Interpretation of Cloud-Climate Feedback as Produced by 14 Atmospheric General Circulation Models_"
+- [Wigley 1989 (Nature 339)](https://doi.org/10.1038/339365a0)   
+  "_Possible climate change due to SO2-derived cloud condensation nuclei_"
+- [Mitchell et al. 1989 (Nature 341)](https://doi.org/10.1038/341132a0)   
+  "_CO2 and climate: a missing feedback?_"
 
 ### 1990-s
 - [Slingo 1990 (Nature 343)](https://doi.org/10.1038/343049a0)   
@@ -109,6 +117,8 @@
   "_Untangling aerosol effects on clouds and precipitation in a buffered system_"
 
 ### 2010-s
+- [Feingold et al. 2010 (Nature 466)](https://doi.org/10.1038/nature09314)   
+  "_Precipitation-generated oscillations in open cellular cloud fields_"
 - [Bodenschatz et al. 2010 (Science 327)](http://doi.org/10.1126/science.1185138)   
   "_Can We Understand Clouds Without Turbulence?_"
 - [Stevens & Boucher 2012 (Nature 490)](https://doi.org/10.1038/490040a)    
