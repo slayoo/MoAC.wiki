@@ -1,19 +1,24 @@
 ### 1880-s
-- [Aitken 1881 (Nature 23)](https://doi.org/10.1038/023384a0)
+- [Aitken 1881 (Nature 23)](https://doi.org/10.1038/023384a0)    
+  "_Dust, Fogs, and Clouds_"
 
 ### 1900-s
-- [Aitken 1909 (Nature 82)](https://doi.org/10.1038/082008a0)
+- [Aitken 1909 (Nature 82)](https://doi.org/10.1038/082008a0)    
+  "_Atmospheric Cloudy Condensation_"
 
 ### 1930-s
-- [Hogg 1931 (Nature 128)](http://doi.org/10.1038/128908b0)
+- [Hogg 1931 (Nature 128)](http://doi.org/10.1038/128908b0)    
+  "_Aitken Condensation Nuclei_"
 - [Banerji & Lele 1932 (Nature 130)](https://doi.org/10.1038/130998b0)   
   "_Electric Charges on Rain Drops_"
 
 ### 1940-s
-- [Schaefer 1946 (Science 104)](https://doi.org/10.1126/science.104.2707.457)
+- [Schaefer 1946 (Science 104)](https://doi.org/10.1126/science.104.2707.457)    
+  "_The Production of Ice Crystals in a Cloud of Supercooled Water Droplets_"
 
 ### 1950-s
-- [Houghton 1959 (Science 129)](http://doi.org/10.1126/science.129.3345.307)
+- [Houghton 1959 (Science 129)](http://doi.org/10.1126/science.129.3345.307)    
+  "_Cloud Physics_"
 
 ### 1960-s
 - [Picciotto et al. 1960 (Nature 187)](http://doi.org/10.1038/187857a0)   
@@ -24,8 +29,10 @@
   "_Theoretical Collision Efficiencies for Small Cloud Droplets in Stokes Flow_"
 
 ### 1970-s
-- [Schnell & Vali 1972 (Nature 236)](https://doi.org/10.1038/236163a0)
-- [Hallett & Mossop 1974 (Nature 249)](https://doi.org/10.1038/249026a0)
+- [Schnell & Vali 1972 (Nature 236)](https://doi.org/10.1038/236163a0)    
+  "_Atmospheric Ice Nuclei from Decomposing Vegetation_"
+- [Hallett & Mossop 1974 (Nature 249)](https://doi.org/10.1038/249026a0)    
+  "_Production of secondary ice particles during the riming process_"
 
 ### 1980-s
 - [Joussaume et al. 1984 (Nature 311)](https://doi.org/10.1038/311024a0)   
