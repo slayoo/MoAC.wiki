@@ -43,6 +43,12 @@
   "_Nitric-Acid Cloud Formation in the Cold Antarctic Stratosphere – a Major Cause for the Springtime Ozone Hole_"
 - [Charlson et al. 1987 (Nature 326)](https://doi.org/10.1038/326655a0)    
   "_Oceanic phytoplankton, atmospheric sulphur, cloud albedo and climate_"
+- [Roeckner et al. 1987 (Nature 329)](https://doi.org/10.1038/329138a0)   
+  "_Cloud optical depth feedbacks and climate modelling_"
+- [Schlesinger 1988 (Nature 335)](https://doi.org/10.1038/335303c0)   
+  "_Negative or positive cloud optical depth feedback?_"
+- [Schlesinger 1988 (Nature 336)](https://doi.org/10.1038/336315b0)   
+  "_How to make models for behaviour of clouds_"
 - [Albrecht 1989 (Science 245)](https://doi.org/10.1126/science.245.4923.1227)    
   "_Aerosols, Cloud Microphysics, and Fractional Cloudiness_"
 
