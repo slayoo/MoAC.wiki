@@ -6,3 +6,7 @@
 
 ### biographies:
 - [on Maurycy Pius Rudzki by Jackowski & Krzemień (Hist. Geo Space. Sci. 7)](https://doi.org/10.5194/hgss-7-23-2016)
+
+### miscellanea:
+- [Thorpe, Volkert & Ziemiański 2003 (BAMS 84)](https://doi.org/10.1175/BAMS-84-4-471)   
+  "_The Bjerknes' Circulation Theorem: A Historical Perspective: A Historical Perspective_"
