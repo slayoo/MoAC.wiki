@@ -147,6 +147,8 @@
   "_Surface tension prevails over solute effect in organic-influenced cloud droplet activation_"
 - [Lohmann & Gasparini 2017 (Science 357)](https://doi.org/10.1126/science.aan3325)    
   "_A cirrus cloud climate dial?_"
+- [Fan et al. 2018 (Science 359)](https://doi.org/10.1126/science.aan8461)   
+  "_Substantial convection and precipitation enhancements by ultrafine aerosol particles_"
 - [Yuter et al. 2018 (Science 361)](https://doi.org/10.1126/science.aar5836)    
   "_Abrupt cloud clearing of marine stratocumulus in the subtropical southeast Atlantic_"
 - [Rosenfeld et al. 2019 (Science 363)](http://doi.org/10.1126/science.aav0566)    
