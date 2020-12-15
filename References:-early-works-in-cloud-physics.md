@@ -59,6 +59,8 @@
   "_The terminal velocity of fall for water droplets in stagnant air_"
 
 ### 1950-s
+- [Best 1950 (QJRMS 76)](https://doi.org/10.1002/qj.49707632905)    
+  "_Empirical formulae for the terminal velocity of water drops falling through the atmosphere_"
 - [Tsuji 1950 (J. Meteorol. Soc. Jpn Ser. II 28)](https://doi.org/10.2151/jmsj1923.28.4_122)   
   "_On the Growth of Cloud Particles and the Degree of Supersaturation in Convective Clouds_"
 - [Frank 1950 (Proc. Royal Soc. A)](http://doi.org/10.1098/rspa.1950.0080)   
