@@ -155,5 +155,7 @@
   "_Aerosol-driven droplet concentrations dominate coverage and water of oceanic low-level clouds_"
 
 ### 2020-s
+- [Palmer 2020](https://doi.org/10.1038/d41586-020-01484-5)   
+  "_Short-term tests validate long-term estimates of climate change_"
 - [Abbott & Cronin 2021](https://doi.org/10.1126/science.abc5181)    
   "_Aerosol invigoration of atmospheric convection through increases in humidity_"
