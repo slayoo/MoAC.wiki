@@ -153,3 +153,7 @@
   "_Abrupt cloud clearing of marine stratocumulus in the subtropical southeast Atlantic_"
 - [Rosenfeld et al. 2019 (Science 363)](http://doi.org/10.1126/science.aav0566)    
   "_Aerosol-driven droplet concentrations dominate coverage and water of oceanic low-level clouds_"
+
+### 2020-s
+- [Abbott & Cronin 2021](https://doi.org/10.1126/science.abc5181)    
+  "_Aerosol invigoration of atmospheric convection through increases in humidity_"
