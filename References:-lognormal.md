@@ -18,6 +18,14 @@
   "_On frequency distributions of air pollutant concentrations_"
   > Air pollutant concentration frequency distributions are the result of complex phenomena. The direct prediction of these distributions does not appear to be possible.Observed data are generally represented as log-normal, although other common statistical  distributions  are  capable  of  representing  the  data  as  well  as  or  better  than the  log-normal.  The  **log-normal  is  convenient  because  the  mean  and  variance  can be easily determined** from a log-probability plot of the data. The fundamental question  of  why  concentration  distributions  tend  to  be  approximately  log-normal  cannot  be  answered  unequivocally.  The  persistence  of  log-normality  for  all  averaging times can be explained if the raw data are themselves log-normally distributed. The log-normality of the raw data, i.e. the instantaneous concentrations, can be shown to  result  if  **wind  speed  is  log-normally  distributed**.  Conventional  models  for  mean concentrations,  such  as  the  Gaussian  plume  and  eddy  diffusion,  can  also  lead  to log-normality for concentration distributions if the wind speeds are log-normal.
 
+### 1990-ties:
+
+- [Hinds 1999](https://www.wiley.com/en-us/Aerosol+Technology%3A+Properties%2C+Behavior%2C+and+Measurement+of+Airborne+Particles%2C+2nd+Edition-p-x000036582)   
+  "Aerosol Technology: Properties, Behaviour, and Measurements of Airbirne Particles"
+  > There is no fundamental theoretical reason why particle size data should approximate the lognormal distribution, but it has been found to apply to most single-source aerosols”
+    
+  > Appendix 2 (added in 2nd edition?): Theoretical basis for aerosol particle size distributions: Section 4.4 states that there is no fundamental theoretical basis for aerosols having a lognormal size distribution. While this is true in general, several authors have noted that when the particle formation process follows the "law of proportionate effect," a lognormal size distribution results. This law requires changes in size to occur in steps, with the particle size for each step being a random multiplicative factor of the size of the previous step.
+
 ### 2000-ties:
 - [Espiau de Lamaëstre & Bernas 2006 (Phys. Rev. B 73)](https://doi.org/10.1103/PhysRevB.73.125317)   
   "Significance of lognormal nanocrystal size distributions"
