@@ -20,6 +20,10 @@
 
 ### 1990-ties:
 
+- [Söderlund et al 1998 (Phys. Rev. Lett. 80)](https://doi.org/10.1103/PhysRevLett.80.2386)   
+  "Lognormal Size Distributions in Particle Growth Processes without Coagulation"
+  > It should be noted that once initial nucleation has taken place, the proposed model fully accounts for the lognormal size distribution found in numerous experiments. **Growth by vapor absorption is sufficient**, and the model does not involve coagulation.  However, if subsequent growth by Brownian coagulation would occur in regions where absorption cannot take place, this is known to be able to preserve the initial lognormal distribution ([Lee et al 1997]())
+
 - [Hinds 1999](https://www.wiley.com/en-us/Aerosol+Technology%3A+Properties%2C+Behavior%2C+and+Measurement+of+Airborne+Particles%2C+2nd+Edition-p-x000036582)   
   "Aerosol Technology: Properties, Behaviour, and Measurements of Airbirne Particles"
   > There is no fundamental theoretical reason why particle size data should approximate the lognormal distribution, but it has been found to apply to most single-source aerosols”
