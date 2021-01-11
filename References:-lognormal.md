@@ -12,6 +12,12 @@
     "law of chance," or normal probability curve, when the logarithms of the sizes are substituted 
     for the sizes themselves.`
 
+### 1930-ties:
+
+- [Hatch 1933](https://doi.org/10.1016/S0016-0032(33)90137-4)   
+  "_Determination of ``average particle size'' from the screen-analysis of non-uniform particulate substances_"
+  > It has been pointed out by [Drinker 1925]() and more recently by [Loveland and Trevelli 1927]() that the size-frequency curves of non-uniform particulate substances produced by crushing, chemical precipitation and other means have the shape of the logarithmic probability curve.
+
 ### 1970-ties:
 
 - [Bencala & Seinfeld 1976 (Atmos. Env. 10)](https://doi.org/10.1016/0004-6981(76)90200-6)   
