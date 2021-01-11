@@ -18,6 +18,14 @@
   "_Determination of ``average particle size'' from the screen-analysis of non-uniform particulate substances_"
   > It has been pointed out by [Drinker 1925]() and more recently by [Loveland and Trevelli 1927]() that the size-frequency curves of non-uniform particulate substances produced by crushing, chemical precipitation and other means have the shape of the logarithmic probability curve.
 
+### 1940-ties:
+
+- [Epstein 1947](https://doi.org/10.1016/0016-0032(47)90465-1)   
+  "_The mathematical description of certain breakage mechanisms leading to the logarithmico-normal distribution_"
+  > A number of writers have observed that the particle size distributions obtained from some breakage processes appear to be logarithmico-normal. There have been virtually no attempts to explain this phenomenon.  In this paper a statistical model is constructed for a breakage mechanism which will generate size distributions which are asymptotically logarithmico-normal.
+    
+  > The only mathematical papers on the subject appear to be one by [Kolmogorov_1941]() and another by [Halmos_1944]().
+
 ### 1970-ties:
 
 - [Bencala & Seinfeld 1976 (Atmos. Env. 10)](https://doi.org/10.1016/0004-6981(76)90200-6)   
