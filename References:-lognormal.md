@@ -45,6 +45,17 @@
   > Appendix 2 (added in 2nd edition?): Theoretical basis for aerosol particle size distributions: Section 4.4 states that there is no fundamental theoretical basis for aerosols having a lognormal size distribution. While this is true in general, several authors have noted that when the particle formation process follows the "law of proportionate effect," a lognormal size distribution results. This law requires changes in size to occur in steps, with the particle size for each step being a random multiplicative factor of the size of the previous step.
 
 ### 2000-ties:
+
+- [Maul et al. 2005 (Phys. Rev. B 72)](https://doi.org/10.1103/PhysRevB.72.245401)   
+  "_Lognormal mass distributions of nanodiamonds from proportionate vapor growth_"
+  > lognormal distribution arises from a theory of elementary errors combined with a multiplicative process, just as the underlying change of growth is multiplicative rather than additive
+    
+  > lognormal size distributions have long been explained on the basis of Brownian coagulation models [Friedlander and Wang 1966](), [Lee et al 1997](), but it turned out later that essentially any process where the basic mechanism is particle diffusion and drifts through a finite region exhibits lognormal growth [Soederlund et al 1998](). Here, the time available for particles to grow determines their peculiar size distribution
+    
+  > process constant k j needs to be small in order to obtain lognormal growth behavior
+    
+  > lognormal mass distributions which are indicative for proportionate growth processes in the vapor phase
+
 - [Espiau de Lamaëstre & Bernas 2006 (Phys. Rev. B 73)](https://doi.org/10.1103/PhysRevB.73.125317)   
   "Significance of lognormal nanocrystal size distributions"
   > he diversity of processes leading to lognormal size distributions  is  the  first  thing  to  emphasize. Aggregation of colloids ([Gmachowski 2001](),[Gmachowski 2002]()) or of aerosols ([Graham_and_Robinson_1976]()), some crystallization processes ([Yatsuya et al 1973]()), ([Granqvist and Buhrman 1976]()), some complex nucleation and growth processes ([Miotello et al 2001](), [Borsella et al 2001](), [Andersen and Johnson 1995](), [Hagege and Dahmen_1996]()), all may lead to limiting size distributions that display apparently lognormal  shapes.  The  fact  that  these  processes  involve  very different  microscopic  mechanisms  is  clearly  indicative  of  a very  general  property  that  we  aimed  to  discern.  This  involved other questions. Where does the generality of lognormal shapes come from? Or conversely, what information on the physical processes occurring in an evolutionary system is contained in the lognormal distribution?
@@ -58,9 +69,12 @@
   > In aerosol science, the measured number distribution  of  physical  properties  of  particles  (e.g.,  size, surface  area  or  volume/mass)  is  commonly  highly skewed.  Thus,  in  preference  to  the  normal  distribution,  the  data  is  routinely  fitted  to  a  log-normal distribution  and  corresponding  statistics  included  as standard  in  instrument  software.  More  than  this,  for modeling the formation of aerosol particles, the log-normal  probability  density  function  is  justified from first  principles.  Specifically,  any  proportional  size-modifying  process  (e.g.,  condensational  growth  or agglomeration)  gives  rise  to  a  log-normal  particle size distribution, similar to fragmentation which has long  been  shown  to  fit  log-normality  (Kolmogoroff1941).
 
 ### 2010-ties:
+
 - [Boucher 2015 (In: Atmospheric Aerosols)](https://doi.org/10.1007/978-94-017-9649-1_3)   
   "_Atmospheric Aerosols: Physical, Chemical and Optical Aerosol Properties_"
   >    Finally, the log-normal law is the most used distribution law because of its many advantages. It appears to be very universal and can describe observed size distributions fairly well especially those spanning many orders of magnitude. This distribution is **convenient because $r_0$ happens to equal the mean geometric radius** and $\sigma_g=\exp(\sigma_0)$ is the geometric standard deviation as defined above. Moreover, the lognormal law has **interesting mathematical properties: the distribution of the various moments also follow lognormal laws, while both the median and the mode are equal to $r_0$**. The effective radius, $r_e$, is equal to $r_0 \exp(\frac{5}{2}\sigma_0^2)$ and the effective variance, $\nu_e$, is $\exp(\sigma_0^2)-1$.   
+
 ### 2020-ties:
+
 - [Taleb 2020 (arXiv)](https://arxiv.org/pdf/2001.10488.pdf)   
   "_Statistical consequences of fat tails_"
