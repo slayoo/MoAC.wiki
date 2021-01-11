@@ -70,6 +70,12 @@
 
 ### 2010-ties:
 
+- [Kok 2011 (PNAS 108)](https://doi.org/10.1073/pnas.1014798108)   
+  "_A scaling theory for the size distribution of emitted dust aerosols suggests climate models underestimate the size of the global dust cycle_"
+  >  Mineral dust aerosols impact Earth’s radiation budget through interactions with clouds, ecosystems, and radiation, which constitutes a substantial uncertainty in understanding past and predicting future climate changes. One of the causes of this large uncertainty is that the size distribution of emitted dust aerosols is poorly understood.
+    
+  > I therefore take a different approach here and utilize the closest analog problem to dust emission that is quantitatively understood: the fragmentation of brittle materials [Astrom 2006](), [Kolmogorov 1941]()
+
 - [Boucher 2015 (In: Atmospheric Aerosols)](https://doi.org/10.1007/978-94-017-9649-1_3)   
   "_Atmospheric Aerosols: Physical, Chemical and Optical Aerosol Properties_"
   >    Finally, the log-normal law is the most used distribution law because of its many advantages. It appears to be very universal and can describe observed size distributions fairly well especially those spanning many orders of magnitude. This distribution is **convenient because $r_0$ happens to equal the mean geometric radius** and $\sigma_g=\exp(\sigma_0)$ is the geometric standard deviation as defined above. Moreover, the lognormal law has **interesting mathematical properties: the distribution of the various moments also follow lognormal laws, while both the median and the mode are equal to $r_0$**. The effective radius, $r_e$, is equal to $r_0 \exp(\frac{5}{2}\sigma_0^2)$ and the effective variance, $\nu_e$, is $\exp(\sigma_0^2)-1$.   
