@@ -11,3 +11,7 @@
 ### colescence vs. droplet charge:
 - [Ochs III & Czys 1987 (Nature 327)](https://doi.org/10.1038/327606a0)   
   "_Charge effects on the coalescence of water drops in free fall_"
+
+### measurements:
+- [Beard, Ochs III & Twohy 2004](https://doi.org/10.1029/2004GL020465)    
+  "_Aircraft measurements of high average charges on cloud drops in layer clouds_"
