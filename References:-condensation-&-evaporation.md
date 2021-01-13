@@ -84,12 +84,6 @@ Undergoing Diffusional Growth in Different Regimes_"
 - [Brewster 2015 (Int. J. Heat Mass Trans.)](http://doi.org/10.1016/j.ijheatmasstransfer.2015.03.055)
 - [Clinger et al. 2019](http://doi.org/10.5194/acp-19-6295-2019)
 
-### condensation/evaporation vs. droplet charge:
-- [Hogg 1931 (Nature)](http://doi.org/10.1038/128908b0)
-- [Takahashi 1973 (J. Atmos. Sci. 30(2))](https://doi.org/10.1175/1520-0469%281973%29030%3C0249:EOCAEL%3E2.0.CO;2)
-- [Harrison & Carlslaw 2003 (Rev. Geophys.)](http://doi.org/10.1029/2002RG000114)
-- [Harrison & Ambaum 2008 (Proc. Royal Soc. A)](http://doi.org/10.1098/rspa.2008.0009)
-
 ### Szyszkowski equation:
 - [Szyszkowski 1908](http://doi.org/10.1515/zpch-1908-6425) citated by: [Google Scholar](https://scholar.google.com/scholar?cites=1422557283186114845)
 - [Lowe et al. 2016 (Atmos. Chem. Phys. 16)](http://doi.org/10.5194/acp-16-10941-2016)
