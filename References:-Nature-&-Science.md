@@ -47,6 +47,8 @@
   "_Cloud optical depth feedbacks and climate modelling_"
 - [Coakley et al. 1987 (Science 237)](https://doi.org/10.1126/science.237.4818.1020)   
   "_Effect of Ship-Stack Effluents on Cloud Reflectivity_"
+- [Ochs III & Czys 1987 (Nature 327)](https://doi.org/10.1038/327606a0)   
+  "_Charge effects on the coalescence of water drops in free fall_"
 - [Schlesinger 1988 (Nature 335)](https://doi.org/10.1038/335303c0)   
   "_Negative or positive cloud optical depth feedback?_"
 - [Schlesinger 1988 (Nature 336)](https://doi.org/10.1038/336315b0)   
