@@ -35,6 +35,8 @@
   "_Production of secondary ice particles during the riming process_"
 
 ### 1980-s
+- [Hall et al. 1980 (Nature 285)](https://doi.org/10.1038/285195a0)   
+  "_Rain drop sizes and rainfall rate measured by dual-polarization radar_"
 - [Joussaume et al. 1984 (Nature 311)](https://doi.org/10.1038/311024a0)   
   "_A general circulation model of water isotope cycles in the atmosphere_"
 - [Coakley et al. 1987 (Science 237)](https://doi.org/10.1126/science.237.4818.1020)    
@@ -53,6 +55,8 @@
   "_Negative or positive cloud optical depth feedback?_"
 - [Schlesinger 1988 (Nature 336)](https://doi.org/10.1038/336315b0)   
   "_How to make models for behaviour of clouds_"
+- [Illingworth 1988 (Nature 336)](https://doi.org/10.1038/336754a0)    
+  "_The formation of rain in convective clouds_"
 - [Schwartz 1988 (Nature 336)](https://doi.org/10.1038/336441a0)   
   "_Are global cloud albedo and climate controlled by marine phytoplankton?_"
 - [Ramanathan et al. 1989 (Science 243)](https://doi.org/10.1126/science.243.4887.57)   
@@ -65,6 +69,8 @@
   "_Possible climate change due to SO2-derived cloud condensation nuclei_"
 - [Mitchell et al. 1989 (Nature 341)](https://doi.org/10.1038/341132a0)   
   "_CO2 and climate: a missing feedback?_"
+- [Beard, Ochs III & Kubesh 1989](https://doi.org/10.1038/342408a0)   
+  "_Natural oscillations of small raindrops_"
 
 ### 1990-s
 - [Slingo 1990 (Nature 343)](https://doi.org/10.1038/343049a0)   
