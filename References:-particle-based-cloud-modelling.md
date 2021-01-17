@@ -7,10 +7,10 @@
   "_ADPIC—A Three-Dimensional Particle-in-Cell Model for the Dispersal of Atmospheric Pollutants and its Comparison to Regional Tracer Studies_"
 
 ### early mentions of super-particle / particle-in-cell techniques in atmos. modelling
-- [Hockney & Eastwood 1988](https://www.routledge.com/Computer-Simulation-Using-Particles/Hockney-Eastwood/p/book/9780852743928)   
-  "_Computer Simulation Using Particles_"
 - [Zannetti 1983 (Appl. Math. Modelling 8)](https://doi.org/10.1016/0307-904X(84)90088-X)   
   "_New Monte Carlo scheme for simulating Lagranian particle diffusion with wind shear effects_"
+- [Hockney & Eastwood 1988](https://www.routledge.com/Computer-Simulation-Using-Particles/Hockney-Eastwood/p/book/9780852743928)   
+  "_Computer Simulation Using Particles_"
 - [Collett & Oduyemi 1997 (Meteorol. Appl.)](https://doi.org/10.1017/S1350482797000455)   
   "_Air quality modelling: a technical review of mathematical approaches_"
 
