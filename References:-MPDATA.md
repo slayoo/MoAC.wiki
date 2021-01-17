@@ -5,6 +5,9 @@
 ### general references:
 - [Richtmyer 1962 (NCAR Technical Notes 63-2)](http://dx.doi.org/10.5065/D67P8WCQ)   
   "_A Survey of Difference Methods for Non-Steady Fluid Dynamics_"
+- [Røed L.P. 2019](https://doi.org/10.1007/978-3-319-93864-6_5)    
+  "_Advection Problem. In: Atmospheres and Oceans on Computers_" 
+  (incl. overview of MPDATA)
 
 ### MPDATA reviews:
 - Smolarkiewicz and Margolin 1998
