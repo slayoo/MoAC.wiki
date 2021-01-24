@@ -38,6 +38,8 @@
 - [Noh et al. 2018](http://doi.org/10.1175/JAS-D-18-0080.1)
 - [Dziekan et al. 2019](http://doi.org/10.5194/gmd-12-2587-2019)
 - [Hoffmann & Feingold 2019 (J. Atmos. Sci.)](http://doi.org/10.1175/JAS-D-18-0318.1)
+- [Richter et al. 2021](https://doi.org/10.1007/s10546-020-00595-w)   
+  "_A Lagrangian Cloud Model for the Study of Marine Fog_"
 
 ### particle-based ice-/mixed-phase:
 - [Jensen & Pfister 2004 (J. Geophys. Res. 109)](http://doi.org/10.1029/2003JD004022)   
