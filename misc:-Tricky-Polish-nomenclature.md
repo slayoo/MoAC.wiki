@@ -29,6 +29,7 @@
 ## P 
   * parametrisation = parametryzacja
   * particle-based (model, microphysics, ...)
+  * particle-laden (flow)
   * Pitot tube
 ## R
   * radiative transfer
