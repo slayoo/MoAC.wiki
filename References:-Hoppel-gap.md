@@ -19,4 +19,6 @@
   "_Study of interaction between cloud microphysics and chemistry using coupled bin microphysics and bin aqueous chemistry scheme_"
 - [Flossmann & Wobrock 2019 (Atmosphere 10(9))](https://doi.org/10.3390/atmos10090520)    
   "_Cloud Processing of Aerosol Particles in Marine Stratocumulus Clouds_"
+- [Zheng et al. 2021](https://doi.org/10.1038/s41467-020-20773-1)   
+  "_New particle formation in the remote marine boundary layer_"
 
