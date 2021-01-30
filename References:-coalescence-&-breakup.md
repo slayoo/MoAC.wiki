@@ -59,6 +59,8 @@ possible for a moving grid (Lagrangian) approach._
   "Because of the problems described, the full-moving structure is not used in three-dimensional models"
 
 ### lucky droplets
+- [Telford 1955 (J. Meteorol. 12)](https://doi.org/10.1175/1520-0469(1955)012%3C0436:ANAOCT%3E2.0.CO;2)    
+  "A new aspect of coalescence theory"
 - [East 1957](https://doi.org/10.1002/qj.49708335506)   
   "An inherent precipitation mechanism in cumulus clouds"
 - [Kostinski & Shaw 2005](https://doi.org/10.1175/BAMS-86-2-235)   
