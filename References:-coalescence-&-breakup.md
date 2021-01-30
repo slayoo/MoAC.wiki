@@ -63,5 +63,7 @@ possible for a moving grid (Lagrangian) approach._
   "A new aspect of coalescence theory"
 - [East 1957](https://doi.org/10.1002/qj.49708335506)   
   "An inherent precipitation mechanism in cumulus clouds"
+- [Wilkinson 2016 (Phys. Rev. Lett.)](https://doi.org/10.1103/PhysRevLett.116.018501)   
+  "Large Deviation Analysis of Rapid Onset of Rain Showers"
 - [Kostinski & Shaw 2005](https://doi.org/10.1175/BAMS-86-2-235)   
   "Fluctuations and Luck in Droplet Growth by Coalescence"
