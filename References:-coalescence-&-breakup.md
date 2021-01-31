@@ -64,8 +64,14 @@ possible for a moving grid (Lagrangian) approach._
 - [Telford 1955 (J. Meteorol. 12)](https://doi.org/10.1175/1520-0469(1955)012%3C0436:ANAOCT%3E2.0.CO;2)    
   "A new aspect of coalescence theory"
 - [East 1957](https://doi.org/10.1002/qj.49708335506)   
-  "An inherent precipitation mechanism in cumulus clouds"
+  "_An inherent precipitation mechanism in cumulus clouds_"
+- [Twomey 1964 (JAS)]()      
+  "_Statistical effects in the evolution of a distribution of cloud droplets by coalescence_"
+- [Kostinski & Shaw (2005)]()   
+  "_Obtaining the drop size distribution_"
 - [Wilkinson 2016 (Phys. Rev. Lett.)](https://doi.org/10.1103/PhysRevLett.116.018501)   
   "Large Deviation Analysis of Rapid Onset of Rain Showers"
 - [Kostinski & Shaw 2005](https://doi.org/10.1175/BAMS-86-2-235)   
   "Fluctuations and Luck in Droplet Growth by Coalescence"
+- [Madival 2018 (Theor. Comput. Fluid Dyn.)]()   
+  "_Stochastic growth of cloud droplets by collisions during settling_"
