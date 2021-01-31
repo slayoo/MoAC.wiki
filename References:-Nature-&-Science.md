@@ -107,6 +107,8 @@
   "_Deep convective clouds with sustained supercooled liquid water down to -37.5 °C_"
 - [Liu & Daum 2002 (Nature 419)](http://doi.org/10.1038/419580a)    
   "_Indirect warming effect from dispersion forcing_"
+- [Falkovich et al. 2002 (Nature 419)]()   
+  "_Acceleration of rain initiation by cloud turbulence_"
 - [Rosenfeld et al. 2002 (Science 297)](https://doi.org/10.1126/science.1073869)    
   "_The Role of Sea Spray in Cleansing Air Pollution over Ocean via Cloud Processes_"
 - [Andreae et al. 2004 (Science 303)](https://doi.org/10.1126/science.1092779)    
