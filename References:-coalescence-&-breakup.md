@@ -19,6 +19,8 @@
 - Golovin 1963 (Bull. Acad. Sci. SSSR Geophys. Ser.)
 - [Long 1974 (J. Atmos. Sci.)](http://doi.org/10.1175/1520-0469%281974%29031<1040%3ASTTDCE>2.0.CO%3B2)
 - [Scott 1968 (J. Atmos. Sci. 25)](http://doi.org/10.1175/1520-0469%281968%29025<0054%3AASOCDC>2.0.CO%3B2)
+- [Aldous 1999 (Bernoulli 5)](https://projecteuclid.org/euclid.bj/1173707093)
+  "_Deterministic and stochastic models for coalescence (aggregation and coagulation): a review of the mean-field theory for probabilists_"
 - [Hansen 2018 (Chapter 8 in "Statistical Physics of Nanoparticles in the Gas Phase")](http://doi.org/10.1007/978-3-319-90062-9_8)
 
 ### sol-gel transition (and limits of Smoluchowski eq.):
