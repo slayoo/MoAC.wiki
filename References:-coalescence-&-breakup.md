@@ -13,6 +13,8 @@
 - [Ormel & Spaans 2008](http://doi.org/10.1086/590052)
 - [Riemer et al. 2009](http://doi.org/10.1029/2008JD011073)
 - [Man et al. 2010 (SIAM J. Sci. Comput.)](http://doi.org/10.1137/09075679X)
+- [DeVille et al. 2011](https://doi.org/10.1016/j.jcp.2011.07.027)    
+  "_Weighted Flow Algorithms (WFA) for stochastic particle coagulation_"
 - [Patterson & Wagner 2012 (SIAM J. Sci. Comput., 34)](https://doi.org/10.1137/110843319)    
   "_A Stochastic Weighted Particle Method for Coagulation--Advection Problems_"
 
