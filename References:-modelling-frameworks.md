@@ -1,3 +1,21 @@
+### Fokker-Plank and other stat-phys aproaches for spectrum evolution:
+- [Williams & Wojtowicz 1982](https://doi.org/10.1175/1520-0450(1982)021%3C1042:ASMFDS%3E2.0.CO;2)    
+  "_A Simple Model for Droplet Size Distribution in Atmospheric Clouds_"
+- [Provata & Nicolis 1994](https://doi.org/10.1007/BF02186807)    
+  "_A microscopic aggregation model of droplet dynamics in warm clouds_" 
+- [Wu & McFarquhar 2018](https://doi.org/10.1175/JAS-D-17-0164.1)    
+  "_Statistical Theory on the Functional Form of Cloud Particle Size Distributions_" 
+- [Yano 2019](https://doi.org/10.1175/JAS-D-18-0223.1)    
+  "_What Is the Maximum Entropy Principle? Comments on ``Statistical Theory on the Functional Form of Cloud Particle Size Distributions''_"
+- [Wu & McFarquhar 2019](https://doi.org/10.1175/JAS-D-18-0374.1)    
+  "_Reply to “What Is the Maximum Entropy Principle? Comments on ‘Statistical Theory on the Functional Form of Cloud Particle Size Distributions’”_"
+- [Chandrakar et al. 2019](https://doi.org/10.1002/qj.3692)   
+  "_Droplet size distributions in turbulent clouds: experimental evaluation of theoretical distributions_"
+- [Saito et al. 2019](https://doi.org/10.2151/jmsj.2019-049)    
+  "_Broadening of Cloud Droplet Size Distributions by Condensation in Turbulence_"
+- [Krueger 2020](https://doi.org/10.5194/acp-20-7895-2020)    
+  "_Technical note: Equilibrium droplet size distributions in a turbulent cloud chamber with uniform supersaturation_"
+
 ### updraft-downdraft cycle in adiabatic parcel:
 - [Korolev 1995 (J. Atmos. Sci.)](https://doi.org/10.1175/1520-0469(1995)052<3620:TIOSFO>2.0.CO;2)   
   "_The Influence of Supersaturation Fluctuations on Droplet Size Spectra Formation_"
