@@ -13,6 +13,8 @@
 - [Ormel & Spaans 2008](http://doi.org/10.1086/590052)
 - [Riemer et al. 2009](http://doi.org/10.1029/2008JD011073)
 - [Man et al. 2010 (SIAM J. Sci. Comput.)](http://doi.org/10.1137/09075679X)
+- [Patterson & Wagner 2012 (SIAM J. Sci. Comput., 34)](https://doi.org/10.1137/110843319)    
+  "_A Stochastic Weighted Particle Method for Coagulation--Advection Problems_"
 
 ### Smoluchowski equation:
 - [Smoluchowski 1916a (Phys. Z. 17(22))](https://jbc.bj.uj.edu.pl/dlibra/publication/411756/edition/387534/content) 
