@@ -12,6 +12,7 @@
 ## D
   * deliquescence
   * dew point deficit
+  * donor-cell scheme
 ## E
   * eyewall
 ## H
@@ -38,7 +39,10 @@
 ## S
   * scavenging
   * sink term
+  * stencil (numerics)
 ## T
   * tracer
+## U
+  * upwind/upstream scheme
 ## W
   * wet deposition
