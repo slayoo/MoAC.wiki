@@ -36,6 +36,7 @@
   * quiescent fluid
 ## R
   * radiative transfer
+  * rarefaction
 ## S
   * scavenging
   * sink term
