@@ -45,6 +45,12 @@
   > Appendix 2 (added in 2nd edition?): Theoretical basis for aerosol particle size distributions: Section 4.4 states that there is no fundamental theoretical basis for aerosols having a lognormal size distribution. While this is true in general, several authors have noted that when the particle formation process follows the "law of proportionate effect," a lognormal size distribution results. This law requires changes in size to occur in steps, with the particle size for each step being a random multiplicative factor of the size of the previous step.
 
 ### 2000-ties:
+- [Limpert et al. 2000]()   
+  "_Life is log normal: Keys and clues to understand patterns of multiplicative interactions from the disciplinary to the transdisciplinary level_"
+
+- [Limpert et al. 2001](https://doi.org/10.1641/0006-3568(2001)051[0341:LNDATS]2.0.CO;2)   
+  "_ Log-normal Distributions across the Sciences: Keys and Clues: On the charms of statistics, and how mechanical models resembling gambling machines offer a link to a handy way to characterize log-normal distributions, which can provide deeper insight into variability and probability—normal or log-normal: That is the question _"
+  > Among other examples are size distributions of aerosols and clouds and parameters of turbulent processes. In the context of turbulence, the size of which is distributed log-normally (Limpert et al. 2000b)
 
 - [Maul et al. 2005 (Phys. Rev. B 72)](https://doi.org/10.1103/PhysRevB.72.245401)   
   "_Lognormal mass distributions of nanodiamonds from proportionate vapor growth_"
