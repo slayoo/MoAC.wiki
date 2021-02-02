@@ -4,3 +4,4 @@
 - py-cloud-parcel-model: https://github.com/emmasimp/py-cloud-parcel-model
 - PyBox: https://github.com/loftytopping/PyBox
 - superdroplet: https://github.com/darothen/superdroplet
+- PyCHAM: https://github.com/simonom/PyCHAM
