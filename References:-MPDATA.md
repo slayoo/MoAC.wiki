@@ -101,11 +101,14 @@
 - [Leonard 1979 (Computer Methods in Applied Mechanics and Engineering 19)](https://doi.org/10.1016/0045-7825(79)90034-3)   
   "_A stable and accurate convective modelling procedure based on quadratic upstream interpolation_"
 
-
-
-
-### modified equation analysis
+### modified equation analysis / method of differential approximation
+- [Hirt 1968 (J. Comput. Phys.)](https://doi.org/10.1016/0021-9991(68)90041-7)    
+  "_Heuristic stability theory for finite-difference equations_"
 - [Warming & Hyett 1974 (J. Comp. Phys. 14)](http://doi.org/10.1016/0021-9991(74)90011-4)   
   "_The modified equation approach to the stability and accuracy analysis of finite-difference methods_"
+- [Shokin 1983](https://books.google.pl/books?id=njNPAQAAIAAJ)   
+  "The Method of Differential Approximation_"
 - [Trangenstein 2009 (ISBN: 9780521877275)](https://services.math.duke.edu/~jliu/math226/book2.pdf)   
   "_Numerical Solution of Hyperbolic Partial Differential Equations_"
+- [Li & Yang 2013](http://dx.doi.org/10.1016/j.amc.2013.09.046)   
+  "_The von Neumann analysis and modified equation approach for finite difference schemes_"
