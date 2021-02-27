@@ -57,6 +57,8 @@
   "_Theoretical Aspects of Cloud Drop Distributions_"
 - [Gunn & Kinzer 1949 (J. Meteorology)](https://doi.org/10.1175/1520-0469(1949)006%3C0243:TTVOFF%3E2.0.CO;2)   
   "_The terminal velocity of fall for water droplets in stagnant air_"
+- [Schaefer 1949 (Chem. Rev. 44)](https://doi.org/10.1021/cr60138a004)    
+  "_The formation of ice crystals in the laboratory and the atmosphere_"
 
 ### 1950-s
 - [Best 1950 (QJRMS 76)](https://doi.org/10.1002/qj.49707632905)    
