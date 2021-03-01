@@ -123,6 +123,8 @@
   "_Importance of rain evaporation and continental convection in the tropical water cycle_"
 - [Rosenfeld et al. 2008 (Science 321)](https://doi.org/10.1126/science.1160606)    
   "_Flood or Drought: How Do Aerosols Affect Precipitation?_"
+- [Koren et al. 2008](https://doi.org/10.1126/science.1159185)   
+  "_Smoke invigoration versus inhibition of clouds over the Amazon_"
 - [Stevens & Feingold 2009 (Nature 461)](http://doi.org/10.1038/nature08281)    
   "_Untangling aerosol effects on clouds and precipitation in a buffered system_"
 
