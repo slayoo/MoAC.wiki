@@ -26,6 +26,12 @@
     
   > The only mathematical papers on the subject appear to be one by [Kolmogorov_1941]() and another by [Halmos_1944]().
 
+### 1960-ties:
+
+- [Kovetz 1969](https://doi.org/10.1175/1520-0469(1969)026%3C0302:AASFTC%3E2.0.CO;2)   
+  "An Analytical Solution for the Change of Cloud and Fog Droplet Spectra Due to Condensation"    
+  > There are both theoretical and experimental resons to believe that the distribution of condensation nuclei, from which the newly created droplets are formed, is a log-normal one (e.g., Fletcher, 1962, chap. 4).
+
 ### 1970-ties:
 
 - [Bencala & Seinfeld 1976 (Atmos. Env. 10)](https://doi.org/10.1016/0004-6981(76)90200-6)   
