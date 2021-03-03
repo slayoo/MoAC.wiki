@@ -28,6 +28,14 @@
 
 ### 1960-ties:
 
+- [Fletcher 1962]()   
+  "The Physics of Rainclouds"
+  > A somewhat different approach has been adopted by Levin (1954b) who remarks that in fact all observed drop size-distributions are very close to log-normal distribution typical of most collections of particles having a common origin (see chapter 4). He further pointed out that both the Marshall-Palmer distribution (7.19) and that used by Khrgian, Mazin and Cao (1952), namely ... are close approximations to the log-normal distribution at values of x rather greater than the median value. The log-normal distribution has the further advantage of limiting the number of very small drops in the distribution, a feture found in the observations ... but not shown by either of the distributions.
+
+  > It is physically reasonable that the distribution should be log-normal, but as yet no more detailed description can be given.
+
+  > As with most dispersion processes, the size-distribution is, to a first approximation, log-normal (see fig. 4.1.). 
+
 - [Kovetz 1969](https://doi.org/10.1175/1520-0469(1969)026%3C0302:AASFTC%3E2.0.CO;2)   
   "An Analytical Solution for the Change of Cloud and Fog Droplet Spectra Due to Condensation"    
   > There are both theoretical and experimental resons to believe that the distribution of condensation nuclei, from which the newly created droplets are formed, is a log-normal one (e.g., Fletcher, 1962, chap. 4).
