@@ -5,3 +5,4 @@
 - PyBox: https://github.com/loftytopping/PyBox
 - superdroplet: https://github.com/darothen/superdroplet
 - PyCHAM: https://github.com/simonom/PyCHAM
+- fv3gfs-wrapper: https://github.com/VulcanClimateModeling/fv3gfs-wrapper
