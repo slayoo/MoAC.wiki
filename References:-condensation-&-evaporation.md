@@ -107,7 +107,7 @@ Undergoing Diffusional Growth in Different Regimes_"
   "_Clark's partially implicit method for efficient solution of the condensation equations_"
 
 ### Eulerian spectrum discretisation issues in condensation/evaporation:
-see [MPyDATA wiki](https://github.com/atmos-cloud-sim-uj/MPyDATA/wiki/References/_edit#upwind-mpdata-and-other-transport-solvers-for-condensational-growth)
+see [MPyDATA wiki](https://github.com/atmos-cloud-sim-uj/MoAC/wiki/References:-MPDATA#upwind-mpdata-and-other-transport-solvers-for-condensational-growth)
 
 ### analytical solutions for drop growth:
 - [Kovetz 1969 (J. Atmos. Sci. 26)](https://10.1175/1520-0469(1969)026<0302:AASFTC>2.0.CO;2)    
