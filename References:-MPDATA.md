@@ -37,6 +37,8 @@
   "_Broadening of Modeled Cloud Droplet Spectra Using Bin Microphysics in an Eulerian Spatial Domain_"
 - [Wei et al. 2020 (MDPI Atmosphere)](https://doi.org/10.3390/atmos11060632)   
   "_A Lagrangian Advection Scheme for Solving Cloud Droplet Diffusion Growth_"
+- [Lee et al. 2021 (JAS)](https://doi.org/10.1175/JAS-D-20-0213.1)   
+  "_An evaluation of size-resolved cloud microphysics scheme numerics for use with radar observations Part II: Condensation and evaporation_"
 
 ### advection-diffusion as advection-only transport:
 - [Lange 1978 (J. Appl. Meteorol. 17)](https://doi.org/10.1175/1520-0450(1978)017%3C0320:ATDPIC%3E2.0.CO;2)   
