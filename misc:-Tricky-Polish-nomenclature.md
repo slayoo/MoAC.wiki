@@ -42,6 +42,7 @@
   * sink term
   * stencil (numerics)
 ## T
+  * thermal (noun)
   * tracer
 ## U
   * upwind/upstream scheme
