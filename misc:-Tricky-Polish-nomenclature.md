@@ -7,6 +7,7 @@
 ## B
   * benchmark
   * breakup
+  * bubble (convection)
 ## C
   * continuous integration
 ## D
