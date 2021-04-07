@@ -3,6 +3,8 @@
   "_Experimenta & observationes de congelatione aquæ in vacuo factæ_" 
 - [Darwin 1788 (Phil. Trans. Roy. Soc. London 78)](https://doi.org/10.1098/rstl.1788.0005)   
     "_Frigorific experiments on the mechanical expansion of air, explaining the cause of the great degree of cold on the summits of high mountains, the sudden condensation of aerial vapour, and of the perpetual mutability of atmospheric heat_"
+- [Hutton 1788 (Trans. Roy. Soc. Edi. 1)](https://doi.org/10.1017/S0080456800029136)    
+  "The Theory of Rain"
 - [Dalton 1793 (link to 2nd edition of 1834)](https://books.google.com/books?id=Ot8KAAAAIAAJ)   
   "_Meteorological Observations and Essays_"
 
