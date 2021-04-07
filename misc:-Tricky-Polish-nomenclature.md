@@ -20,6 +20,8 @@
   * Hoppel gap
 ## I
   * intermitence
+## L
+  * lateral mixing
 ## M
   * moisture
 ## N
