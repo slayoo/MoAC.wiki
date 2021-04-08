@@ -105,6 +105,14 @@
   "_Artificial Nucleation of Cumulus Clouds_"
 - [Rooth 1957 (Tellus 9)](https://doi.org/10.3402/tellusa.v9i3.9104)   
   "_On a Special Aspect of the Condensation Processand its Importance in the Treatment of Cloud Particle Growth_"
+- [Squires 1958](https://doi.org/10.1111/j.2153-3490.1958.tb02025.x)    
+  "_Penetrative downdrafts in cumuli_"
+- [Squires 1958](https://doi.org/10.1111/j.2153-3490.1958.tb02011.x)   
+  "_The Microstructure and Colloidal Stability of Warm Clouds. Part I — The Relation between Structure and Stability_"
+- [Squires 1958](https://doi.org/10.1111/j.2153-3490.1958.tb02012.x)   
+  "_The Microstructure and Colloidal Stability of Warm Clouds: Part II — The Causes of the Variations in Microstructure_"
+- [Warner & Squires 1958](https://doi.org/10.1111/j.2153-3490.1958.tb02026.x)   
+  "_Liquid Water Content and the Adiabatic Model of Cumulus Development_"
 - [Twomey 1959 (Pure Appl. Geophys.)](http://doi.org/10.1007/BF01993560)   
   "_The nuclei of natural cloud formation part II: The supersaturation in natural clouds and the variation of cloud droplet concentration_"
 - [Welander 1959 (Tellus 11)](https://doi.org/10.3402/tellusa.v11i2.9299)   
