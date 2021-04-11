@@ -24,6 +24,9 @@
 - Maxwell 1877
 - Aitken 1880
 - [Raoult 1886 (C. R. Acad. Sci., 103(2))](https://gallica.bnf.fr/ark:/12148/bpt6k3059r/f1127) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=4573598374643433283)
+- [von Bezold 1888 (Proc. Royal  Prussian Acad. Sci.)](#)    
+  "_On the thermo-dynamics  of the atmosphere_"   
+  (English translation Abbe, C. The mechanics of the earth's atmosphere. Smithsonian Miscellaneous Collections, no 843, 1893, 212–242.)
 
 ### 1910-s
 - [Wegener 1911 ("Thermodynamik der Atmosphäre")](http://www.worldcat.org/oclc/39667532)
