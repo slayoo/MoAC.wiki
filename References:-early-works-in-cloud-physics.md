@@ -108,6 +108,8 @@
   "_Artificial Nucleation of Cumulus Clouds_"
 - [Rooth 1957 (Tellus 9)](https://doi.org/10.3402/tellusa.v9i3.9104)   
   "_On a Special Aspect of the Condensation Processand its Importance in the Treatment of Cloud Particle Growth_"
+- [McDonalnd 1958 (Adv. Geophys.)](https://doi.org/10.1016/S0065-2687(08)60079-5)    
+  "The physics of cloud modification"
 - [Squires 1958](https://doi.org/10.1111/j.2153-3490.1958.tb02025.x)    
   "_Penetrative downdrafts in cumuli_"
 - [Squires 1958](https://doi.org/10.1111/j.2153-3490.1958.tb02011.x)   
