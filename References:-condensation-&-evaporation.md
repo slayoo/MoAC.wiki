@@ -64,6 +64,8 @@
 - [Gelbard 1990](https://doi.org/10.1080/02786829008959355)
 - [Kulmala et al. 1992](https://doi.org/10.1016/0021-8502%2892%2990362-Y)
 - [Srivastava 1991](http://doi.org/10.1175/1520-0469%281991%29048<1596%3AGOCDBC>2.0.CO%3B2)
+- [Vesala 1997](https://doi.org/10.1016/S0021-8502(96)00461-2)    
+  "_Models for condensational growth and evaporation of binary aerosol particles_"
 - [Çelik and Marwitz 1999](https://doi.org/10.1175/1520-0469%281999%29056%3C3091:DSBBRP%3E2.0.CO;2)
 - [Wood et al. 2002](https://doi.org/10.1175/1520-0469%282002%29059%3C2681:HIITSR%3E2.0.CO;2)
 - [Pego 2007](http://www.math.cmu.edu/CNA/Publications/publications2006/001abs/001abs.html)   
