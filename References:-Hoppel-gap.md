@@ -1,3 +1,7 @@
+### general references:
+- [Burkholder et al. 2015](https://jpldataeval.jpl.nasa.gov/pdf/JPL_Publication_15-10.pdf)   
+  "Chemical Kinetics and Photochemical Data for Use in Atmospheric Studies"
+
 ### Hoppel gap:
 - [Hoppel et al. 1990 (J. Geophys. Res., 95)](http://doi.org/10.1029/JD095iD04p03659)
   cited by: [Google Scholar](https://scholar.google.com/scholar?cites=17806600625527043045)   
