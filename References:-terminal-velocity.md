@@ -3,3 +3,5 @@
   "_The terminal velocity of fall for water droplets in stagnant air_"
 - [Simmel et al. 2002 (Atmos. Res.)](https://doi.org/10.1016/S0169-8095(01)00131-4)    
   "_Numerical solution of the stochastic collection equation—comparison of the Linear Discrete Method with other methods_"
+- [Thurai et al. 2021](https://doi.org/10.5194/asr-18-33-2021)   
+  "_Raindrop fall velocity in turbulent flow: an observational study_"
