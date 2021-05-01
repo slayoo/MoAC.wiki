@@ -31,6 +31,8 @@
 - [Scott 1968 (J. Atmos. Sci. 25)](http://doi.org/10.1175/1520-0469%281968%29025<0054%3AASOCDC>2.0.CO%3B2)
 - [Aldous 1999 (Bernoulli 5)](https://projecteuclid.org/euclid.bj/1173707093)    
   "_Deterministic and stochastic models for coalescence (aggregation and coagulation): a review of the mean-field theory for probabilists_"
+- [Pego 2007](https://www.math.cmu.edu/CNA/Publications/publications2006/001abs/06-CNA-001.pdf)    
+  "_LECTURES ON DYNAMICS IN MODELS OF COARSENING AND COAGULATION_"
 - [Hansen 2018 (Chapter 8 in "Statistical Physics of Nanoparticles in the Gas Phase")](http://doi.org/10.1007/978-3-319-90062-9_8)
 
 ### sol-gel transition (and limits of Smoluchowski eq.):
