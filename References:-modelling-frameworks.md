@@ -3,6 +3,8 @@
   "_A new aspect of coalescence theory_"
 - [Williams & Wojtowicz 1982](https://doi.org/10.1175/1520-0450(1982)021%3C1042:ASMFDS%3E2.0.CO;2)    
   "_A Simple Model for Droplet Size Distribution in Atmospheric Clouds_"
+- [Reuter 1988](https://doi.org/10.1175/1520-0469(1988)045%3C0765:TCKFTF%3E2.0.CO;2)   
+  "_The collection kernel for two falling cloud drops subjected to random perturbations in a turbulent air flow: a stochastic model_"
 - [Provata & Nicolis 1994](https://doi.org/10.1007/BF02186807)    
   "_A microscopic aggregation model of droplet dynamics in warm clouds_" 
 - [Wu & McFarquhar 2018](https://doi.org/10.1175/JAS-D-17-0164.1)    
