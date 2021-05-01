@@ -68,6 +68,8 @@
 ### 1950-s
 - [Best 1950 (QJRMS 76)](https://doi.org/10.1002/qj.49707632905)    
   "_Empirical formulae for the terminal velocity of water drops falling through the atmosphere_"
+- [Bowen 1950](https://doi.org/10.1071/CH9500193)   
+  "_The Fomation of Rain by Coalescence_"
 - [Tsuji 1950 (J. Meteorol. Soc. Jpn Ser. II 28)](https://doi.org/10.2151/jmsj1923.28.4_122)   
   "_On the Growth of Cloud Particles and the Degree of Supersaturation in Convective Clouds_"
 - [Frank 1950 (Proc. Royal Soc. A)](http://doi.org/10.1098/rspa.1950.0080)   
@@ -78,6 +80,8 @@
   "_A laboratory investigation of the coalescence between large and small water-drops_"
 - [Ludlam 1951 (QJRMS 77)](https://doi.org/10.1002/qj.49707733306)   
   "_The production of showers by the coalescence of cloud droplets_"
+- [Bowen 1952](https://doi.org/10.1002/qj.49707833505)   
+  "_A new method of stimulating convective clouds to produce rain and hail_"
 - [Havens 1952](https://apps.dtic.mil/dtic/tr/fulltext/u2/006880.pdf)     
   "_History of Project Cirrus_"
 - [Ludlam 1952 (QJRMS 78)](http://doi.org/10.1002/qj.49707833805)   
