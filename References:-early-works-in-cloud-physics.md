@@ -31,6 +31,10 @@
 ### 1910-s
 - [Wegener 1911 ("Thermodynamik der Atmosphäre")](http://www.worldcat.org/oclc/39667532)
 - [Berget 1914 ("Les problèmes de l'atmosphère")](https://archive.org/details/lesproblmesdela00berggoog/page/n10)
+- [Smoluchowski 1916a](https://fbc.pionier.net.pl/id/oai:jbc.bj.uj.edu.pl:387533)   
+  "_Drei Vorträge über Diffusion, Brownsche Molekularbewegung und Koagulation von Kolloidteilchen (1/2)_"
+- [Smoluchowski 1916b](https://fbc.pionier.net.pl/id/oai:jbc.bj.uj.edu.pl:387534)   
+  "_Drei Vorträge über Diffusion, Brownsche Molekularbewegung und Koagulation von Kolloidteilchen (2/2)_"
 - [Rudzki 1917 ("Zasady Meteorologii")](http://pbc.gda.pl/dlibra/docmetadata?id=18434)
 - [Dines 1917 (QJRMS 43)](https://doi.org/10.1002/qj.49704318203)   
   "_The heat balance of the atmosphere_"
