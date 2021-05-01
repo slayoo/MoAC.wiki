@@ -25,6 +25,8 @@
 - [Smoluchowski 1916b (Phys. Z. 17(23))](https://jbc.bj.uj.edu.pl/dlibra/publication/411755/edition/387533/content)
 - [Chandrasekhar 1943 (Rev. Mod. Phys. 15)](https://doi.org/10.1103/RevModPhys.15.1)
 - Golovin 1963 (Bull. Acad. Sci. SSSR Geophys. Ser.)
+- Drake 1972   
+  "_A general mathematical survey of the coagulation equation._"
 - [Long 1974 (J. Atmos. Sci.)](http://doi.org/10.1175/1520-0469%281974%29031<1040%3ASTTDCE>2.0.CO%3B2)
 - [Scott 1968 (J. Atmos. Sci. 25)](http://doi.org/10.1175/1520-0469%281968%29025<0054%3AASOCDC>2.0.CO%3B2)
 - [Aldous 1999 (Bernoulli 5)](https://projecteuclid.org/euclid.bj/1173707093)    
