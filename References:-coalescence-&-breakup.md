@@ -7,6 +7,8 @@
 ### non-SDM stochastic approaches for coagulation:
 - [Gillespie 1972 (JAS)](https://doi.org/10.1175/1520-0469(1972)029%3C1496:TSCMFC%3E2.0.CO;2)    
   "_The stochastic coalescence model for cloud droplet growth_"
+- [Robertson 1974 (JAS)](https://doi.org/10.1175/1520-0469(1974)031%3C1344:MCSODG%3E2.0.CO;2)   
+  "_Monte Carlo simulations of drop growth by accretion_"
 - [Kolodko and Sabelfeld 2003](http://doi.org/10.1163/156939603322601950)
 - [Maisels et al. 2004](http://doi.org/10.1016/j.ces.2004.02.015)
 - [Zsom & Dullemond 2008](http://doi.org/10.1051/0004-6361:200809921)
