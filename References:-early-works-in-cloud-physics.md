@@ -88,6 +88,8 @@
   "_The production of showers by the growth of ice particles_"
 - [Squires 1952 (Aust. J. Sci. Res)](http://doi.org/10.1071/CH9520059)   
   "_The Growth of Cloud Drops by Condensation. I. General Characteristics_"
+- [Bowen 1953](https://doi.org/10.1071/PH530490)   
+  "_The influence of meteor dust on rainfall_"
 - [Melzak 1953 (Quart. J. Appl. Math., 11)](https://www.jstor.org/stable/43634040)    
   "The effect of coalescence in certain collision processes"
 - [Fritz 1954 (J. Meteorol. 11)](https://doi.org/10.1175/1520-0469(1954)011%3C0291:SOSEBC%3E2.0.CO;2)   
