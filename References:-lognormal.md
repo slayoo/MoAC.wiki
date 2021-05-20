@@ -46,7 +46,17 @@
   "_On frequency distributions of air pollutant concentrations_"
   > Air pollutant concentration frequency distributions are the result of complex phenomena. The direct prediction of these distributions does not appear to be possible.Observed data are generally represented as log-normal, although other common statistical  distributions  are  capable  of  representing  the  data  as  well  as  or  better  than the  log-normal.  The  **log-normal  is  convenient  because  the  mean  and  variance  can be easily determined** from a log-probability plot of the data. The fundamental question  of  why  concentration  distributions  tend  to  be  approximately  log-normal  cannot  be  answered  unequivocally.  The  persistence  of  log-normality  for  all  averaging times can be explained if the raw data are themselves log-normally distributed. The log-normality of the raw data, i.e. the instantaneous concentrations, can be shown to  result  if  **wind  speed  is  log-normally  distributed**.  Conventional  models  for  mean concentrations,  such  as  the  Gaussian  plume  and  eddy  diffusion,  can  also  lead  to log-normality for concentration distributions if the wind speeds are log-normal.
 
+### 1980-ties
+
+- [Lee et al. 1997 (Aerosol Sci. Technol.)](https://doi.org/10.1080/02786828408958993)   
+  "Log-normally preserving size distribution for Brownian coagulation in the free-molecule regime"   
+  > TODO
+
 ### 1990-ties:
+
+- [Lee et al. 1997 (J. Colloid Interface Sci.)](https://doi.org/10.1006/jcis.1997.4773)   
+  "The log-normal size distribution theory for Brownian coagulation in the low Knudsen number regime"    
+  > TODO
 
 - [Söderlund et al 1998 (Phys. Rev. Lett. 80)](https://doi.org/10.1103/PhysRevLett.80.2386)   
   "Lognormal Size Distributions in Particle Growth Processes without Coagulation"
