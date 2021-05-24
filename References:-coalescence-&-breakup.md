@@ -21,8 +21,8 @@
   "_A Stochastic Weighted Particle Method for Coagulation--Advection Problems_"
 
 ### Smoluchowski equation:
-- [Smoluchowski 1916a (Phys. Z. 17(22))](https://jbc.bj.uj.edu.pl/dlibra/publication/411756/edition/387534/content) 
-- [Smoluchowski 1916b (Phys. Z. 17(23))](https://jbc.bj.uj.edu.pl/dlibra/publication/411755/edition/387533/content)
+- [Smoluchowski 1916a (Phys. Z. 17(22))](https://fbc.pionier.net.pl/id/oai:jbc.bj.uj.edu.pl:387533) 
+- [Smoluchowski 1916b (Phys. Z. 17(23))](https://fbc.pionier.net.pl/id/oai:jbc.bj.uj.edu.pl:387534)
 - [Chandrasekhar 1943 (Rev. Mod. Phys. 15)](https://doi.org/10.1103/RevModPhys.15.1)
 - Golovin 1963 (Bull. Acad. Sci. SSSR Geophys. Ser.)
 - Drake 1972   
