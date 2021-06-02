@@ -48,7 +48,11 @@
 
 ### 1980-ties
 
-- [Lee et al. 1997 (Aerosol Sci. Technol.)](https://doi.org/10.1080/02786828408958993)   
+- [Low & List 1982](#)
+  "TODO"
+  > TODO
+
+- [Lee et al. 1984 (Aerosol Sci. Technol.)](https://doi.org/10.1080/02786828408958993)   
   "Log-normally preserving size distribution for Brownian coagulation in the free-molecule regime"   
   > TODO
 
