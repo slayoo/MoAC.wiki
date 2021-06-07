@@ -11,6 +11,8 @@
 ### colescence vs. droplet charge:
 - [Ochs III & Czys 1987 (Nature 327)](https://doi.org/10.1038/327606a0)   
   "_Charge effects on the coalescence of water drops in free fall_"
+- [Gabyshev & Fedorets 2021](https://doi.org/10.1016/j.elstat.2021.103596)   
+  "_Electrically induced coalescence of droplet clusters in external electric fields_"
 
 ### measurements:
 - [Beard, Ochs III & Twohy 2004](https://doi.org/10.1029/2004GL020465)    
