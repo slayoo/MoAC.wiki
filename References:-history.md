@@ -8,6 +8,8 @@
 
 ### biographies:
 - [on Maurycy Pius Rudzki by Jackowski & Krzemień (Hist. Geo Space. Sci. 7)](https://doi.org/10.5194/hgss-7-23-2016)
+- [Szpecht 1939](https://kpbc.umk.pl/publication/75254)   
+  "_Wśród fizyków polskich_" (incl. chapters on Smoluchowski and Rudzki)
 
 ### miscellanea:
 - [Thorpe, Volkert & Ziemiański 2003 (BAMS 84)](https://doi.org/10.1175/BAMS-84-4-471)   
