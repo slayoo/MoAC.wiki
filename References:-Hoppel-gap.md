@@ -26,3 +26,8 @@
 - [Zheng et al. 2021](https://doi.org/10.1038/s41467-020-20773-1)   
   "_New particle formation in the remote marine boundary layer_"
 
+### pH in clouds:
+- [Havala et al. 2020](https://acp.copernicus.org/articles/20/4809/2020/)   
+  "The acidity of atmospheric particles and clouds"
+- [Song & Osada 2021](https://doi.org/10.1016/j.atmosenv.2021.118605)
+  "_Direct measurement of aerosol acidity using pH testing paper and hygroscopic equilibrium under high relative humidity_"
