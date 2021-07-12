@@ -171,3 +171,5 @@
   "_Short-term tests validate long-term estimates of climate change_"
 - [Abbott & Cronin 2021](https://doi.org/10.1126/science.abc5181)    
   "_Aerosol invigoration of atmospheric convection through increases in humidity_"
+- [Sullivan & Voigt 2021](https://www.nature.com/articles/s43247-021-00206-7)   
+  "_Ice microphysical processes exert a strong control on the simulated radiative energy budget in the tropics_"
