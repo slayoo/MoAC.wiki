@@ -48,10 +48,14 @@
   "_Contrail formation in aircraft wakes_"
 - [Shirgaonkar & Lele 2006](https://doi.org/10.2514/6.2006-1414)   
   "_Large Eddy Simulation of Early Stage Contrails: Effect of Atmospheric Properties_"
-- [Sölch & Kärcher 2010](https://doi.org/10.1002/qj.689)
-- [Sölch & Kärcher 2011](https://doi.org/10.1002/qj.764)
-- [Unterstrasser & Sölch 2014](http://doi.org/10.5194/gmd-7-695-2014)
+- [Sölch & Kärcher 2010](https://doi.org/10.1002/qj.689)    
+  "_A large-eddy model for cirrus clouds with explicit aerosol and ice microphysics and Lagrangian ice particle tracking_"
+- [Sölch & Kärcher 2011](https://doi.org/10.1002/qj.764)    
+  "_Process-oriented large-eddy simulations of a midlatitude cirrus cloud system based on observations_"
+- [Unterstrasser & Sölch 2014](http://doi.org/10.5194/gmd-7-695-2014)    
+  "_Optimisation of the simulation particle number in a Lagrangian ice microphysical model _"
 - [Unterstrasser 2014](https://doi.org/10.1002/2013JD021418)    
+  "_Large-eddy simulation study of contrail microphysics and geometry during the vortex phase and consequences on contrail-to-cirrus transition_"
 - [Unterstrasser 2016 (Atmos. Chem. Phys.)](http://doi.org/10.5194/acp-16-2059-2016)    
   "_Properties of young contrails – a parametrisation based on large-eddy simulations_"
 - [Brdar & Seifert 2018](https://doi.org/10.1002/2017MS001167)    
