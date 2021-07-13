@@ -53,7 +53,7 @@
 - [Sölch & Kärcher 2011](https://doi.org/10.1002/qj.764)    
   "_Process-oriented large-eddy simulations of a midlatitude cirrus cloud system based on observations_"
 - [Unterstrasser & Sölch 2014](http://doi.org/10.5194/gmd-7-695-2014)    
-  "_Optimisation of the simulation particle number in a Lagrangian ice microphysical model _"
+  "_Optimisation of the simulation particle number in a Lagrangian ice microphysical model_"
 - [Unterstrasser 2014](https://doi.org/10.1002/2013JD021418)    
   "_Large-eddy simulation study of contrail microphysics and geometry during the vortex phase and consequences on contrail-to-cirrus transition_"
 - [Unterstrasser 2016 (Atmos. Chem. Phys.)](http://doi.org/10.5194/acp-16-2059-2016)    
