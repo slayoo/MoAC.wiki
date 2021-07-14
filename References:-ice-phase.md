@@ -10,12 +10,19 @@
 ### stochasticity:
 - [Vali & Stansbury 1966 (Can. J. Phys.)](https://doi.org/10.1139/p66-044)    
   "_Time-dependant characteristics of the heterogeneous nucleation of ice_"
+- [Vali 1994](https://doi.org/10.1175/1520-0469(1994)051%3C1843:FRDTHN%3E2.0.CO;2)    
+  "_Freezing rate due to heterogeneous nucleation_"
 - [Koop et al. 1997 (J. Phys. Chem. A 101)](https://doi.org/10.1021/jp9626531)   
   "_Freezing of HNO3/H2SO4/H2O Solutions at Stratospheric Temperatures:  Nucleation Statistics and Experiments_"
 - [Vali 2008 (Atmos. Chem. Phys.)](https://doi.org/10.5194/acp-8-5017-2008)   
   "_Repeatability and randomness in heterogeneous freezing nucleation_"
 - [Vali 2014 (Atmos. Chem. Phys.)](http://dx.doi.org/10.5194/acp-14-5271-2014)    
   "_Interpretation of freezing nucleation experiments: singular and stochastic; sites and surface_"
+
+### Monte-Carlo simulation:
+- [Vali 1971](https://doi.org/10.1175/1520-0469(1971)028%3C0402:QEOERA%3E2.0.CO;2)    
+  "_Quantitative Evaluation of Experimental Results an the Heterogeneous Freezing Nucleation of Supercooled Liquids_"
+  > Consecutive sets of numbers were assigned to each successive temperature interval in proportion to the assumed concentrations for the intervals. Random numbers generated in the computer were then compared to the assigned numbers and the temperatures to which those numbers belonged were taken as the freezing temperatures of drops.
 
 ### parameterisations of immersion freezing:
 - as a function of water activity (ABIFM):
