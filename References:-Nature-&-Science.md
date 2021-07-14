@@ -59,6 +59,8 @@
   "_The formation of rain in convective clouds_"
 - [Schwartz 1988 (Nature 336)](https://doi.org/10.1038/336441a0)   
   "_Are global cloud albedo and climate controlled by marine phytoplankton?_"
+- [Chandler et al. 1988 (Nature 336)](https://doi.org/10.1038/336562a0)    
+  "_Measurements of H2O2 and SO2 in clouds and estimates of their reaction rate_"
 - [Ramanathan et al. 1989 (Science 243)](https://doi.org/10.1126/science.243.4887.57)   
   "_Cloud-Radiative Forcing and Climate: Results from the Earth Radiation Budget Experiment_"
 - [Albrecht 1989 (Science 245)](https://doi.org/10.1126/science.245.4923.1227)    
