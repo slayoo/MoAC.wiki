@@ -1,3 +1,7 @@
+### measurement-LES corroboration:
+- [Fridlind et al. 2012](https://doi.org/10.1175/JAS-D-11-052.1)   
+  "_A FIRE-ACE/SHEBA Case Study of Mixed-Phase Arctic Boundary Layer Clouds: Entrainment Rate Limitations on Rapid Primary Ice Nucleation Processes_"
+
 ### particle-based modelling:
 - [Jensen & Pfister 2004 (J. Geophys. Res. 109)](http://doi.org/10.1029/2003JD004022)   
   "_Transport and freeze‐drying in the tropical tropopause layer_"
