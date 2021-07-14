@@ -23,6 +23,9 @@
 - [Vali 1971](https://doi.org/10.1175/1520-0469(1971)028%3C0402:QEOERA%3E2.0.CO;2)    
   "_Quantitative Evaluation of Experimental Results an the Heterogeneous Freezing Nucleation of Supercooled Liquids_"
   > Consecutive sets of numbers were assigned to each successive temperature interval in proportion to the assumed concentrations for the intervals. Random numbers generated in the computer were then compared to the assigned numbers and the temperatures to which those numbers belonged were taken as the freezing temperatures of drops.
+- [Shima et al. 2020 (Geosci. Model Dev.)](https://doi.org/10.5194/gmd-13-4107-2020)   
+  "_Predicting the morphology of ice particles in deep convection using the super-droplet method: development and evaluation of SCALE-SDM 0.2.5-2.2.0, -2.2.1, and -2.2.2_"
+  > The freezing temperature Tfz corresponds to the highest temperature at which the first INAS appears on the insoluble substance's surface. Let A_insol be the insoluble substance's surface area. Then, the probability that Tfz is larger than T can be calculated as P(T_fz > T)=1−exp[−A_insol n_S(T)]... We can determine Tfz by selecting a random number that follows this probability distribution.
 
 ### parameterisations of immersion freezing:
 - as a function of water activity (ABIFM):
