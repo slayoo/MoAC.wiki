@@ -20,14 +20,14 @@
   - [Knopf & Alpert 2013 (Farad. Discuss.)](https://doi.org/10.1039/C3FD00035D)    
     "_A water activity based model of heterogeneous ice nucleation kinetics for freezing of water and aqueous solution droplets_"
 - as a function of temperature (INAS / singular hypothesis / deterministic approach):
-  - [Connolly et al. 2009](https://doi.org/10.5194/acp-9-2805-2009)
+  - [Connolly et al. 2009](https://doi.org/10.5194/acp-9-2805-2009)    
     "_Studies of heterogeneous freezing by three different desert dust samples_" 
   - [DeMott et al. 2010](https://doi.org/10.1073/pnas.0910818107)     
     "_Predicting global atmospheric ice nuclei distributions and their impacts on climate_"
-  - [Niemand et al. 2012](https://doi.org/10.1175/JAS-D-11-0249.1)
+  - [Niemand et al. 2012](https://doi.org/10.1175/JAS-D-11-0249.1)    
     "_A particle-surface-area-based parameterization of immersion freezing on desert dust particles_"
   - [DeMott et al 2015 (Atmos. Chem. Phys.)](https://doi.org/10.5194/acp-15-393-2015)    
-    "_Integrating laboratory and field data to quantify the immersion freezing ice nucleation activity of mineral dust particles _" 
+    "_Integrating laboratory and field data to quantify the immersion freezing ice nucleation activity of mineral dust particles_" 
 
 ### measurement-LES corroboration:
 - [Fridlind et al. 2012](https://doi.org/10.1175/JAS-D-11-052.1)   
