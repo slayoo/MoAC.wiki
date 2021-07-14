@@ -51,6 +51,10 @@
 - [Sheikh et al. 2020 (J. Fluid Mech.)](https://doi.org/10.1017/jfm.2019.1041)    
   "Importance of fluid inertia for the orientation of spheroids settling in turbulent flow"
 
+### bacteria:
+- [Vali et al. 1976](https://doi.org/10.1175/1520-0469(1976)033%3C1565:BINPIB%3E2.0.CO;2)    
+  "_Biogenic Ice Nuclei. Part II: Bacterial Sources_"
+
 ### measurement-LES corroboration:
 - [Fridlind et al. 2012](https://doi.org/10.1175/JAS-D-11-052.1)   
   "_A FIRE-ACE/SHEBA Case Study of Mixed-Phase Arctic Boundary Layer Clouds: Entrainment Rate Limitations on Rapid Primary Ice Nucleation Processes_"
