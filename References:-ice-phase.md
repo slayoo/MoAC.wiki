@@ -41,6 +41,14 @@
   - [DeMott et al 2015 (Atmos. Chem. Phys.)](https://doi.org/10.5194/acp-15-393-2015)    
     "_Integrating laboratory and field data to quantify the immersion freezing ice nucleation activity of mineral dust particles_" 
 
+### sedimentation & collisions:
+- [Jucha et al. 2018](https://doi.org/10.1103/PhysRevFluids.3.014604)    
+  "_Settling and collision between small ice crystals in turbulent flows_"
+- [Naso et al. 2018 (J. Fluid Mech.)](https://doi.org/10.1017/jfm.2018.238)    
+  "_Collision rate of ice crystals with water droplets in turbulent flows_"
+- [Sheikh et al. 2020 (J. Fluid Mech.)](https://doi.org/10.1017/jfm.2019.1041)    
+  "Importance of fluid inertia for the orientation of spheroids settling in turbulent flow"
+
 ### measurement-LES corroboration:
 - [Fridlind et al. 2012](https://doi.org/10.1175/JAS-D-11-052.1)   
   "_A FIRE-ACE/SHEBA Case Study of Mixed-Phase Arctic Boundary Layer Clouds: Entrainment Rate Limitations on Rapid Primary Ice Nucleation Processes_"
