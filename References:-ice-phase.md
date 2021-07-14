@@ -1,4 +1,6 @@
 ### terminology:
+- Vali 1985 ([BAMS](https://www.jstor.org/stable/26224596), J. Rech. Atmos., [J. Aerosol Sci.](https://doi.org/10.1016/0021-8502(85)90009-6))    
+  "_Nucleation terminology_"
 - [Vali et al. 2015](https://doi.org/10.5194/acp-15-10263-2015)    
   "Technical Note: A proposal for ice nucleation terminology "
 
