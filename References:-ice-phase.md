@@ -1,6 +1,13 @@
+### aerosol size/composition/mixing state vs. IN
+- [Riemer et al. 2019](https://doi.org/10.1029/2018RG000615)   
+  "Aerosol Mixing State: Measurements, Modeling, and Impacts"
+  > 6.3.2 Mixing State Impacts on Ice Nucleating Particles (INPs)
+
 ### measurement-LES corroboration:
 - [Fridlind et al. 2012](https://doi.org/10.1175/JAS-D-11-052.1)   
   "_A FIRE-ACE/SHEBA Case Study of Mixed-Phase Arctic Boundary Layer Clouds: Entrainment Rate Limitations on Rapid Primary Ice Nucleation Processes_"
+- [Savre & Ekman 2015](https://doi.org/10.1002/2014JD023006)   
+  "_Large-eddy simulation of three mixed-phase cloud events during ISDAC: Conditions for persistent heterogeneous ice formation_"
 
 ### particle-based modelling:
 - [Jensen & Pfister 2004 (J. Geophys. Res. 109)](http://doi.org/10.1029/2003JD004022)   
