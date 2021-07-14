@@ -1,7 +1,33 @@
-### aerosol size/composition/mixing state vs. IN
+### terminology:
+- [Vali et al. 2015](https://doi.org/10.5194/acp-15-10263-2015)    
+  "Technical Note: A proposal for ice nucleation terminology "
+
+### aerosol size/composition/mixing state vs. IN:
 - [Riemer et al. 2019](https://doi.org/10.1029/2018RG000615)   
   "Aerosol Mixing State: Measurements, Modeling, and Impacts"
   > 6.3.2 Mixing State Impacts on Ice Nucleating Particles (INPs)
+
+### stochasticity:
+- [Koop et al. 1997 (J. Phys. Chem. A 101)](https://doi.org/10.1021/jp9626531)   
+  "_Freezing of HNO3/H2SO4/H2O Solutions at Stratospheric Temperatures:  Nucleation Statistics and Experiments_"
+- [Vali 2008 (Atmos. Chem. Phys.)](https://doi.org/10.5194/acp-8-5017-2008)   
+  "_Repeatability and randomness in heterogeneous freezing nucleation_"
+- [Vali 2014 (Atmos. Chem. Phys.)](http://dx.doi.org/10.5194/acp-14-5271-2014)    
+  "_Interpretation of freezing nucleation experiments: singular and stochastic; sites and surface_"
+
+### parameterisations of immersion freezing:
+- as a function of water activity (ABIFM):
+  - [Knopf & Alpert 2013 (Farad. Discuss.)](https://doi.org/10.1039/C3FD00035D)    
+    "_A water activity based model of heterogeneous ice nucleation kinetics for freezing of water and aqueous solution droplets_"
+- as a function of temperature (INAS / singular hypothesis / deterministic approach):
+  - [Connolly et al. 2009](https://doi.org/10.5194/acp-9-2805-2009)
+    "_Studies of heterogeneous freezing by three different desert dust samples_" 
+  - [DeMott et al. 2010](https://doi.org/10.1073/pnas.0910818107)     
+    "_Predicting global atmospheric ice nuclei distributions and their impacts on climate_"
+  - [Niemand et al. 2012](https://doi.org/10.1175/JAS-D-11-0249.1)
+    "_A particle-surface-area-based parameterization of immersion freezing on desert dust particles_"
+  - [DeMott et al 2015 (Atmos. Chem. Phys.)](https://doi.org/10.5194/acp-15-393-2015)    
+    "_Integrating laboratory and field data to quantify the immersion freezing ice nucleation activity of mineral dust particles _" 
 
 ### measurement-LES corroboration:
 - [Fridlind et al. 2012](https://doi.org/10.1175/JAS-D-11-052.1)   
