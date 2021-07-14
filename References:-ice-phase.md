@@ -8,6 +8,8 @@
   > 6.3.2 Mixing State Impacts on Ice Nucleating Particles (INPs)
 
 ### stochasticity:
+- [Vali & Stansbury 1966 (Can. J. Phys.)](https://doi.org/10.1139/p66-044)    
+  "_Time-dependant characteristics of the heterogeneous nucleation of ice_"
 - [Koop et al. 1997 (J. Phys. Chem. A 101)](https://doi.org/10.1021/jp9626531)   
   "_Freezing of HNO3/H2SO4/H2O Solutions at Stratospheric Temperatures:  Nucleation Statistics and Experiments_"
 - [Vali 2008 (Atmos. Chem. Phys.)](https://doi.org/10.5194/acp-8-5017-2008)   
