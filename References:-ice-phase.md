@@ -4,6 +4,10 @@
 - [Vali et al. 2015](https://doi.org/10.5194/acp-15-10263-2015)    
   "Technical Note: A proposal for ice nucleation terminology "
 
+### books:
+- [Andronache (ed.) 2018 (Springer)](https://doi.org/10.1016/C2016-0-00556-9)    
+  "Mixed-Phase Clouds: Observations and Modeling"
+
 ### aerosol size/composition/mixing state vs. IN:
 - [Riemer et al. 2019](https://doi.org/10.1029/2018RG000615)   
   "Aerosol Mixing State: Measurements, Modeling, and Impacts"
