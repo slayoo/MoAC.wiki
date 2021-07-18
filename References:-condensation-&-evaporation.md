@@ -109,6 +109,9 @@ Undergoing Diffusional Growth in Different Regimes_"
   "_Growth of Cloud Droplets by Condensation: A Problem in Computational Stability_"
 - [Brown 1977 (J. Atmos. Sci.)](https://doi.org/10.1175/1520-0469(1977)034<1142:CPIMFE>2.0.CO;2)   
   "_Clark's partially implicit method for efficient solution of the condensation equations_"
+- [Ching et al. 2012 (JGR-A 117)](https://doi.org/10.1029/2012JD018269)   
+  "_Impacts of black carbon mixing state on black carbon nucleation scavenging: Insights from a particle-resolved model_"    
+  > A3. Numerical Solution of Cloud Parcel Equations
 
 ### Eulerian spectrum discretisation issues in condensation/evaporation:
 see [MPyDATA wiki](https://github.com/atmos-cloud-sim-uj/MoAC/wiki/References:-MPDATA#upwind-mpdata-and-other-transport-solvers-for-condensational-growth)
