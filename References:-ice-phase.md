@@ -32,6 +32,9 @@
 - [Alpert & Knopf 2016](https://doi.org/10.5194/acp-16-2083-2016)   
   "Analysis of isothermal and cooling-rate-dependent immersionfreezing by a unifying stochastic ice nucleation model"
   > For IFSs (immersion  freezing  simulations) in which a cooling rate, r, is applied, J_het as a function of T and aqueous solution water activity, aw, can be calculated following the water activity-based  immersion  freezing  model  (ABIFM)  applicable  for both pure water (aw=1.0) and aqueous solution (aw<1.0) droplets.  These  IFSs  generate  frozen  and  unfrozen  droplet fraction data, fufz and ffrz, respectively, and using a Monte Carlo  method  in  which  10^5 IFSs  are  performed  under  the same conditions, 5th and 95th percentile bounds are derived as uncertainty estimates
+- [Kubota 2019 (Cryst. Eng. Comm.)](https://doi.org/10.1039/C9CE00246D)   
+  "Random distribution active site model for ice nucleation in water droplets"
+  > Monte Carlo simulations are performed to generate both the nucleation time distributions and the nucleation temperature distributions
 - [Shima et al. 2020 (Geosci. Model Dev.)](https://doi.org/10.5194/gmd-13-4107-2020)   
   "_Predicting the morphology of ice particles in deep convection using the super-droplet method: development and evaluation of SCALE-SDM 0.2.5-2.2.0, -2.2.1, and -2.2.2_"
   > The freezing temperature Tfz corresponds to the highest temperature at which the first INAS appears on the insoluble substance's surface. Let A_insol be the insoluble substance's surface area. Then, the probability that Tfz is larger than T can be calculated as P(T_fz > T)=1−exp[−A_insol n_S(T)]... We can determine Tfz by selecting a random number that follows this probability distribution.
