@@ -25,7 +25,7 @@
 - [Vali 2014 (Atmos. Chem. Phys.)](http://dx.doi.org/10.5194/acp-14-5271-2014)    
   "_Interpretation of freezing nucleation experiments: singular and stochastic; sites and surface_"
 
-### Monte-Carlo simulation:
+### Monte-Carlo simulation of immersion freezing:
 - [Vali 1971](https://doi.org/10.1175/1520-0469(1971)028%3C0402:QEOERA%3E2.0.CO;2)    
   "_Quantitative Evaluation of Experimental Results an the Heterogeneous Freezing Nucleation of Supercooled Liquids_"
   > Consecutive sets of numbers were assigned to each successive temperature interval in proportion to the assumed concentrations for the intervals. Random numbers generated in the computer were then compared to the assigned numbers and the temperatures to which those numbers belonged were taken as the freezing temperatures of drops.
