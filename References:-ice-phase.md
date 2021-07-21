@@ -39,6 +39,16 @@
   "_Predicting the morphology of ice particles in deep convection using the super-droplet method: development and evaluation of SCALE-SDM 0.2.5-2.2.0, -2.2.1, and -2.2.2_"
   > The freezing temperature Tfz corresponds to the highest temperature at which the first INAS appears on the insoluble substance's surface. Let A_insol be the insoluble substance's surface area. Then, the probability that Tfz is larger than T can be calculated as P(T_fz > T)=1−exp[−A_insol n_S(T)]... We can determine Tfz by selecting a random number that follows this probability distribution.
 
+### kinematic 1D/2D prescribed-flow model studies with ice phase:
+- KiD 1D:
+  - [Field et al. 2012 (J. Atmos. Sci. 69)](https://10.1175/JAS-D-11-026.1)   
+    "_Ice in Clouds Experiment–Layer Clouds. Part II: Testing Characteristics of Heterogeneous Ice Formation in Lee Wave Clouds_"
+  - [Gettelman & Morrison 2015 (J. Climate 28)](https://doi.org/10.1175/JCLI-D-14-00102.1)    
+    "_Advanced Two-Moment Bulk Microphysics for Global Models. Part I: Off-Line Tests and Comparison with Other Schemes_"
+- other 2D:
+  - [Gedzelman & Arnold 1994 (J. Geophys. Res. 99)](https://doi.org/10.1029%2F93JD03518)    
+   "_Modeling the isotopic composition of precipitation_"
+
 ### parameterisations of immersion freezing:
 - as a function of water activity (ABIFM):
   - [Knopf & Alpert 2013 (Farad. Discuss.)](https://doi.org/10.1039/C3FD00035D)    
