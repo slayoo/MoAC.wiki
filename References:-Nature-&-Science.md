@@ -13,6 +13,10 @@
   "_Electric Charges on Rain Drops_"
 
 ### 1940-s
+- [Schaefer 1941 (Science 93)](https://doi.org/10.1126/science.93.2410.239)   
+  "_A METHOD FOR MAKING SNOWFLAKE REPLICAS_"
+- [Schaefer 1942 (Nature 149)](https://doi.org/10.1038/149081a0)   
+  "_USE OF SNOWFLAKE REPLICAS FOR STUDYING WINTER STORMS_"
 - [Schaefer 1946 (Science 104)](https://doi.org/10.1126/science.104.2707.457)    
   "_The Production of Ice Crystals in a Cloud of Supercooled Water Droplets_"
 
