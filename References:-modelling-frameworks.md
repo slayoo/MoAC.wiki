@@ -43,8 +43,12 @@
 - [Morrison and Grabowski 2007 (J. Atmos. Sci.)](http://doi.org/10.1175/JAS3980)
 - [Slawinska et al. 2009 (QJRMS)](http://doi.org/10.1002/qj.450)
 - [Rasinski et al 2011 (Atmos. Res. 102(1-2))](https://doi.org/10.1016/j.atmosres.2011.06.020) 
+- [Szabó-Takács 2011 (Időjárás)](https://www.met.hu/downloads.php?fn=/metadmin/newspaper/2012/04/115-3-2-szabo.pdf)   
+  "Numerical simulation of the cycle of aerosol particles in stratocumulus clouds with a two-dimensional kinematic model"
 - [Sulia et al. 2013 (JAS)](https://doi.org/10.1175/JAS-D-12-0316.1)   
   "A Method for Adaptive Habit Prediction in Bulk Microphysical Models. Part III: Applications and Studies within a Two-Dimensional Kinematic Model"
+- [Arabas et al. 2015 (GMD)](http://doi.org/10.5194/gmd-8-1677-2015)   
+  "libcloudph++ 1.0: a single-moment bulk, double-moment bulk, and particle-based warm-rain microphysics library in C++ "
 - [Jaruga & Pawlowska 2018](http://doi.org/10.5194/gmd-11-3623-2018)    
   "libcloudph++ 2.0: aqueous-phase chemistry extension of the particle-based cloud microphysics scheme"
 - [Schmeller & Geresdi 2019](http://doi.org/10.1016/j.atmosenv.2018.10.064) 
