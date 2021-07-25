@@ -90,9 +90,14 @@ Undergoing Diffusional Growth in Different Regimes_"
 - [Brewster 2015 (Int. J. Heat Mass Trans.)](http://doi.org/10.1016/j.ijheatmasstransfer.2015.03.055)
 - [Clinger et al. 2019](http://doi.org/10.5194/acp-19-6295-2019)
 
-### Szyszkowski equation:
+### surfactants, Szyszkowski equation:
 - [Szyszkowski 1908](http://doi.org/10.1515/zpch-1908-6425) citated by: [Google Scholar](https://scholar.google.com/scholar?cites=1422557283186114845)
-- [Lowe et al. 2016 (Atmos. Chem. Phys. 16)](http://doi.org/10.5194/acp-16-10941-2016)
+- [Rooth 1957 (Tellus)](https://doi.org/10.3402/tellusa.v9i3.9104)       
+  "On a Special Aspect of the  Condensation Process and its Importance in the Treatment of Cloud Particle Growth"
+- [Lowe et al. 2016 (Atmos. Chem. Phys. 16)](http://doi.org/10.5194/acp-16-10941-2016)   
+  "Inverse modelling of Köhler theory – Part 1: A response surface analysis of CCN spectra with respect to surface-active organic species"
+- [Lowe et al. 2019 (Nat. Commun. 10)](https://doi.org/10.1038/s41467-019-12982-0)   
+  "Key drivers of cloud response to surface-active organics"
 
 ## co-condensation:
 - [Topping et al. 2013](http://doi.org/10.1038/ngeo1809)
