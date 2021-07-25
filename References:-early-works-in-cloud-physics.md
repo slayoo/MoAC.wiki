@@ -29,6 +29,8 @@
   (English translation Abbe, C. The mechanics of the earth's atmosphere. Smithsonian Miscellaneous Collections, no 843, 1893, 212–242.)
 
 ### 1910-s
+- [Mendenhall & Ingersoll 1908](https://doi.org/10.1080/14786440809463760)   
+  "On certain phenomena exhibited by small particles on a Nernst glower"
 - [Szyszkowski 1908](http://doi.org/10.1515/zpch-1908-6425)   
   "Experimentelle Studien über kapillare Eigenschaften der wässerigen Lösungen von Fettsäuren"
 - [Wegener 1911 ("Thermodynamik der Atmosphäre")](http://www.worldcat.org/oclc/39667532)
