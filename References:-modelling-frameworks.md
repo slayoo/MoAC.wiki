@@ -43,7 +43,10 @@
 - [Morrison and Grabowski 2007 (J. Atmos. Sci.)](http://doi.org/10.1175/JAS3980)
 - [Slawinska et al. 2009 (QJRMS)](http://doi.org/10.1002/qj.450)
 - [Rasinski et al 2011 (Atmos. Res. 102(1-2))](https://doi.org/10.1016/j.atmosres.2011.06.020) 
-- [Jaruga & Pawlowska 2018](http://doi.org/10.5194/gmd-11-3623-2018)
+- [Sulia et al. 2013 (JAS)](https://doi.org/10.1175/JAS-D-12-0316.1)   
+  "A Method for Adaptive Habit Prediction in Bulk Microphysical Models. Part III: Applications and Studies within a Two-Dimensional Kinematic Model"
+- [Jaruga & Pawlowska 2018](http://doi.org/10.5194/gmd-11-3623-2018)    
+  "libcloudph++ 2.0: aqueous-phase chemistry extension of the particle-based cloud microphysics scheme"
 - [Schmeller & Geresdi 2019](http://doi.org/10.1016/j.atmosenv.2018.10.064) 
 - [Bohrer & Knoth 2019](http://ww2.ii.uj.edu.pl/~arabas/workshop_2019/files/poster_Bohrer.pdf)
 - [KiD-A](http://appconv.metoffice.com/kid_a_intercomparison/kid_a/kida_setup.html)
@@ -52,4 +55,10 @@
 - [Gedzelman & Arnold 1994 (J. Geophys. Res. 99)](https://doi.org/10.1029%2F93JD03518) [>cited by<](https://scholar.google.com/scholar?cites=12284424134241751815)    
   "_Modeling the isotopic composition of precipitation_"
 
-### single-column setups:
+### single-column kinematic setups (incl. KiD-1D):
+- [Field et al. 2012 (JAS)](https://doi.org/10.1175/JAS-D-11-026.1)   
+  "Ice in Clouds Experiment–Layer Clouds. Part II: Testing Characteristics of Heterogeneous Ice Formation in Lee Wave Clouds"
+- [Gettelman & Morrison 2015](https://doi.org/10.1175/JCLI-D-14-00102.1)   
+  "Advanced Two-Moment Bulk Microphysics for Global Models. Part I: Off-Line Tests and Comparison with Other Schemes"
+- [Gettelman et al. 2019 (JAMES)](https://doi.org/10.1029/2018MS001488)   
+  "The Impact of Rimed Ice Hydrometeors on Global and Regional Climate"
