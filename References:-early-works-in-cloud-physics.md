@@ -60,10 +60,16 @@
 - Langmuir 1944
 - Fnideisen 1944 (lecture given in Prague, original at the Institut for Physics of the Atmosphere, Czech Academy of Science)   
   "_Wasserdampfuebersaettingungen bei der Wolkenentstehung_"
+- [Vonnegut 1947 (J. Appl. Phys. 18)](https://doi.org/10.1063/1.1697813)   
+  "_The Nucleation of Ice Formation by Silver Iodide_"
+- [Vonnegut 1948 (J. Colloid Sci.)](https://doi.org/10.1016/S0095-8522(48)90049-X)   
+  "_Variation with temperature of the nucleation rate of supercooled liquid tin and water drops_"
 - [Langmuir 1948 (J. Meteor. 5)](https://doi.org/10.1175/1520-0469(1948)005%3C0175:TPORBA%3E2.0.CO;2)    
   "_The production of rain by a chain reaction in cumulus clouds at temperatures above freezing_"
 - [Marshall and Palmer 1948 (J. Meteor. 5)](https://doi.org/10.1175/1520-0469(1948)005%3C0165:TDORWS%3E2.0.CO;2)    
   "_The distribution of raindrops with size_"
+- [Vonnegut 1949 (Chem. Rev.)](https://doi.org/10.1021/cr60138a003)   
+  "_Nucleation of Supercooled Water Clouds by Silver Iodide Smokes_"
 - [Howell 1949](http://doi.org/10.1175/1520-0469%281949%29006<0134:TGOCDI>2.0.CO;2)   
   "_The growth of cloud drops in uniformly cooled air_"
 - [Kraus & Smith 1949 (Aust. J. Sci. Res.)](http://doi.org/10.1071/CH9490376)   
