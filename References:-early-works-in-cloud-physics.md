@@ -19,6 +19,8 @@
 - [Espy 1836 (J. Franklin Inst. 22)](https://doi.org/10.1016/S0016-0032(36)91243-7)
 - [Magnus 1844 (Ann. Phys. Chem. 61)](http://doi.org/10.1002/andp.18441370202) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=2489581165529099865)
 - [Clausius 1850 (Ann. Phys. 155)](https://doi.org/10.1002%2Fandp.18501550403)
+- [Sorby 1959 (Phil. Mag. 4)](https://doi.org/10.1080/14786445908642731)   
+  "_On the freezing-point of water in capillary tubes_"
 - [Dufour 1861 (Bibl. univ. Aer.)](https://scholar.archive.org/work/ktgzomoky5aejnf4mdw3n3akei/access/ia_file/crossref-pre-1909-scholarly-works/10.1002%252Fandp.18601850208.zip/10.1002%252Fandp.18621901203.pdf)    
   "_Uber das Gefrieren des Wassers und ̈uber die Bildungdes Hagels_"
 - [Thomson (Kelvin) 1871 (Phil. Mag. 42)](https://doi.org/10.1080/14786447108640606) 
