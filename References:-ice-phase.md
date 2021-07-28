@@ -41,7 +41,7 @@
 
 ### kinematic 1D/2D prescribed-flow model studies with ice phase:
 - KiD 1D:
-  - [Field et al. 2012 (J. Atmos. Sci. 69)](https://10.1175/JAS-D-11-026.1)   
+  - [Field et al. 2012 (J. Atmos. Sci. 69)](https://doi.org/10.1175/JAS-D-11-026.1)   
     "_Ice in Clouds Experiment–Layer Clouds. Part II: Testing Characteristics of Heterogeneous Ice Formation in Lee Wave Clouds_"
   - [Gettelman & Morrison 2015 (J. Climate 28)](https://doi.org/10.1175/JCLI-D-14-00102.1)    
     "_Advanced Two-Moment Bulk Microphysics for Global Models. Part I: Off-Line Tests and Comparison with Other Schemes_"
