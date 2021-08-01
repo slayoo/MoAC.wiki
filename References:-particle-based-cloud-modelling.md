@@ -40,6 +40,8 @@
 - [Hoffmann & Feingold 2019 (J. Atmos. Sci.)](http://doi.org/10.1175/JAS-D-18-0318.1)
 - [Richter et al. 2021](https://doi.org/10.1007/s10546-020-00595-w)   
   "_A Lagrangian Cloud Model for the Study of Marine Fog_"
+- [Chandrakar et al. 2021](https://doi.org/10.1175/JAS-D-20-0281.1)   
+  "Impact of entrainment-mixing and turbulent fluctuations on droplet size distributions in a cumulus cloud: An investigation using Lagrangian microphysics with a sub-grid-scale model"
 
 ### particle-based ice-/mixed-phase:
 see [References:-ice-phase#particle-based-modelling](https://github.com/atmos-cloud-sim-uj/MoAC/wiki/References:-ice-phase#particle-based-modelling)
