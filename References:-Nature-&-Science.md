@@ -127,6 +127,8 @@
   "_Observational evidence of a change in radiative forcing due to the indirect aerosol effect_"
 - [Ackerman et al. 2004 (Nature 432)](https://doi.org/10.1038/nature03174)   
   "The impact of humidity above stratiform clouds on indirect aerosol climate forcing"
+- [Dusek et al. 2006 (Science 312)](https://doi.org/10.1126/science.1125261)   
+  "_Size matters more than chemistry for cloud-nucleating ability of aerosol particles_"
 - [Worden et al. 2007 (Nature 445)](http://doi.org/10.1038/nature05508)   
   "_Importance of rain evaporation and continental convection in the tropical water cycle_"
 - [Rosenfeld et al. 2008 (Science 321)](https://doi.org/10.1126/science.1160606)    
