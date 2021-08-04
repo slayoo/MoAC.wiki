@@ -14,6 +14,8 @@
   "_Cloud properties inferred from bimodal aerosol number distributions_"
 - [Kreidenweis et al. 2003 (J. Geophys. Res. 108)](http://doi.org/10.1029/2002JD002697) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=6075280627277188997)   
   "_Modification of aerosol mass and size distribution due to aqueous‐phase SO2 oxidation in clouds: Comparisons of several models_"   
+- [Ivanova & Leighton 2008 (JAS)](https://doi.org/10.1175/2007JAS2276.1)   
+  "_Aerosol–Cloud Interactions in a Mesoscale Model. Part II: Sensitivity to Aqueous-Phase Chemistry_"
 - [Hoyle et al. 2016 (Atmos. Chem. Phys. 16)](http://doi.org/10.5194/acp-16-1693-2016)    
   "_Aqueous phase oxidation of sulphur dioxide by ozone in cloud droplets_"
 - [Jaruga & Pawlowska 2018 (Geosci. Model. Dev.)](http://doi.org/10.5194/gmd-11-3623-2018)
