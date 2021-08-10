@@ -40,7 +40,10 @@
   cited by: [Google Scholar](http://scholar.google.com/scholar?cites=4886487751299163972)
 - [Grabowski 1998 (J. Atmos. Sci.)](https://doi.org/10.1175/1520-0469%281998%29055%3C3283:TCRMOL%3E2.0.CO;2)
 - [Grabowski 1999 (Atmos. Res.)](https://doi.org/10.1016/S0169-8095%2899%2900029-0)
-- [Morrison and Grabowski 2007 (J. Atmos. Sci.)](http://doi.org/10.1175/JAS3980)
+- [Morrison & Grabowski 2007 (J. Atmos. Sci.)](http://doi.org/10.1175/JAS3980)    
+  "Comparison of Bulk and Bin Warm-Rain Microphysics Models Using a Kinematic Framework"
+- [Morrison & Grabowski 2008 (J. Atmos. Sci.)](https://doi.org/10.1175/2007JAS2491.1)   
+  "A Novel Approach for Representing Ice Microphysics in Models: Description and Tests Using a Kinematic Framework"
 - [Slawinska et al. 2009 (QJRMS)](http://doi.org/10.1002/qj.450)
 - [Rasinski et al 2011 (Atmos. Res. 102(1-2))](https://doi.org/10.1016/j.atmosres.2011.06.020) 
 - [Szabó-Takács 2011 (Időjárás)](https://www.met.hu/downloads.php?fn=/metadmin/newspaper/2012/04/115-3-2-szabo.pdf)   
