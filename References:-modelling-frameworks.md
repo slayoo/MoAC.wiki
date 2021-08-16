@@ -65,6 +65,8 @@
 ### single-column kinematic setups (incl. KiD-1D):
 - [Field et al. 2012 (JAS)](https://doi.org/10.1175/JAS-D-11-026.1)   
   "Ice in Clouds Experiment–Layer Clouds. Part II: Testing Characteristics of Heterogeneous Ice Formation in Lee Wave Clouds"
+- [Onishi & Takahashi 2012 (JAS)](https://doi.org/10.1175/JAS-D-11-0166.1)   
+  "A Warm-Bin–Cold-Bulk Hybrid Cloud Microphysical Model"
 - [Gettelman & Morrison 2015](https://doi.org/10.1175/JCLI-D-14-00102.1)   
   "Advanced Two-Moment Bulk Microphysics for Global Models. Part I: Off-Line Tests and Comparison with Other Schemes"
 - [Gettelman et al. 2019 (JAMES)](https://doi.org/10.1029/2018MS001488)   
