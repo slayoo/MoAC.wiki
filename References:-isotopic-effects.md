@@ -153,4 +153,6 @@ parameterization schemes_"
   "_Proportions of convective and stratiform precipitation revealed in water isotope ratios_"
 - [Graf et al. 2019 (Atmos. Chem. Phys. 19)](https://doi.org/10.5194/acp-19-747-2019)   
   "_A new interpretative framework for below-cloud effects on stable water isotopes in vapour and rain_"
+- [Clouser et al. 2021 (EGU GA 2021)](https://doi.org/10.5194/egusphere-egu21-14171)   
+  "_In-situ measurements of the HDO/H2O Isotopic ratio in the Asian Summer Monsoon trace strong convective activity_"
 
