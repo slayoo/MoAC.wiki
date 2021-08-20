@@ -35,7 +35,11 @@
 - [Lee & Pruppacher 1977](http://doi.org/10.1007/BF00876119)
 - [Abade et al. 2018](https://doi.org/10.1175/JAS-D-18-0078.1)
 
-### 2D kinematic single-eddy:
+### 2D kinematic:
+- [Gedzelman & Arnold 1993 (MWR 121)](https://doi.org/10.1175/1520-0493(1993)121%3C1957:TFOCPA%3E2.0.CO;2)   
+  "_The Form of Cyclonic Precipitation and Its Thermal Impact_"
+- [Gedzelman & Arnold 1994 (J. Geophys. Res. 99)](https://doi.org/10.1029%2F93JD03518) [>cited by<](https://scholar.google.com/scholar?cites=12284424134241751815)    
+  "_Modeling the isotopic composition of precipitation_"
 - [Szumowski et al. 1998 (Atmos. Res. 45(4))](http://doi.org/10.1016/S0169-8095%2897%2900082-3)
   cited by: [Google Scholar](http://scholar.google.com/scholar?cites=4886487751299163972)
 - [Grabowski 1998 (J. Atmos. Sci.)](https://doi.org/10.1175/1520-0469%281998%29055%3C3283:TCRMOL%3E2.0.CO;2)
@@ -57,10 +61,6 @@
 - [Schmeller & Geresdi 2019](http://doi.org/10.1016/j.atmosenv.2018.10.064) 
 - [Bohrer & Knoth 2019](http://ww2.ii.uj.edu.pl/~arabas/workshop_2019/files/poster_Bohrer.pdf)
 - [KiD-A](http://appconv.metoffice.com/kid_a_intercomparison/kid_a/kida_setup.html)
-
-### other 2D kinematic setups:
-- [Gedzelman & Arnold 1994 (J. Geophys. Res. 99)](https://doi.org/10.1029%2F93JD03518) [>cited by<](https://scholar.google.com/scholar?cites=12284424134241751815)    
-  "_Modeling the isotopic composition of precipitation_"
 
 ### single-column kinematic setups (incl. KiD-1D):
 - [Field et al. 2012 (JAS)](https://doi.org/10.1175/JAS-D-11-026.1)   
