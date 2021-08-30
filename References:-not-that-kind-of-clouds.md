@@ -24,6 +24,8 @@
 
 ### Exhaled/Inhaled Particles:
 - [Walker et al. 2021](https://doi.org/10.1021/acscentsci.0c01522)   
-  "Accurate Representations of the Microphysical Processes Occurring during the Transport of Exhaled Aerosols and Droplets"
+  "_Accurate Representations of the Microphysical Processes Occurring during the Transport of Exhaled Aerosols and Droplets_"
+- [Wang et al. 2021 (Science)](https://doi.org/10.1126/science.abd9149)   
+  "_Airborne transmission of respiratory viruses_"
 
 ### Hydrosol:
