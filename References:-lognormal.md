@@ -58,6 +58,10 @@
 
 ### 1990-ties:
 
+- [Szwed, Wrochna & Wróblewski 1990](https://doi.org/10.1142/S0217732390002110)   
+  "Genesis of the lognormal multiplicity distribution in the e+ e- collisions and other stochastic processes"
+  > ... scale invariant branching is assumed as a mechanism within which all these properties could be derived ... It is also shown that many other phenomena encountered in nature have the similar statistical properties.
+
 - [Lee et al. 1997 (J. Colloid Interface Sci.)](https://doi.org/10.1006/jcis.1997.4773)   
   "The log-normal size distribution theory for Brownian coagulation in the low Knudsen number regime"    
   > TODO
