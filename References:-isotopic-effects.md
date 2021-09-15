@@ -155,4 +155,5 @@ parameterization schemes_"
   "_A new interpretative framework for below-cloud effects on stable water isotopes in vapour and rain_"
 - [Clouser et al. 2021 (EGU GA 2021)](https://doi.org/10.5194/egusphere-egu21-14171)   
   "_In-situ measurements of the HDO/H2O Isotopic ratio in the Asian Summer Monsoon trace strong convective activity_"
-
+- [Tada et al. 2021](https://doi.org/10.1038/s41598-021-97476-0)   
+  "_Improving weather forecasting by assimilation of water vapor isotopes_"
