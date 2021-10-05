@@ -159,6 +159,8 @@
   "_Tiny sea creatures are making clouds over the Southern Ocean_"
 - [Russell 2015](https://doi.org/10.1038/525194a)   
   "_Sea-spray particles cause freezing in clouds_"
+- [Wilson et al. 2015 (Nature)](https://doi.org/10.1038/nature14986)   
+  "_A marine biogenic source of atmospheric ice-nucleating particles_"
 - [Witze 2016 (Nature 529)](https://doi.org/10.1038/529012a)   
   "_Antarctic clouds studied for first time in five decades_"
 - [Dunne et al. 2016 (Science 345)](https://doi.org/10.1126/science.aaf2649)   
