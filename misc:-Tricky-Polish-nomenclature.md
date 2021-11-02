@@ -1,3 +1,6 @@
+references:
+- http://www.uwm.edu.pl/kgwkiks/mini-leksykon-meteorologiczny
+
 ## A
   * accretion
   * aerosol indirect effect
