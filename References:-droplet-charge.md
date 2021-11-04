@@ -14,6 +14,9 @@
 - [Gabyshev & Fedorets 2021](https://doi.org/10.1016/j.elstat.2021.103596)   
   "_Electrically induced coalescence of droplet clusters in external electric fields_"
 
+### electric field vs. freezing:
+- [Mudiar et al. 2021](https://doi.org/10.1007/s12040-021-01736-6)   
+  "_A laboratory investigation of electrical influence on the freezing of water drops: A cloud physics perspective_"
 ### measurements:
 - [Beard, Ochs III & Twohy 2004](https://doi.org/10.1029/2004GL020465)    
   "_Aircraft measurements of high average charges on cloud drops in layer clouds_"
