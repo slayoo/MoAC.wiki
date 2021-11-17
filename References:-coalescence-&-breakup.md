@@ -46,6 +46,8 @@
 - [Magarvey & Taylor 1956 (J. Appl. Phys. 27)](http://doi.org/10.1063/1.1722216)   
   "_Free Fall Breakup of Large Drops_"
 - [Provata & Nicolis 1994 (J. Stat. Phys. 74)](http://doi.org/10.1007/BF02186807)
+- [Costas et al. 1995](https://doi.org/10.1088/0305-4470/28/11/004)   
+  "_Some analytical and numerical solutions for colloidal aggregation with fragmentation_"
 - [Lee & Matsoukas 2000 (Powder Tech)](https://doi.org/10.1016/S0032-5910(99)00270-3)   
   "_Simultaneous coagulation and break-up using constant-N Monte Carlo_"
 - [Prat & Barros 2007](https://doi.org/10.1175/JAM2544.1)   
