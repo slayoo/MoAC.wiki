@@ -46,13 +46,15 @@
 - [Magarvey & Taylor 1956 (J. Appl. Phys. 27)](http://doi.org/10.1063/1.1722216)   
   "_Free Fall Breakup of Large Drops_"
 - [Provata & Nicolis 1994 (J. Stat. Phys. 74)](http://doi.org/10.1007/BF02186807)
+  "_A microscopic aggregation model of droplet dynamics in warm clouds_"
 - [Costas et al. 1995](https://doi.org/10.1088/0305-4470/28/11/004)   
   "_Some analytical and numerical solutions for colloidal aggregation with fragmentation_"
 - [Lee & Matsoukas 2000 (Powder Tech)](https://doi.org/10.1016/S0032-5910(99)00270-3)   
   "_Simultaneous coagulation and break-up using constant-N Monte Carlo_"
 - [Prat & Barros 2007](https://doi.org/10.1175/JAM2544.1)   
   "_A Robust Numerical Solution of the Stochastic Collection–Breakup Equation for Warm Rain_"
-- [Szakáll & Urbich 2018 (Atmos. Res. 213)](http://doi.org/10.1016/j.atmosres.2018.05.007)
+- [Szakáll & Urbich 2018 (Atmos. Res. 213)](http://doi.org/10.1016/j.atmosres.2018.05.007)   
+  "_Wind tunnel study on the size distribution of droplets after collision induced breakup of levitating water drops_"
 
 ### collisional activation:
 - [Hoffmann 2017 (Atmos. Chem. Phys. (17))](http://doi.org/10.5194/acp-17-8343-2017)
