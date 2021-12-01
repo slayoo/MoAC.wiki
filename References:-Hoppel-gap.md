@@ -27,6 +27,8 @@
   "_Cloud Processing of Aerosol Particles in Marine Stratocumulus Clouds_"
 - [Zheng et al. 2021](https://doi.org/10.1038/s41467-020-20773-1)   
   "_New particle formation in the remote marine boundary layer_"
+- [Yao et al. 2021](https://doi.org/10.1029/2021JD034992)   
+  "_Evaluating the impacts of cloud processing on resuspended aerosol particles after cloud evaporation using a particle-resolved model_"
 
 ### pH in clouds:
 - [Havala et al. 2020](https://acp.copernicus.org/articles/20/4809/2020/)   
