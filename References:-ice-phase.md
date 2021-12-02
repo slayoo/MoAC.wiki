@@ -1,8 +1,10 @@
-### terminology:
+### terminology, basics:
 - Vali 1985 ([BAMS](https://www.jstor.org/stable/26224596), J. Rech. Atmos., [J. Aerosol Sci.](https://doi.org/10.1016/0021-8502(85)90009-6))    
   "_Nucleation terminology_"
 - [Vali et al. 2015](https://doi.org/10.5194/acp-15-10263-2015)    
-  "Technical Note: A proposal for ice nucleation terminology "
+  "_Technical Note: A proposal for ice nucleation terminology_"
+- [Kokhanovsky 2021](https://doi.org/10.1007/978-3-030-86589-4_1)   
+  "_Microphysics and Geometry of Snowpack_"
 
 ### books:
 - [Andronache (ed.) 2018 (Springer)](https://doi.org/10.1016/C2016-0-00556-9)    
