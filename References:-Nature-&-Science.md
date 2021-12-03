@@ -19,6 +19,8 @@
   "_USE OF SNOWFLAKE REPLICAS FOR STUDYING WINTER STORMS_"
 - [Schaefer 1946 (Science 104)](https://doi.org/10.1126/science.104.2707.457)    
   "_The Production of Ice Crystals in a Cloud of Supercooled Water Droplets_"
+- [Brewer & Palmer 1949](https://doi.org/10.1038/164312a0)   
+  "_Condensation Processes at Low Temperatures, and the Production of New Sublimation Nuclei by the Splintering of Ice_"
 
 ### 1950-s
 - [Houghton 1959 (Science 129)](http://doi.org/10.1126/science.129.3345.307)    
