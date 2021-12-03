@@ -122,3 +122,6 @@
 
 - [Taleb 2020 (arXiv)](https://arxiv.org/pdf/2001.10488.pdf)   
   "_Statistical consequences of fat tails_"
+
+- [Andersson 2021 (Sci. Rep.)](https://doi.org/10.1038/s41598-021-96010-6)   
+  "_Mechanisms for log normal concentration distributions in the environment_"
