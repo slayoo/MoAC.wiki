@@ -47,6 +47,8 @@
   "_The role of turbulent fluctuations in aerosol activation and cloud formation_"
 - [Shawon et al. 2021 (JGR)](https://doi.org/10.1029/2020JD033799)   
   "_Dependence of aerosol‐droplet partitioning on turbulence in a laboratory cloud_"
+- [Gotoh et al. 2021 (Phys. Rev. Fluids)](https://doi.org/10.1103/PhysRevFluids.6.110512)   
+  "_Spectra of supersaturation and liquid water content in cloud turbulence_"
 
 ### ventilation:
 - [Abraham 1968 (J. Atmos. Sci. 25)](https://doi.org/10.1175/1520-0469%281968%29025%3C0076:APIOTS%3E2.0.CO;2)   
