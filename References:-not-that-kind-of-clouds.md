@@ -10,6 +10,10 @@
 - [Toon, O.B. and Turco, R.P. and Pollack, J.B. 1980 (Icarus 43)](http://doi.org/10.1016/0019-1035(80)90173-6)   
   "_A physical model of Titan’s clouds_"
 
+### Mars:
+- [Poncin et al. 2021](https://doi.org/10.1016/j.pss.2021.105390)   
+  "_Water vapor saturation and ice cloud occurrence in the atmosphere of Mars_"
+
 ### Ouzo:
 - [Vitale and Katz 2003 (Langmuir)](http://doi.org/10.1021/la026842o)
 - [Grillo 2003](http://doi.org/10.1016/S0927-7757(03)00331-5)
