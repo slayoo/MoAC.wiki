@@ -7,6 +7,7 @@ references:
   * anvil
   * autoconversion
   * aquaplanet
+  * atmospheric river
 ## B
   * benchmark
   * breakup
