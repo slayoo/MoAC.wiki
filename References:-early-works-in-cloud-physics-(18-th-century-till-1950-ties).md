@@ -21,6 +21,8 @@
 - [Clausius 1850 (Ann. Phys. 155)](https://doi.org/10.1002%2Fandp.18501550403)
 - [Sorby 1959 (Phil. Mag. 4)](https://doi.org/10.1080/14786445908642731)   
   "_On the freezing-point of water in capillary tubes_"
+- [Wüllner (Ann. Phys. 1860, 186 (8))](https://doi.org/10.1002/andp.18601860804)   
+  "_Versuche über die Spannkraft des Wasserdampfes aus Lösungen wasserhaltiger Salze_"
 - [Dufour 1861 (Bibl. univ. Aer.)](https://scholar.archive.org/work/ktgzomoky5aejnf4mdw3n3akei/access/ia_file/crossref-pre-1909-scholarly-works/10.1002%252Fandp.18601850208.zip/10.1002%252Fandp.18621901203.pdf)    
   "_Uber das Gefrieren des Wassers und ̈uber die Bildungdes Hagels_"
 - [Thomson (Kelvin) 1871 (Phil. Mag. 42)](https://doi.org/10.1080/14786447108640606) 
