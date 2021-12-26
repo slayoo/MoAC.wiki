@@ -157,3 +157,5 @@ parameterization schemes_"
   "_In-situ measurements of the HDO/H2O Isotopic ratio in the Asian Summer Monsoon trace strong convective activity_"
 - [Tada et al. 2021](https://doi.org/10.1038/s41598-021-97476-0)   
   "_Improving weather forecasting by assimilation of water vapor isotopes_"
+- [Bailey et al. 2021](http://hdl.handle.net/21.11116/0000-0009-A91B-B)   
+  "_Isotopic measurements in water vapor, precipitation, and seawater during EUREC4A _"
