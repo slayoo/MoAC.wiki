@@ -159,3 +159,5 @@ parameterization schemes_"
   "_Improving weather forecasting by assimilation of water vapor isotopes_"
 - [Bailey et al. 2021](http://hdl.handle.net/21.11116/0000-0009-A91B-B)   
   "_Isotopic measurements in water vapor, precipitation, and seawater during EUREC4A _"
+- [de Vries et al. 2021](https://doi.org/10.5194/acp-2021-902)   
+  "_Stable water isotope signals in tropical ice clouds in the West African monsoon simulated with a regional convection-permitting model_"
