@@ -161,3 +161,5 @@ parameterization schemes_"
   "_Isotopic measurements in water vapor, precipitation, and seawater during EUREC4A _"
 - [de Vries et al. 2021](https://doi.org/10.5194/acp-2021-902)   
   "_Stable water isotope signals in tropical ice clouds in the West African monsoon simulated with a regional convection-permitting model_"
+- [Nordstrand 2021](https://www.proquest.com/openview/7799a858803ed58635e67885075de5c2)   
+  "_Characterization of Large Hailstone Growth Using Stable Isotopes_"
