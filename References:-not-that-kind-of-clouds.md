@@ -33,3 +33,5 @@
   "_Airborne transmission of respiratory viruses_"
 
 ### Hydrosol:
+- [Carte 1961](https://doi.org/10.1088/0370-1328/77/3/327)   
+  "Air Bubbles in Ice"
