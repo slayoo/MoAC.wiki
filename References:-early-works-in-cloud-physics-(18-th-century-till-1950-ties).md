@@ -114,6 +114,10 @@
   "_The production of showers by the growth of ice particles_"
 - [Squires 1952 (Aust. J. Sci. Res)](http://doi.org/10.1071/CH9520059)   
   "_The Growth of Cloud Drops by Condensation. I. General Characteristics_"
+- [Bigg 1953a](https://doi.org/10.1088/0370-1301/66/8/309)   
+  "_The supercooling of water_"
+- [Bigg 1953b](https://doi.org/10.1002/qj.49707934207)   
+  "_The formation of atmospheric ice crystals by the freezing of droplets_"
 - [Bowen 1953](https://doi.org/10.1071/PH530490)   
   "_The influence of meteor dust on rainfall_"
 - [Melzak 1953 (Quart. J. Appl. Math., 11)](https://www.jstor.org/stable/43634040)    
@@ -142,6 +146,10 @@
   "_Artificial Nucleation of Cumulus Clouds_"
 - [Rooth 1957 (Tellus 9)](https://doi.org/10.3402/tellusa.v9i3.9104)   
   "_On a Special Aspect of the Condensation Process and its Importance in the Treatment of Cloud Particle Growth_"
+- [Langham & Mason 1958](https://doi.org/10.1098/rspa.1958.0207)   
+  "_The heterogeneous and homogeneous nucleation of supercooled water_"
+- [Mason 1958](https://doi.org/10.1080/00018735800101237)   
+  "_The supercooling and nucleation of water_"
 - [McDonalnd 1958 (Adv. Geophys.)](https://doi.org/10.1016/S0065-2687(08)60079-5)    
   "The physics of cloud modification"
 - [Squires 1958](https://doi.org/10.1111/j.2153-3490.1958.tb02025.x)    
@@ -152,6 +160,8 @@
   "_The Microstructure and Colloidal Stability of Warm Clouds: Part II — The Causes of the Variations in Microstructure_"
 - [Warner & Squires 1958](https://doi.org/10.1111/j.2153-3490.1958.tb02026.x)   
   "_Liquid Water Content and the Adiabatic Model of Cumulus Development_"
+- [Carte 1959](https://doi.org/10.1088/0370-1328/73/2/126)   
+  "_Probability of Freezing_"
 - [Twomey 1959 (Pure Appl. Geophys.)](http://doi.org/10.1007/BF01993560)   
   "_The nuclei of natural cloud formation part II: The supersaturation in natural clouds and the variation of cloud droplet concentration_"
 - [Welander 1959 (Tellus 11)](https://doi.org/10.3402/tellusa.v11i2.9299)   
