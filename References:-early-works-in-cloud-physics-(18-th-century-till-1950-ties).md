@@ -78,6 +78,8 @@
   "_The production of rain by a chain reaction in cumulus clouds at temperatures above freezing_"
 - [Marshall and Palmer 1948 (J. Meteor. 5)](https://doi.org/10.1175/1520-0469(1948)005%3C0165:TDORWS%3E2.0.CO;2)    
   "_The distribution of raindrops with size_"
+- [Horton 1984](https://10.1029/TR029i005p00624)   
+  "_STATISTICAL DISTRIBUTION OF DROP SIZES AND THE OCCURRENCE OF DOMINANT DROP SIZES IN RAIN_"   
 - [Vonnegut 1949 (Chem. Rev.)](https://doi.org/10.1021/cr60138a003)   
   "_Nucleation of Supercooled Water Clouds by Silver Iodide Smokes_"
 - [Howell 1949](http://doi.org/10.1175/1520-0469%281949%29006<0134:TGOCDI>2.0.CO;2)   
