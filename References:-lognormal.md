@@ -26,6 +26,10 @@
     
   > The only mathematical papers on the subject appear to be one by [Kolmogorov_1941]() and another by [Halmos_1944]().
 
+- [Horton 1984](https://10.1029/TR029i005p00624)   
+  "_STATISTICAL DISTRIBUTION OF DROP SIZES AND THE OCCURRENCE OF DOMINANT DROP SIZES IN RAIN_"   
+  > ... frequency  curves  are  slightly  skewed  but  closely  resemble  the  curve  of  the  normal  or  Gaussian  law  of  error ...
+
 ### 1960-ties:
 
 - [Fletcher 1962]()   
