@@ -19,12 +19,14 @@ references:
   * dew point deficit
   * donor-cell scheme
 ## E
+  * external mixture
   * eyewall
 ## H
   * haze
   * Hoppel gap
 ## I
   * intermitence
+  * internal mixture
 ## L
   * lateral mixing
 ## M
