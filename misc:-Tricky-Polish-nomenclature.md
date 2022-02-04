@@ -48,7 +48,7 @@ references:
   * rarefaction
 ## S
   * scavenging
-  * sink term
+  * sink term = ujście
   * stencil (numerics)
 ## T
   * thermal (noun)
