@@ -164,4 +164,4 @@ parameterization schemes_"
 - [Nordstrand 2021](https://www.proquest.com/openview/7799a858803ed58635e67885075de5c2)   
   "_Characterization of Large Hailstone Growth Using Stable Isotopes_"
 - [Bailey et al. 2022](https://doi.org/10.5194/essd-2022-3)   
-  "_Isotopic measurements in water vapor, precipitation, and seawater during EUREC4A _"
+  "_Isotopic measurements in water vapor, precipitation, and seawater during EUREC4A_"
