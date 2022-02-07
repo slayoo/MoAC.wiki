@@ -26,9 +26,12 @@
     
   > The only mathematical papers on the subject appear to be one by [Kolmogorov_1941]() and another by [Halmos_1944]().
 
-- [Horton 1984](https://10.1029/TR029i005p00624)   
+- [Horton 1948](https://10.1029/TR029i005p00624)   
   "_STATISTICAL DISTRIBUTION OF DROP SIZES AND THE OCCURRENCE OF DOMINANT DROP SIZES IN RAIN_"   
   > ... frequency  curves  are  slightly  skewed  but  closely  resemble  the  curve  of  the  normal  or  Gaussian  law  of  error ...
+
+- [Howell 1949](https://doi.org/10.1175/1520-0469(1949)006%3C0134:TGOCDI%3E2.0.CO;2)   
+  "_The shape of the distribution curve is virtually unknown. Tha gaussian distribution would be a fovored guess except that the unilateral limit at zero radius becomes serious when the distribution is so broad. The picture is more reasonable if a Gaussian distribution of the logarithm of the radius is assumed_"
 
 ### 1960-ties:
 
