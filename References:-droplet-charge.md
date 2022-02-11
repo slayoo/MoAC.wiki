@@ -25,3 +25,5 @@
 ### misc:
 - [Chamberlayne & Zare 2020](https://aip.scitation.org/doi/full/10.1063/5.0006550)   
   "_Simple model for the electric field and spatial distribution of ions in a microdroplet_"
+- [Xiong et al. 2020](https://pubs.acs.org/doi/abs/10.1021/acs.jpclett.0c02061)   
+  "_Strong Electric Field Observed at the Interface of Aqueous Microdroplets_"
