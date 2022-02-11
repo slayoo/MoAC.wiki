@@ -134,6 +134,8 @@
   "_A study of convective precipitation based on cloud and radar observations_"
 - [Bowen 1956](https://doi.org/10.1175/1520-0469(1956)013%3C0142:TRBRAM%3E2.0.CO;2)   
   "_The relation between rainfall and meteor showers_"
+- [Carte 1956](https://doi.org/10.1088/0370-1301/69/10/309)   
+  "_The Freezing of Water Droplets_"
 - [Magarvey & Taylor 1956 (J. Appl. Phys. 27)](http://doi.org/10.1063/1.1722216)   
   "_Free Fall Breakup of Large Drops_"
 - [Saffman & Turner 1956 (J. Fluid Mech. 1)](https://doi.org/10.1017/S0022112056000020)   
