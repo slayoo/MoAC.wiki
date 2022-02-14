@@ -93,3 +93,5 @@ possible for a moving grid (Lagrangian) approach._
   "Fluctuations and Luck in Droplet Growth by Coalescence"
 - [Madival 2018 (Theor. Comput. Fluid Dyn.)]()   
   "_Stochastic growth of cloud droplets by collisions during settling_"
+- [Wilkinson et al. 2022](https://meetings.aps.org/Meeting/MAR22/Session/S09.10)   
+  "_Every Raindrop is Exceptional_"
