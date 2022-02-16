@@ -1,20 +1,20 @@
-post-ICCP-2021 Cloud Physics Lecture Series:
+post-ICCP-2021 Cloud Physics Lecture Series:   
 https://www.youtube.com/playlist?list=PLgQCKqNw6z_BEodWirVMMoqf2ze4BAF8_
 
-Fingerprinting precipitation origins using isotope tracers:
+Fingerprinting precipitation origins using isotope tracers:   
 https://www.youtube.com/watch?v=ycUCtBpIL3M 
 
-NASA Climate Kids - how do clouds form: 
+NASA Climate Kids - how do clouds form:   
 https://climatekids.nasa.gov/cloud-formation/
 
-NASA JPL - Make a Cloud in a Bottle:
+NASA JPL - Make a Cloud in a Bottle:   
 https://www.jpl.nasa.gov/edu/learn/project/make-a-cloud-in-a-bottle
 
-Latest thinking: What is the Impact of Aerosol Particles on Cloud Formation?:
+Latest thinking: What is the Impact of Aerosol Particles on Cloud Formation?:   
 https://lt.org/publication/what-impact-aerosol-particles-cloud-formation
 
-Latest thinking: To What Extent Do Aerosol Particles in the Atmosphere Mask the Effects of Greenhouse Gases? 
+Latest thinking: To What Extent Do Aerosol Particles in the Atmosphere Mask the Effects of Greenhouse Gases?    
 https://lt.org/publication/what-extent-do-aerosol-particles-atmosphere-mask-effects-greenhouse-gases
 
-Caltech Science Exchange: Can Climate Models Be More Precise?:
+Caltech Science Exchange: Can Climate Models Be More Precise?:   
 https://www.youtube.com/watch?v=PuifkybeJu0
