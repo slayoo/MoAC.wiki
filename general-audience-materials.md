@@ -1,5 +1,5 @@
 post-ICCP-2021 Cloud Physics Lecture Series:   
-https://www.youtube.com/playlist?list=PLgQCKqNw6z_BEodWirVMMoqf2ze4BAF8_
+[https://www.youtube.com/playlist?list=PLgQCKqNw6z_BEodWirVMMoqf2ze4BAF8_](https://www.youtube.com/playlist?list=PLgQCKqNw6z_BEodWirVMMoqf2ze4BAF8_)
 
 Fingerprinting precipitation origins using isotope tracers:   
 https://www.youtube.com/watch?v=ycUCtBpIL3M 
