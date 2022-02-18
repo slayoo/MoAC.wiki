@@ -18,3 +18,6 @@ https://lt.org/publication/what-extent-do-aerosol-particles-atmosphere-mask-effe
 
 Caltech Science Exchange: Can Climate Models Be More Precise?:   
 https://www.youtube.com/watch?v=PuifkybeJu0
+
+The Atmosphere, the Ocean, and Environmental Change @ Yale (with videos):
+https://oyc.yale.edu/geology-and-geophysics/gg-140
