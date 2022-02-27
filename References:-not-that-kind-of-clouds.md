@@ -35,3 +35,7 @@
 ### Hydrosol:
 - [Carte 1961](https://doi.org/10.1088/0370-1328/77/3/327)   
   "Air Bubbles in Ice"
+
+### Powders:
+- [Ceylan & Kelbalıyev 2001 (Powder Technology)](https://doi.org/10.1016/S0032-5910(00)00415-0)   
+  "Stochastical modeling of the granule size distribution in the agglomeration processes of powdered materials"
