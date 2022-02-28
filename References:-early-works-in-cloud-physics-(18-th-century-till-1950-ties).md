@@ -59,10 +59,16 @@
 - [Köhler 1921](http://www.ngfweb.no/docs/NGF_GP_Vol02_no1.pdf) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=9461053034601733090)
 
 ### 1930-s
-- [Houghton 1932 (J. Appl. Phys.)](http://doi.org/10.1063/1.1745072)
-- [Bennett 1934 (QJRMS 60)](http://doi.org/10.1002/qj.49706025303)
-- [Bergeron 1935 (Proc. 5th Assembly U.G.G.I.)]() cited by: [Google Scholar](https://scholar.google.com/scholar?cites=6048590988138012399)
-- [Köhler 1936 (T.  Faraday  Soc. 32)](http://doi.org/10.1039/TF9363201152)
+- [Stratton & Houghton 1931 (Phys. Rev.)](https://doi.org/10.1103/PhysRev.38.159)   
+  "_A Theoretical Investigation of the Transmission of Light through Fog_"
+- [Houghton 1932 (J. Appl. Phys.)](http://doi.org/10.1063/1.1745072)   
+  "_The Size and Size Distribution of Fog Particles_"
+- [Bennett 1934 (QJRMS 60)](http://doi.org/10.1002/qj.49706025303)   
+  "_Some problems of modern meteorology, no. 13 the condensation of water in the atmosphere_"
+- [Bergeron 1935 (Proc. 5th Assembly U.G.G.I.)]() cited by: [Google Scholar](https://scholar.google.com/scholar?cites=6048590988138012399)   
+  "_On the physics of clouds and precipitation_"
+- [Köhler 1936 (T.  Faraday  Soc. 32)](http://doi.org/10.1039/TF9363201152)   
+  "_The nucleus in and the growth of hygroscopic droplets_"
 - [Houghton & Radford 1938](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.994.5302&rep=rep1&type=pdf)   
   "_ON THE MEASUREMENT OF DROP SIZE AND LIQUID WATER CONTENT IN FOGS AND CLOUDS_"
 
