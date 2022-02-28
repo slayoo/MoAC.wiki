@@ -63,6 +63,8 @@
 - [Bennett 1934 (QJRMS 60)](http://doi.org/10.1002/qj.49706025303)
 - [Bergeron 1935 (Proc. 5th Assembly U.G.G.I.)]() cited by: [Google Scholar](https://scholar.google.com/scholar?cites=6048590988138012399)
 - [Köhler 1936 (T.  Faraday  Soc. 32)](http://doi.org/10.1039/TF9363201152)
+- [Houghton & Radford 1938](https://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.994.5302&rep=rep1&type=pdf)   
+  "_ON THE MEASUREMENT OF DROP SIZE AND LIQUID WATER CONTENT IN FOGS AND CLOUDS_"
 
 ### 1940-s
 - [Schumann 1940 (QJRMS)](http://doi.org/10.1002/qj.49706628508)   
