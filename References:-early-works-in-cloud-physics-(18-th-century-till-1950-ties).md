@@ -129,7 +129,9 @@
 - [Bowen 1953](https://doi.org/10.1071/PH530490)   
   "_The influence of meteor dust on rainfall_"
 - [Melzak 1953 (Quart. J. Appl. Math., 11)](https://www.jstor.org/stable/43634040)    
-  "The effect of coalescence in certain collision processes"
+  "_The effect of coalescence in certain collision processes_"
+- Douglas & Marshall 1954 (Stormy Weather Group Rep. MW-19, McGill Univ.)      
+  "_The convection associated with the release of latent heat of sublimation_"
 - [Fritz 1954 (J. Meteorol. 11)](https://doi.org/10.1175/1520-0469(1954)011%3C0291:SOSEBC%3E2.0.CO;2)   
   "_Scattering and absorption of solar energy by clouds of large water drops_"
 - [Mason & Ramanadham 1954 (QJRMS 80)](https://doi.org/10.1002/qj.49708034508)    
