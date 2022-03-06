@@ -134,6 +134,8 @@
   "_The convection associated with the release of latent heat of sublimation_"
 - [Fritz 1954 (J. Meteorol. 11)](https://doi.org/10.1175/1520-0469(1954)011%3C0291:SOSEBC%3E2.0.CO;2)   
   "_Scattering and absorption of solar energy by clouds of large water drops_"
+- [Langleben 1954](https://doi.org/10.1002/qj.49708034404)   
+  "_The terminal velocity of snowflakes_"
 - [Mason & Ramanadham 1954 (QJRMS 80)](https://doi.org/10.1002/qj.49708034508)    
   "_Modification of the size distribution of falling raindrops by coalescence_"
 - [Hitschfeld 1955/1957 (in Artificial simulation of rain, edited by Weickmann and Smith, Pergamon Press)]()   
