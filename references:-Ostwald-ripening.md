@@ -20,14 +20,20 @@
   "_Growth of Cloud Drops by Condensation: Effect of Surface Tension on the Dispersion of Drop Sizes_"
 - [Vesala 1997](https://doi.org/10.1016/S0021-8502(96)00461-2)    
   "_Models for condensational growth and evaporation of binary aerosol particles_"
-- [Çelik and Marwitz 1999](https://doi.org/10.1175/1520-0469%281999%29056%3C3091:DSBBRP%3E2.0.CO;2)
+- [Çelik and Marwitz 1999](https://doi.org/10.1175/1520-0469%281999%29056%3C3091:DSBBRP%3E2.0.CO;2)   
+  "_Droplet Spectra Broadening by Ripening Process. Part I: Roles of Curvature and Salinity of Cloud Droplets_"
 - [Wood et al. 2002](https://doi.org/10.1175/1520-0469%282002%29059%3C2681:HIITSR%3E2.0.CO;2)
+  "_How Important Is the Spectral Ripening Effect in Stratiform Boundary Layer Clouds? Studies Using Simple Trajectory Analysis_"
 - [Pego 2007](http://www.math.cmu.edu/CNA/Publications/publications2006/001abs/001abs.html)   
   "_Lectures on dynamics in models of coarsening and coagulation_"
 - [Lewellen 2012](https://doi.org/10.1175/JAS-D-11-029.1)    
   "_Analytic Solutions for Evolving Size Distributions of Spherical Crystals or Droplets
 Undergoing Diffusional Growth in Different Regimes_"
-- [Baumgartner and Spichtinger 2018](https://doi.org/10.5194/acp-18-2525-2018)
-- [Yang_et_al_2018 (Atmos. Chem. Phys. 18)](http://doi.org/10.5194/acp-18-7313-2018)
+- [Baumgartner and Spichtinger 2018](https://doi.org/10.5194/acp-18-2525-2018)   
+  "_Towards a bulk approach to local interactions of hydrometeors_"   
+  > Note that the Wegener–Bergeron–Findeisen process is different from the Ostwald ripening, in which bigger particles grow at the expense of smaller particles due to the curvature dependency of the saturation pressure
+- [Yang_et_al_2018 (Atmos. Chem. Phys. 18)](http://doi.org/10.5194/acp-18-7313-2018)   
+  "_Cloud droplet size distribution broadening during diffusional growth: ripening amplified by deactivation and reactivation_"   
+  > Results show that the CDSD can be broadened during condensational growth as a result of Ostwald ripening amplified by droplet deactivation and reactivation
 - [Chandrakar et al. 2019 (QJRMS)](https://doi.org/10.1002/qj.3692)   
   "_Droplet size distributions in turbulent clouds: experimental evaluation of theoretical distributions_"
