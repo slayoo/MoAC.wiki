@@ -22,8 +22,9 @@
   "_Models for condensational growth and evaporation of binary aerosol particles_"
 - [Çelik and Marwitz 1999](https://doi.org/10.1175/1520-0469%281999%29056%3C3091:DSBBRP%3E2.0.CO;2)   
   "_Droplet Spectra Broadening by Ripening Process. Part I: Roles of Curvature and Salinity of Cloud Droplets_"
-- [Wood et al. 2002](https://doi.org/10.1175/1520-0469%282002%29059%3C2681:HIITSR%3E2.0.CO;2)
+- [Wood et al. 2002](https://doi.org/10.1175/1520-0469%282002%29059%3C2681:HIITSR%3E2.0.CO;2)    
   "_How Important Is the Spectral Ripening Effect in Stratiform Boundary Layer Clouds? Studies Using Simple Trajectory Analysis_"
+  > Recent modeling efforts (Celik and Marwitz 1999, henceforth CM99) have shown that parcels of air that remain within a cloud for significant periods of time undergo a ripening process whereby large droplets can grow at the expense of smaller droplets. This has been termed “Ostwald ripening,” following pioneering observations of crystals in 1896 by W. Ostwald. Because larger droplets grow and smaller droplets shrink, the effect of this process is to broaden the spectrum at both small and large sizes. Srivastava (1991) demonstrates, using the droplet growth equation, that the difference between the squared radii of any two activated nuclei is expected to increase with time, rather than remain constant, if the effect of droplet surface tension is included.
 - [Pego 2007](http://www.math.cmu.edu/CNA/Publications/publications2006/001abs/001abs.html)   
   "_Lectures on dynamics in models of coarsening and coagulation_"    
   > One of the classic dynamic scaling phenomenaobserved in material systems is Ostwald ripening, a process that occursduring the condensation of a supersaturated vapor, for example (think of clouds or fog), or during phase separation in metallic alloys.
