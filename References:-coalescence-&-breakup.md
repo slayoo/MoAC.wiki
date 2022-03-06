@@ -45,6 +45,8 @@
 ### breakup:
 - [Magarvey & Taylor 1956 (J. Appl. Phys. 27)](http://doi.org/10.1063/1.1722216)   
   "_Free Fall Breakup of Large Drops_"
+- [Komabayasi et al. 1964](https://doi.org/10.2151/jmsj1923.42.5_330)   
+  "_Life Time of Water Drops before Breaking and Size Distribution of Fragment Droplets_"
 - [Provata & Nicolis 1994 (J. Stat. Phys. 74)](http://doi.org/10.1007/BF02186807)
   "_A microscopic aggregation model of droplet dynamics in warm clouds_"
 - [Costas et al. 1995](https://doi.org/10.1088/0305-4470/28/11/004)   
