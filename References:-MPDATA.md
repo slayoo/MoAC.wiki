@@ -8,6 +8,8 @@
 - [Røed L.P. 2019](https://doi.org/10.1007/978-3-319-93864-6_5)    
   "_Advection Problem. In: Atmospheres and Oceans on Computers_" 
   (incl. overview of MPDATA)
+- [Randall 2021 (unpublished)](http://hogback.atmos.colostate.edu/group/dave/at604pdf/An_Introduction_to_Numerical_Modeling_of_the_Atmosphere.pdf)   
+  "_An Introduction to Numerical Modeling of the Atmosphere_" 
 
 ### MPDATA reviews:
 - Smolarkiewicz and Margolin 1998
