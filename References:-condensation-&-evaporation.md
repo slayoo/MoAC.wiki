@@ -56,31 +56,7 @@
 - [Smolı́k et al. 2001 (J. Aerosol Sci. 32)](https://doi.org/10.1016/S0021-8502%2800%2900118-X) + [erratum](https://doi.org/10.1016/S0021-8502%2801%2900175-6)
 
 ### Ostwald ripening (even if not named so or mentioned in context of other process):
-- Ostwald 1900
-- [Arenberg 1939 (J. Atmos. Sci.)](http://doi.org/10.1175/1520-0477-20.10.444) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=8244002676805439446)
-- [Hagen 1979](https://doi.org/10.1175/1520-0450%281979%29018%3C1035:ANCMFT%3E2.0.CO;2)
-- [Tsang & Brock 1984](https://doi.org/10.1080/02786828408959016)   
-  "_On Ostwald Ripening_"
-- [Tsang & Brock 1986](https://doi.org/10.1080/02786828608959103)   
-  "_Dynamics of Ostwald Ripening with Coalescencefor Aerosols with Continuum Diffusive Growth Laws_"
-- [Barrett & Clement 1988](https://doi.org/10.1016/0021-8502(88)90225-X)   
-  "_Growth rates for liquid drops_"
-- [Gelbard 1990](https://doi.org/10.1080/02786829008959355)
-- [Kulmala et al. 1992](https://doi.org/10.1016/0021-8502%2892%2990362-Y)
-- [Srivastava 1991](http://doi.org/10.1175/1520-0469%281991%29048<1596%3AGOCDBC>2.0.CO%3B2)
-- [Vesala 1997](https://doi.org/10.1016/S0021-8502(96)00461-2)    
-  "_Models for condensational growth and evaporation of binary aerosol particles_"
-- [Çelik and Marwitz 1999](https://doi.org/10.1175/1520-0469%281999%29056%3C3091:DSBBRP%3E2.0.CO;2)
-- [Wood et al. 2002](https://doi.org/10.1175/1520-0469%282002%29059%3C2681:HIITSR%3E2.0.CO;2)
-- [Pego 2007](http://www.math.cmu.edu/CNA/Publications/publications2006/001abs/001abs.html)   
-  "_Lectures on dynamics in models of coarsening and coagulation_"
-- [Lewellen 2012](https://doi.org/10.1175/JAS-D-11-029.1)    
-  "_Analytic Solutions for Evolving Size Distributions of Spherical Crystals or Droplets
-Undergoing Diffusional Growth in Different Regimes_"
-- [Baumgartner and Spichtinger 2018](https://doi.org/10.5194/acp-18-2525-2018)
-- [Yang_et_al_2018 (Atmos. Chem. Phys. 18)](http://doi.org/10.5194/acp-18-7313-2018)
-- [Chandrakar et al. 2019 (QJRMS)](https://doi.org/10.1002/qj.3692)   
-  "_Droplet size distributions in turbulent clouds: experimental evaluation of theoretical distributions_"
+moved here: https://github.com/atmos-cloud-sim-uj/MoAC/wiki/references:-Ostwald-ripening
 
 ### radiative effects and condensation:
 - [Roach 1976 (QJRMS)](http://doi.org/10.1002/qj.49710243207)
