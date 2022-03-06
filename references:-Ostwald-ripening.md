@@ -25,10 +25,11 @@
 - [Wood et al. 2002](https://doi.org/10.1175/1520-0469%282002%29059%3C2681:HIITSR%3E2.0.CO;2)
   "_How Important Is the Spectral Ripening Effect in Stratiform Boundary Layer Clouds? Studies Using Simple Trajectory Analysis_"
 - [Pego 2007](http://www.math.cmu.edu/CNA/Publications/publications2006/001abs/001abs.html)   
-  "_Lectures on dynamics in models of coarsening and coagulation_"
+  "_Lectures on dynamics in models of coarsening and coagulation_"    
+  > One of the classic dynamic scaling phenomenaobserved in material systems is Ostwald ripening, a process that occursduring the condensation of a supersaturated vapor, for example (think of clouds or fog), or during phase separation in metallic alloys.
 - [Lewellen 2012](https://doi.org/10.1175/JAS-D-11-029.1)    
-  "_Analytic Solutions for Evolving Size Distributions of Spherical Crystals or Droplets
-Undergoing Diffusional Growth in Different Regimes_"
+  "_Analytic Solutions for Evolving Size Distributions of Spherical Crystals or Droplets Undergoing Diffusional Growth in Different Regimes_"   
+  > In the limit of zero external forcing on the parcel the size-spectrum solution is mathematically equivalent to a classic result in the theory of Ostwald ripening of solid solutions. It is argued that the slow-growth regime may be important in the evolution of contrail cirrus and perhaps in setting upper limits on droplet number densities in stratiform boundary layer clouds. 
 - [Baumgartner and Spichtinger 2018](https://doi.org/10.5194/acp-18-2525-2018)   
   "_Towards a bulk approach to local interactions of hydrometeors_"   
   > Note that the Wegener–Bergeron–Findeisen process is different from the Ostwald ripening, in which bigger particles grow at the expense of smaller particles due to the curvature dependency of the saturation pressure
