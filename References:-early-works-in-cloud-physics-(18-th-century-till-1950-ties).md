@@ -94,6 +94,8 @@
   "_The growth of cloud drops in uniformly cooled air_"
 - [Kraus & Smith 1949 (Aust. J. Sci. Res.)](http://doi.org/10.1071/CH9490376)   
   "_Theoretical Aspects of Cloud Drop Distributions_"
+- [Gunn 1949 (JGR)](https://doi.org/10.1029/JZ054i001p00057)   
+  "_The free electrical charge on thunderstorm rain and its relation to droplet size_"
 - [Gunn & Kinzer 1949 (J. Meteorology)](https://doi.org/10.1175/1520-0469(1949)006%3C0243:TTVOFF%3E2.0.CO;2)   
   "_The terminal velocity of fall for water droplets in stagnant air_"
 - [Schaefer 1949 (Chem. Rev. 44)](https://doi.org/10.1021/cr60138a004)    
