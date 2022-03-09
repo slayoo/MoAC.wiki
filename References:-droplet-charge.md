@@ -16,13 +16,15 @@
 
 ### electric field vs. freezing:
 - [Mudiar et al. 2021](https://doi.org/10.1007/s12040-021-01736-6)   
-  "_A laboratory investigation of electrical influence on the freezing of water drops: A cloud physics perspective"
+  "_A laboratory investigation of electrical influence on the freezing of water drops: A cloud physics perspective_"
 
 ### measurements:
 - [Beard, Ochs III & Twohy 2004](https://doi.org/10.1029/2004GL020465)    
   "_Aircraft measurements of high average charges on cloud drops in layer clouds_"
 
 ### misc:
+- [Gunn 1949 (JGR)](https://doi.org/10.1029/JZ054i001p00057)   
+  "_The free electrical charge on thunderstorm rain and its relation to droplet size_"
 - [Chamberlayne & Zare 2020](https://aip.scitation.org/doi/full/10.1063/5.0006550)   
   "_Simple model for the electric field and spatial distribution of ions in a microdroplet_"
 - [Xiong et al. 2020](https://pubs.acs.org/doi/abs/10.1021/acs.jpclett.0c02061)   
