@@ -42,6 +42,8 @@
   "_Hydrogen  and  oxygen  isotope  fractionation between ice and water_"
 - [Van Hook 1968 (J. Phys. Chem. 72)](http://doi.org/10.1021/j100850a028)    
   "_Vapor  pressures  of  the  isotopic  waters  and ices_"
+- [Rosinski et al 1969](https://doi.org/10.1175/1520-0469(1969)026%3C0289:ROAPAF%3E2.0.CO;2)      
+  "_Removal of Aerosol Particles and Fractional Separation of HDO-H2O During Snowstorms_"
 
 ### Rayleigh distillation/fractionation - basics
 - [Rayleigh 1902 (Philos. Mag. 4)](https://doi.org/10.1080/14786440209462876)   
