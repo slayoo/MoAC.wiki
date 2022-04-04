@@ -25,6 +25,8 @@
 ### 1950-s
 - [Houghton 1959 (Science 129)](http://doi.org/10.1126/science.129.3345.307)    
   "_Cloud Physics_"
+- [Isono, Komabayasi & Ono 1959 (Nature, 183)](https://doi.org/10.1038/183317a0)   
+  "_Volcanoes as a source of atmospheric ice nuclei_"
 
 ### 1960-s
 - [Picciotto et al. 1960 (Nature 187)](http://doi.org/10.1038/187857a0)   
