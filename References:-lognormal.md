@@ -35,6 +35,10 @@
 
 ### 1960-ties:
 
+- [Fay & Ashford](https://doi.org/10.1088/0508-3443/11/1/302)   
+  "_Size distribution of airborne dust samples from British coalmines_"
+  > plotting the logarithm  of the observed number of particles  per  unit interval of particle  size against (in  turn)  particle size, the square root of particle size and the logarithm of particle size
+
 - [Fletcher 1962]()   
   "The Physics of Rainclouds"
   > A somewhat different approach has been adopted by Levin (1954b) who remarks that in fact all observed drop size-distributions are very close to log-normal distribution typical of most collections of particles having a common origin (see chapter 4). He further pointed out that both the Marshall-Palmer distribution (7.19) and that used by Khrgian, Mazin and Cao (1952), namely ... are close approximations to the log-normal distribution at values of x rather greater than the median value. The log-normal distribution has the further advantage of limiting the number of very small drops in the distribution, a feture found in the observations ... but not shown by either of the distributions.
