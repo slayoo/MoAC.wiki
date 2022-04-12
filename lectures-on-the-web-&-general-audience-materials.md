@@ -21,3 +21,5 @@ https://www.youtube.com/watch?v=PuifkybeJu0
 
 The Atmosphere, the Ocean, and Environmental Change @ Yale (with videos):   
 https://oyc.yale.edu/geology-and-geophysics/gg-140
+
+https://deep-convection.org/
