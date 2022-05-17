@@ -10,6 +10,8 @@
   "_The Effects of In-Cloud Sulfate Production on Light-Scattering Properties of Continental Aerosol_"
 - [Hoppel et al. 1994 (J. Geophys. Res.)](http://doi.org/10.1029/94JD00797)    
   "_Marine boundary layer measurements of new particle formation and the effects nonprecipitating clouds have on aerosol size distribution_"
+- [Pruppacher & Jaenicke (Atmos. Research)](https://doi.org/10.1016/0169-8095(94)00098-X)    
+  "_The processing of water vapor and aerosols by atmospheric clouds, a global estimate_"
 - [Cantrell et al. 1999 (J. Geophys. Res, 104)](https://doi.org/10.1029/1999JD900252)    
   "_Cloud properties inferred from bimodal aerosol number distributions_"
 - [Kreidenweis et al. 2003 (J. Geophys. Res. 108)](http://doi.org/10.1029/2002JD002697) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=6075280627277188997)   
