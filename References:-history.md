@@ -9,6 +9,8 @@
   "_100 Years of Progress in Cloud Physics, Aerosols, and Aerosol Chemistry Research_"
 
 ### biographies:
+- (https://www.aps.org/publications/apsnews/201105/physicshistory.cfm)   
+  "_François-Marie Raoult and Raoult’s Law: May 23, 1887_"
 - [on Maurycy Pius Rudzki by Jackowski & Krzemień (Hist. Geo Space. Sci. 7)](https://doi.org/10.5194/hgss-7-23-2016)
 - [Szpecht 1939](https://kpbc.umk.pl/publication/75254)   
   "_Wśród fizyków polskich_" (incl. chapters on Smoluchowski and Rudzki)
