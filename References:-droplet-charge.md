@@ -3,6 +3,8 @@
   "_Aitken Condensation Nuclei_"
 - [Takahashi 1973 (J. Atmos. Sci. 30(2))](https://doi.org/10.1175/1520-0469%281973%29030%3C0249:EOCAEL%3E2.0.CO;2)    
   "_Electrification of Condensing and Evaporating Liquid Drops_"
+- [Harrison 2000 (Space Science Rev.)](https://doi.org/10.1023/A:1026708415235)   
+  "_Cloud Formation and the Possible Significance of Charge for Atmospheric Condensation and Ice Nuclei_"
 - [Harrison & Carlslaw 2003 (Rev. Geophys.)](http://doi.org/10.1029/2002RG000114)    
   "_Ion‐aerosol‐cloud processes in the lower atmosphere_"
 - [Harrison & Ambaum 2008 (Proc. Royal Soc. A)](http://doi.org/10.1098/rspa.2008.0009)    
