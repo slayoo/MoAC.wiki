@@ -15,6 +15,8 @@
   "_Electrically induced coalescence of droplet clusters in external electric fields_"
 
 ### electric field vs. freezing:
+- [Rydock & Williams 1991](https://doi.org/10.1002/qj.49711749809)   
+  "Charge separation associated with frost growth"
 - [Mudiar et al. 2021](https://doi.org/10.1007/s12040-021-01736-6)   
   "_A laboratory investigation of electrical influence on the freezing of water drops: A cloud physics perspective_"
 
