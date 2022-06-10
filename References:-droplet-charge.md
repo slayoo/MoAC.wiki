@@ -29,6 +29,8 @@
 ### misc:
 - [Gunn 1949 (JGR)](https://doi.org/10.1029/JZ054i001p00057)   
   "_The free electrical charge on thunderstorm rain and its relation to droplet size_"
+- [Brazier‐Smith 1971 (Physics of Fluids)](https://doi.org/10.1063/1.1693258)   
+  "_Stability and Shape of Isolated and Pairs of Water Drops in an Electric Field_"
 - [Chamberlayne & Zare 2020](https://aip.scitation.org/doi/full/10.1063/5.0006550)   
   "_Simple model for the electric field and spatial distribution of ions in a microdroplet_"
 - [Xiong et al. 2020](https://pubs.acs.org/doi/abs/10.1021/acs.jpclett.0c02061)   
