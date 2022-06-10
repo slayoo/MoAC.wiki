@@ -18,6 +18,8 @@
   > After about ten seconds the condensation rate has increased so much that the water saturation passes its maximum and particles which have not reached a size large enough start to evaporate due to the Kelvin effect (Ostwald ripening).
 - [Srivastava 1991](http://doi.org/10.1175/1520-0469%281991%29048<1596%3AGOCDBC>2.0.CO%3B2)   
   "_Growth of Cloud Drops by Condensation: Effect of Surface Tension on the Dispersion of Drop Sizes_"
+- [Sagui & Desai 1995 (Phys. Rev. Lett. 74)](https://doi.org/10.1103/PhysRevLett.74.1119)   
+  "_Ostwald Ripening in Systems with Competing Interactions_"
 - [Vesala 1997](https://doi.org/10.1016/S0021-8502(96)00461-2)    
   "_Models for condensational growth and evaporation of binary aerosol particles_"
 - [Çelik and Marwitz 1999](https://doi.org/10.1175/1520-0469%281999%29056%3C3091:DSBBRP%3E2.0.CO;2)   
