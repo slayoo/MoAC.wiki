@@ -26,6 +26,8 @@
   "_Accounting for Polydispersion in the Eulerian Large Eddy Simulation of the Two-Phase Flow in an Aeronautical-type Burner_"
 - [Baumgartner & Spichtinger 2018 (Theor. Comput. Fluid Dyn. 32(1))](http://doi.org/10.1007/s00162-017-0437-x)   
   "_Diffusional growth of cloud particles: existence and uniqueness of solutions_"
+- [Richter et al 2021](https://doi.org/10.1007/s10546-020-00595-w)   
+  "_A Lagrangian Cloud Model for the Study of Marine Fog_"
 
 ### supersaturation fluctuations, stochastic condensation:
 - [Arenberg 1939 (J. Atmos. Sci.)](http://doi.org/10.1175/1520-0477-20.10.444) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=8244002676805439446)
