@@ -30,27 +30,44 @@
   "_A Lagrangian Cloud Model for the Study of Marine Fog_"
 
 ### supersaturation fluctuations, stochastic condensation:
-- [Arenberg 1939 (J. Atmos. Sci.)](http://doi.org/10.1175/1520-0477-20.10.444) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=8244002676805439446)
-- [Sommeria & Deardorff 1977 (J. Atmos. Sci. 34(2))](https://doi.org/10.1175/1520-0469%281977%29034%3C0344:SSCIMO%3E2.0.CO;2)
-- [Clark & Hall 1979 (J. Atmos. Sci. 36(3))](http://doi.org/10.1175/1520-0469%281979%29036<0470:ANEOSC>2.0.CO;2)
+- [Arenberg 1939 (J. Atmos. Sci.)](http://doi.org/10.1175/1520-0477-20.10.444) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=8244002676805439446)   
+  "_Turbulence As The Major Factor in the Growth of Cloud Drops_"
+- [Sommeria & Deardorff 1977 (J. Atmos. Sci. 34(2))](https://doi.org/10.1175/1520-0469%281977%29034%3C0344:SSCIMO%3E2.0.CO;2)   
+  "_Subgrid-Scale Condensation in Models of Nonprecipitating Clouds_"
+- [Clark & Hall 1979 (J. Atmos. Sci. 36(3))](http://doi.org/10.1175/1520-0469%281979%29036<0470:ANEOSC>2.0.CO;2)   
+  "_A Numerical Experiment on Stochastic Condensation Theory_"
 - [Brock 1982 (Aerosol Sci. Tech. 2)](http://doi.org/10.1080/02786828308958617)   
   "_New Aspects of Aerosol Growth Processes_"
-- [Politovich & Cooper 1988 (J. Atmos. Sci.)](https://doi.org/10.1175/1520-0469%281988%29045%3C1651:VOTSIC%3E2.0.CO;2)
-- [Srivastava 1989 (J. Atmos. Sci. 46(7))](http://doi.org/10.1175/1520-0469%281989%29046<0869%3AGOCDBC>2.0.CO%3B2)
+- [Politovich & Cooper 1988 (J. Atmos. Sci.)](https://doi.org/10.1175/1520-0469%281988%29045%3C1651:VOTSIC%3E2.0.CO;2)   
+  "_Variability of the Supersaturation in Cumulus Clouds_"
+- [Srivastava 1989 (J. Atmos. Sci. 46(7))](http://doi.org/10.1175/1520-0469%281989%29046<0869%3AGOCDBC>2.0.CO%3B2)   
+  "_Growth Of Cloud Drops by Condensation: A Criticism of Currently Accepted Theory and a New Approach_"
 - [Korolev 1995 (J. Atmos. Sci.)](https://doi.org/10.1175/1520-0469(1995)052<3620:TIOSFO>2.0.CO;2)   
   "_The Influence of Supersaturation Fluctuations on Droplet Size Spectra Formation_"
-- [Kulmala et al. 1997 (J. Aerosol Sci.)](https://doi.org/10.1016/S0021-8502(97)00015-3)
-- [Khvorostyanov & Curry 1999 (J. Atmos. Sci. 56(23))](http://dx.doi.org/10.1175/1520-0469%281999%29056%3C3997:TTTOSC%3E2.0.CO;2)
-- [Hammer et al. 2015](http://doi.org/10.5194/acp-15-10309-2015)
-- [Jeffery et al. 2007 (J. Atmos. Sci. 64(11))](https://doi.org/10.1175/2006JAS2147.1)
-- [Chandrakar et al. 2016 (PNAS)](https://doi.org/10.1073/pnas.1612686113)
-- [Siewert et al. 2017 (J. Fluid Mech. 810)](https://doi.org/10.1017/jfm.2016.712)
-- [Siebert & Shaw 2017 (J. Atmos. Sci. 74(4))](https://doi.org/10.1175/JAS-D-16-0115.1)
-- [Abade and Grabowski 2017 (J. Atmos. Sci. 74(5))](http://doi.org/10.1175%2FJAS-D-17-0043.1)
-- [Desai et al. 2018 (J. Astmos. Sci. 75(1))](https://doi.org/10.1175/JAS-D-17-0158.1)
-- [Abade et al. 2018 (J. Atmosf. Sci. 75(10))](https://doi.org/10.1175/JAS-D-18-0078.1)
-- [Li et al. 2019 (Atmos. Chem. Phys. 19)](http://doi.org/10.5194/acp-19-639-2019)
-- [Chandrakar et al. 2019 (J. Fluid Mech.)](https://doi.org/10.1017/jfm.2019.895)
+- [Kulmala et al. 1997 (J. Aerosol Sci.)](https://doi.org/10.1016/S0021-8502(97)00015-3)   
+  "_The effect of saturation fluctuations on droplet growth_"
+- [Khvorostyanov & Curry 1999 (J. Atmos. Sci. 56(23))](http://dx.doi.org/10.1175/1520-0469%281999%29056%3C3997:TTTOSC%3E2.0.CO;2)   
+  "_Toward the Theory of Stochastic Condensation in Clouds. Part II: Analytical Solutions of the Gamma-Distribution Type_"
+- [Hammer et al. 2015](http://doi.org/10.5194/acp-15-10309-2015)   
+  "_Sensitivity estimations for cloud droplet formation in the vicinity of the high-alpine research station Jungfraujoch (3580 m a.s.l.)_"
+- [Jeffery et al. 2007 (J. Atmos. Sci. 64(11))](https://doi.org/10.1175/2006JAS2147.1)   
+  "_Another Look at Stochastic Condensation for Subgrid Cloud Modeling: Adiabatic Evolution and Effects_"
+- [Chandrakar et al. 2016 (PNAS)](https://doi.org/10.1073/pnas.1612686113)   
+  "_Aerosol indirect effect from turbulence-induced broadening of cloud-droplet size distributions_"
+- [Siewert et al. 2017 (J. Fluid Mech. 810)](https://doi.org/10.1017/jfm.2016.712)   
+  "_Statistical steady state in turbulent droplet condensation_"
+- [Siebert & Shaw 2017 (J. Atmos. Sci. 74(4))](https://doi.org/10.1175/JAS-D-16-0115.1)   
+  "_Supersaturation Fluctuations during the Early Stage of Cumulus Formation_"
+- [Grabowski & Abade 2017 (J. Atmos. Sci. 74(5))](http://doi.org/10.1175%2FJAS-D-17-0043.1)   
+  "_Broadening of Cloud Droplet Spectra through Eddy Hopping: Turbulent Adiabatic Parcel Simulations_"
+- [Desai et al. 2018 (J. Astmos. Sci. 75(1))](https://doi.org/10.1175/JAS-D-17-0158.1)   
+  "_Influence of Microphysical Variability on Stochastic Condensation in a Turbulent Laboratory Cloud_"
+- [Abade et al. 2018 (J. Atmosf. Sci. 75(10))](https://doi.org/10.1175/JAS-D-18-0078.1)   
+  "_Broadening of Cloud Droplet Spectra through Eddy Hopping: Turbulent Entraining Parcel Simulations_"
+- [Li et al. 2019 (Atmos. Chem. Phys. 19)](http://doi.org/10.5194/acp-19-639-2019)   
+  "_Cloud-droplet growth due to supersaturation fluctuations in stratiform clouds_"
+- [Chandrakar et al. 2019 (J. Fluid Mech.)](https://doi.org/10.1017/jfm.2019.895)   
+  "_Supersaturation fluctuations in moist turbulent Rayleigh–Bénard convection: a two-scalar transport problem_"
 - [Chandrakar et al. 2019 (QJRMS)](https://doi.org/10.1002/qj.3692)   
   "_Droplet size distributions in turbulent clouds: experimental evaluation of theoretical distributions_"
 - [Prabhakaran et al. 202? (?)](https://digitalcommons.mtu.edu/data-files/3/)   
