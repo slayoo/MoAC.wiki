@@ -7,17 +7,25 @@
   "_Growth of Cloud Drops by Condensation: Effect of Surface Tension on the Dispersion of Drop Sizes_"
 
 ### drop growth equation, droplet heat budget, droplet temperatures:
-- [Young 1974 (J. Atmos. Sci. 31)](http://doi.org/10.1175/1520-0469%281974%29031<1735%3AANSOWO>2.0.CO%3B2)
-- [Loyalka & Park 1988 (J. Colloid Int. Surf. 125(2))](https://doi.org/10.1016/0021-9797%2888%2990038-0)
+- [Young 1974 (J. Atmos. Sci. 31)](http://doi.org/10.1175/1520-0469%281974%29031<1735%3AANSOWO>2.0.CO%3B2)   
+  "_A Numerical Simulation of Wintertime, Orographic Precipitation: Part I. Description of Model Microphysics and Numerical Techniques_"
+- [Loyalka & Park 1988 (J. Colloid Int. Surf. 125(2))](https://doi.org/10.1016/0021-9797%2888%2990038-0)   
+  "_Aerosol growth by condensation: A generalization of mason's formula_"
   cited by: [Google Scholar](https://scholar.google.com/scholar?cites=4225729678301466393)
-- [Barrett & Clement 1988](https://doi.org/10.1016/0021-8502(88)90225-X)   
+- [Barrett & Clement 1988](https://doi.org/10.1016/0021-8502(88)90225-X)     
   "_Growth rates for liquid drops_"
-- [Vesala et al. 1997 (J. Aerosol Sci. 28(4))](http://doi.org/10.1016/S0021-8502%2896%2900461-2)
-- [Kostinski 2009 (Environ. Res. Lett. 4)](http://doi.org/10.1088/1748-9326/4/1/015005)
-- [Blossey et al. 2010 (J. Geophys. Res. 115)](http://doi.org/10.1029/2010JD014554)   
-- [Arabas & Pawlowska 2011 (Geosci. Model. Dev. 4)](http://doi.org/10.5194/gmd-4-15-2011)
-- [Vié et al. 2013 (Flow Turbulence Combust.)](http://doi.org/10.1007/s10494-012-9440-x)
-- [Baumgartner & Spichtinger 2018 (Theor. Comput. Fluid Dyn. 32(1))](http://doi.org/10.1007/s00162-017-0437-x)
+- [Vesala et al. 1997 (J. Aerosol Sci. 28(4))](http://doi.org/10.1016/S0021-8502%2896%2900461-2)   
+  "_Models for condensational growth and evaporation of binary aerosol particles_"
+- [Kostinski 2009 (Environ. Res. Lett. 4)](http://doi.org/10.1088/1748-9326/4/1/015005)   
+  "_Simple approximations for condensational growth_"
+- [Blossey et al. 2010 (J. Geophys. Res. 115)](http://doi.org/10.1029/2010JD014554)    
+  "_Isotopic composition of water in the tropical tropopause layer in cloud-resolving simulations of an idealized tropical circulation_"
+- [Arabas & Pawlowska 2011 (Geosci. Model. Dev. 4)](http://doi.org/10.5194/gmd-4-15-2011)   
+  "_Adaptive method of lines for multi-component aerosol condensational growth and CCN activation _"
+- [Vié et al. 2013 (Flow Turbulence Combust.)](http://doi.org/10.1007/s10494-012-9440-x)   
+  "_Accounting for Polydispersion in the Eulerian Large Eddy Simulation of the Two-Phase Flow in an Aeronautical-type Burner_"
+- [Baumgartner & Spichtinger 2018 (Theor. Comput. Fluid Dyn. 32(1))](http://doi.org/10.1007/s00162-017-0437-x)   
+  "_Diffusional growth of cloud particles: existence and uniqueness of solutions_"
 
 ### supersaturation fluctuations, stochastic condensation:
 - [Arenberg 1939 (J. Atmos. Sci.)](http://doi.org/10.1175/1520-0477-20.10.444) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=8244002676805439446)
