@@ -21,7 +21,7 @@
 - [Blossey et al. 2010 (J. Geophys. Res. 115)](http://doi.org/10.1029/2010JD014554)    
   "_Isotopic composition of water in the tropical tropopause layer in cloud-resolving simulations of an idealized tropical circulation_"
 - [Arabas & Pawlowska 2011 (Geosci. Model. Dev. 4)](http://doi.org/10.5194/gmd-4-15-2011)   
-  "_Adaptive method of lines for multi-component aerosol condensational growth and CCN activation _"
+  "_Adaptive method of lines for multi-component aerosol condensational growth and CCN activation_"
 - [Vié et al. 2013 (Flow Turbulence Combust.)](http://doi.org/10.1007/s10494-012-9440-x)   
   "_Accounting for Polydispersion in the Eulerian Large Eddy Simulation of the Two-Phase Flow in an Aeronautical-type Burner_"
 - [Baumgartner & Spichtinger 2018 (Theor. Comput. Fluid Dyn. 32(1))](http://doi.org/10.1007/s00162-017-0437-x)   
