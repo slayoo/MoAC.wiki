@@ -134,7 +134,9 @@
 - [Penner et al. 2004 (Nature 427)](https://doi.org/10.1038/nature02234)   
   "_Observational evidence of a change in radiative forcing due to the indirect aerosol effect_"
 - [Ackerman et al. 2004 (Nature 432)](https://doi.org/10.1038/nature03174)   
-  "The impact of humidity above stratiform clouds on indirect aerosol climate forcing"
+  "_The impact of humidity above stratiform clouds on indirect aerosol climate forcing_"
+- [Sastry 2005 (Nature 438)](https://doi.org/10.1038/438746a)   
+  "_Ins and outs of ice nucleation_"
 - [Dusek et al. 2006 (Science 312)](https://doi.org/10.1126/science.1125261)   
   "_Size matters more than chemistry for cloud-nucleating ability of aerosol particles_"
 - [Worden et al. 2007 (Nature 445)](http://doi.org/10.1038/nature05508)   
