@@ -45,6 +45,8 @@
   "_Atmospheric Ice Nuclei from Decomposing Vegetation_"
 - [Hallett & Mossop 1974 (Nature 249)](https://doi.org/10.1038/249026a0)    
   "_Production of secondary ice particles during the riming process_"
+- [Mossop & Hallett 1974 (Science 186)](https://doi.org/10.1126/science.186.4164.632)
+  "_Ice Crystal Concentration in Cumulus Clouds: Influence of the Drop Spectrum_"
 
 ### 1980-s
 - [Hall et al. 1980 (Nature 285)](https://doi.org/10.1038/285195a0)   
