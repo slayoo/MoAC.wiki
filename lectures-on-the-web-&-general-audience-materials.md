@@ -26,3 +26,6 @@ https://deep-convection.org/
 
 „Klimat złożony i prosty – Nobel 2021” (Aleksandra Kardaś)   
 https://www.youtube.com/watch?v=dsf-Lqx4gRc
+
+visualizations of flows simulated with MicroHH
+https://vimeo.com/channels/microhh/
