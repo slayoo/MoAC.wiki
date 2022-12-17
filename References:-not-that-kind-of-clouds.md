@@ -45,3 +45,7 @@
 ### Powders:
 - [Ceylan & Kelbalıyev 2001 (Powder Technology)](https://doi.org/10.1016/S0032-5910(00)00415-0)   
   "Stochastical modeling of the granule size distribution in the agglomeration processes of powdered materials"
+
+### Coagulation and games:
+- [Itoh 2018](https://arxiv.org/abs/1808.02386)   
+  "Coalescence Model of Rock-Paper-Scissors Particles"
