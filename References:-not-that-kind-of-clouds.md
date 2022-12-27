@@ -25,10 +25,14 @@
 ### Plankton:
 - [Jokulsdottir & Archer 2016](http://doi.org/10.5194/gmd-9-1455-2016)
 
-### Instruments:
+### Measurement instruments:
 - [McMurry 2000](https://doi.org/10.1080/02786820050121512)
 - [Roberts & Nenes 2005 (Aerosol Sci. Tech.)](http://doi.org/10.1080/027868290913988)
 - [Raatikainen et al. 2014 (Aerosol Sci. Tech.)](http://doi.org/10.1080/02786826.2014.899429)
+
+### Other instruments:
+- [Kowalski & Boreyko 2022](https://doi.org/10.1039/d2sm00674j)    
+  "_Dynamics of fog droplets on a harp wire_"
 
 ### Exhaled/Inhaled Particles:
 - [Walker et al. 2021](https://doi.org/10.1021/acscentsci.0c01522)   
