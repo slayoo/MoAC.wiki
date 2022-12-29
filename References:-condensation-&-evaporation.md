@@ -1,6 +1,6 @@
 ### saturation balance equation
 - [Squires 1952a (Austral. J. Sci. Res. 5)](http://doi.org/10.1071/CH9520059)   
-  "_The Growth of Cloud Drops by Condensation. I. General Characteristics_"
+  "_The Growth of Cloud Drops by ConMadensation. I. General Characteristics_"
 - [Srivastava 1989 (J. Atmos. Sci. 46)](http://doi.org/10.1175/1520-0469%281989%29046%3C0869%3AGOCDBC%3E2.0.CO%3B2)   
   "_Growth Of Cloud Drops by Condensation: A Criticism of Currently Accepted Theory and a New Approach_"
 - [Srivastava 1991 (J. Atmos. Sci. 48(13)](http://doi.org/10.1175/1520-0469%281991%29048<1596%3AGOCDBC>2.0.CO%3B2)   
@@ -32,6 +32,8 @@
 ### supersaturation fluctuations, stochastic condensation:
 - [Arenberg 1939 (J. Atmos. Sci.)](http://doi.org/10.1175/1520-0477-20.10.444) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=8244002676805439446)   
   "_Turbulence As The Major Factor in the Growth of Cloud Drops_"
+- [Mazin 1968 (Proc. Int. Conf on Cloud Phys., Toronto)](https://worldcat.org/oclc/633509800)   
+  "_The Stochastic Condensation and Its Effect on the Formation of Cloud Drop Size Distribution_"
 - [Sommeria & Deardorff 1977 (J. Atmos. Sci. 34(2))](https://doi.org/10.1175/1520-0469%281977%29034%3C0344:SSCIMO%3E2.0.CO;2)   
   "_Subgrid-Scale Condensation in Models of Nonprecipitating Clouds_"
 - [Clark & Hall 1979 (J. Atmos. Sci. 36(3))](http://doi.org/10.1175/1520-0469%281979%29036<0470:ANEOSC>2.0.CO;2)   
