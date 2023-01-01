@@ -16,9 +16,10 @@ references:
   * continuous integration
 ## D
   * deliquescence
-  * dew point deficit
+  * dew point deficit = niedosyt punktu rosy
   * donor-cell scheme
 ## E
+  * ensemble (cloud ensemble) = formacja chmur
   * external mixture
   * eyewall
 ## H
