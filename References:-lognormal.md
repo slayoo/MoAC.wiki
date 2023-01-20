@@ -47,6 +47,10 @@
 
   > As with most dispersion processes, the size-distribution is, to a first approximation, log-normal (see fig. 4.1.). 
 
+- [Mitchell 1968](https://doi.org/10.1364/JOSA.58.001267)    
+  "Permanence of the Log-Normal Distribution"
+  > the log-normal distribution is a better representation than the normal for the distribution of the sum of log-normal variates
+
 - [Kovetz 1969](https://doi.org/10.1175/1520-0469(1969)026%3C0302:AASFTC%3E2.0.CO;2)   
   "An Analytical Solution for the Change of Cloud and Fog Droplet Spectra Due to Condensation"    
   > There are both theoretical and experimental resons to believe that the distribution of condensation nuclei, from which the newly created droplets are formed, is a log-normal one (e.g., Fletcher, 1962, chap. 4).
