@@ -103,6 +103,8 @@
   "_Climate Forcing by Anthropogenic Aerosols_"
 - [Novakov & Penner 1993 (Nature 365)](https://doi.org/10.1038/365823a0)    
   "_Large contribution of organic aerosols to cloud-condensation-nuclei concentrations_"
+- [Kaufman & Tanré 1994 (Nature 369)](https://doi.org/10.1038/369045a0)   
+  "_Effect of variations in super-saturation on the formation of cloud condensation nuclei_"
 - [Pincus & Baker 1994 (Nature 372)](https://doi.org/10.1038/372250a0)   
   "_Effect of precipitation on the albedo susceptibility of clouds in the marine boundary layer_"
 - [Kulmala et al. 1997 (Nature 388)](http://doi.org/10.1038/41000)    
