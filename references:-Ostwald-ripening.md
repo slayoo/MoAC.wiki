@@ -42,3 +42,6 @@
 - [Chandrakar et al. 2019 (QJRMS)](https://doi.org/10.1002/qj.3692)   
   "_Droplet size distributions in turbulent clouds: experimental evaluation of theoretical distributions_"
   > ... optimal distribution breaks down for broad aerosol size distributions, primarily due to deviations from the measured large-droplet tail. A possible explanation for the deviation is the Ostwald ripening effect coupled with deactivation/activation in polluted cloud conditions
+- [Grabowski & Pawlowska 2023](https://doi.org/10.1029/2022GL101917)    
+  "_Adiabatic Evolution of Cloud Droplet Spectral Width: A New Look at an Old Problem_"
+  > Red lines show CCN classes that become activated and subsequently deactivated. 
