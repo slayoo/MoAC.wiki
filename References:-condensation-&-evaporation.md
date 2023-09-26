@@ -28,7 +28,7 @@
   "_Diffusional growth of cloud particles: existence and uniqueness of solutions_"
 - [Richter et al 2021](https://doi.org/10.1007/s10546-020-00595-w)   
   "_A Lagrangian Cloud Model for the Study of Marine Fog_"
-- [Roy et al. 2023 (JAS)](https://doi.org/10.1175/JAS-D-22-0239.1)
+- [Roy et al. 2023 (JAS)](https://doi.org/10.1175/JAS-D-22-0239.1)   
   "_A closer look at the evolution of supercooled cloud droplet temperature and lifetime in different environmental conditions with implications for ice nucleation in the evaporating regions of clouds_"
 
 ### supersaturation fluctuations, stochastic condensation:
