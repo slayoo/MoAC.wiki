@@ -7,6 +7,9 @@
   "_Growth of Cloud Drops by Condensation: Effect of Surface Tension on the Dispersion of Drop Sizes_"
 
 ### drop growth equation, droplet heat budget, droplet temperatures:
+- [Beard & Pruppacher 1971](https://doi.org/10.1175/1520-0469(1971)028%3C1455:AWTIOT%3E2.0.CO;2)   
+  "_A Wind Tunnel Investigation of the Rate of Evaporation of Small Water Drops Falling at Terminal Velocity in Air_"
+  > Appendix B: The drop surface temperature
 - [Young 1974 (J. Atmos. Sci. 31)](http://doi.org/10.1175/1520-0469%281974%29031<1735%3AANSOWO>2.0.CO%3B2)   
   "_A Numerical Simulation of Wintertime, Orographic Precipitation: Part I. Description of Model Microphysics and Numerical Techniques_"
 - [Loyalka & Park 1988 (J. Colloid Int. Surf. 125(2))](https://doi.org/10.1016/0021-9797%2888%2990038-0)   
