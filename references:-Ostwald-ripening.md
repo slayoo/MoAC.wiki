@@ -11,6 +11,10 @@
   "_Dynamics of Ostwald Ripening with Coalescencefor Aerosols with Continuum Diffusive Growth Laws_"
 - [Barrett & Clement 1988](https://doi.org/10.1016/0021-8502(88)90225-X)   
   "_Growth rates for liquid drops_"
+  > We show that radiation can strongly influence droplet growth and, not only in the atmosphere
+as was previously pointed out by Barkstrom, induce changes in size distributions in clouds by
+transferring mass from small to large droplets in radiatively cooling clouds which have no net growth,
+the magnitude of the effect being much greater for larger droplets than the Ostwald ripening process.
 - [Gelbard 1990](https://doi.org/10.1080/02786829008959355)   
   "_Modeling Multicomponent Aerosol Particle GrowthBy Vapor Condensation_"  
 - [Kulmala et al. 1992](https://doi.org/10.1016/0021-8502%2892%2990362-Y)   
