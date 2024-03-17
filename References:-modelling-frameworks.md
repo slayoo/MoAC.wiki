@@ -32,10 +32,16 @@
 
 ### entraining parcel:
 - [Warner 1973](http://doi.org/10.1175/1520-0469%281973%29030<0256%3ATMOCCP>2.0.CO%3B2)
+- [Mason & Jonas 1974 (QJRMS)](https://doi.org/10.1002/qj.49710042304)
 - [Lee & Pruppacher 1977](http://doi.org/10.1007/BF00876119)
+- [Baker et al. 1980 (QJRMS)](https://doi.org/10.1002/qj.49710644914)
+- [Jonas & Mason 1982 (QJRMS)](https://doi.org/10.1002/qj.49710845808)
+- [Roesner, Flossmann & Pruppacher 1990 (QJRMS)](https://doi.org/10.1002/qj.49711649607)
+- [Roelofs 1992 (J. Atmos. Chem.)](https://doi.org/10.1007/BF00115227)
 - [Abade et al. 2018](https://doi.org/10.1175/JAS-D-18-0078.1)
 
 ### 2D kinematic:
+- [Kessler 1969](https://doi.org/10.1007/978-1-935704-36-2_1)
 - [Gedzelman & Arnold 1993 (MWR 121)](https://doi.org/10.1175/1520-0493(1993)121%3C1957:TFOCPA%3E2.0.CO;2)   
   "_The Form of Cyclonic Precipitation and Its Thermal Impact_"
 - [Gedzelman & Arnold 1994 (J. Geophys. Res. 99)](https://doi.org/10.1029%2F93JD03518) [>cited by<](https://scholar.google.com/scholar?cites=12284424134241751815)    
