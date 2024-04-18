@@ -1,6 +1,6 @@
 ### saturation balance equation
 - [Squires 1952a (Austral. J. Sci. Res. 5)](http://doi.org/10.1071/CH9520059)   
-  "_The Growth of Cloud Drops by ConMadensation. I. General Characteristics_"
+  "_The Growth of Cloud Drops by Condensation. I. General Characteristics_"
 - [Srivastava 1989 (J. Atmos. Sci. 46)](http://doi.org/10.1175/1520-0469%281989%29046%3C0869%3AGOCDBC%3E2.0.CO%3B2)   
   "_Growth Of Cloud Drops by Condensation: A Criticism of Currently Accepted Theory and a New Approach_"
 - [Srivastava 1991 (J. Atmos. Sci. 48(13)](http://doi.org/10.1175/1520-0469%281991%29048<1596%3AGOCDBC>2.0.CO%3B2)   
