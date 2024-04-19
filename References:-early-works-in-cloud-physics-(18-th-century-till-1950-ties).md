@@ -19,7 +19,7 @@
 - [Espy 1836 (J. Franklin Inst. 22)](https://doi.org/10.1016/S0016-0032(36)91243-7)
 - [Magnus 1844 (Ann. Phys. Chem. 61)](http://doi.org/10.1002/andp.18441370202) cited by: [Google Scholar](https://scholar.google.com/scholar?cites=2489581165529099865)
 - [Clausius 1850 (Ann. Phys. 155)](https://doi.org/10.1002%2Fandp.18501550403)
-- [Sorby 1959 (Phil. Mag. 4)](https://doi.org/10.1080/14786445908642731)   
+- [Sorby 1859 (Phil. Mag. 4)](https://doi.org/10.1080/14786445908642731)   
   "_On the freezing-point of water in capillary tubes_"
 - [Wüllner (Ann. Phys. 1860, 186 (8))](https://doi.org/10.1002/andp.18601860804)   
   "_Versuche über die Spannkraft des Wasserdampfes aus Lösungen wasserhaltiger Salze_"
