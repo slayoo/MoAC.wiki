@@ -110,6 +110,8 @@
   "_On the Growth of Cloud Particles and the Degree of Supersaturation in Convective Clouds_"
 - [Frank 1950 (Proc. Royal Soc. A)](http://doi.org/10.1098/rspa.1950.0080)   
   "_Radially symmetric phase growth controlled by diffusion_"
+- [Mason 1951 (Proceedings of the Physical Society. Section B)](https://doi.org/10.1088/0370-1301/64/9/307)    
+  "_Spontaneous Condensation of Water Vapour in Expansion Chamber Experiments_"
 - [Anderson & Gustafson 1951](https://apps.dtic.mil/docs/citations/ADA374155)     
   "_Operation Greenhouse: Scientific Director’s Report, Annex 4.1, Cloud Studies_"
 - [Gunn & Hitschfeld 1951 (J. Meteor. 8)](https://doi.org/10.1175/1520-0469(1951)008%3C0007:ALIOTC%3E2.0.CO;2)       
