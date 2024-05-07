@@ -205,3 +205,5 @@
   "_Aerosol invigoration of atmospheric convection through increases in humidity_"
 - [Sullivan & Voigt 2021](https://www.nature.com/articles/s43247-021-00206-7)   
   "_Ice microphysical processes exert a strong control on the simulated radiative energy budget in the tropics_"
+- [Allwayin et al. 2024 (Science 384)](https://doi.org/10.1126/science.adi5550)   
+  "_Locally narrow droplet size distributions are ubiquitous in stratocumulus clouds_"
