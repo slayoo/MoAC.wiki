@@ -23,6 +23,9 @@
 - [Grillo 2003](http://doi.org/10.1016/S0927-7757(03)00331-5)
 
 ### Plankton:
+- [Scheffer et al. 1995](https://doi.org/10.1016/0304-3800(94)00055-M)    
+  "_Super-individuals a simple solution for modelling large populations on an individual basis_"
+  > ... we propose to add an extra variable feature to each model individual, namely the number of real individuals it actually represents. This approach allows zooming from a real individual-by-individual model to a cohort representation or ultimately an all-animals-are-equal view without changing the model formulation ... 
 - [Jokulsdottir & Archer 2016](http://doi.org/10.5194/gmd-9-1455-2016)
 
 ### Measurement instruments:
