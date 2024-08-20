@@ -16,6 +16,8 @@
   "_Wśród fizyków polskich_" (incl. chapters on Smoluchowski and Rudzki)
 
 ### miscellanea:
+- [Conover 1966](https://doi.org/10.1175/1520-0469(1966)023%3C0778:ACL%3E2.0.CO;2)   
+  "_Anomalous Cloud Lines_"
 - [Conover 1969](https://doi.org/10.1175/1520-0469(1969)026%3C1153:NOOACL%3E2.0.CO;2)   
   "_New Observations of Anomalous Cloud Lines_"
 - [Thorpe, Volkert & Ziemiański 2003 (BAMS 84)](https://doi.org/10.1175/BAMS-84-4-471)   
