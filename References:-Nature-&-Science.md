@@ -209,3 +209,5 @@
   "_Aerosol-cloud-climate cooling overestimated by ship-track data_"
 - [Allwayin et al. 2024 (Science 384)](https://doi.org/10.1126/science.adi5550)   
   "_Locally narrow droplet size distributions are ubiquitous in stratocumulus clouds_"
+- [Toll et al. 2024](https://doi.org/10.1126/science.adl0303)   
+  "_Glaciation of liquid clouds, snowfall, and reduced cloud cover at industrial aerosol hot spots_"
