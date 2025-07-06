@@ -143,6 +143,8 @@
   "_Ins and outs of ice nucleation_"
 - [Dusek et al. 2006 (Science 312)](https://doi.org/10.1126/science.1125261)   
   "_Size matters more than chemistry for cloud-nucleating ability of aerosol particles_"
+- [Peter et al. 2006 (Science 314)](https://doi.org/10.1126/science.1135199)    
+  "_When Dry Air Is Too Humid_"
 - [Worden et al. 2007 (Nature 445)](http://doi.org/10.1038/nature05508)   
   "_Importance of rain evaporation and continental convection in the tropical water cycle_"
 - [Rosenfeld et al. 2008 (Science 321)](https://doi.org/10.1126/science.1160606)    
