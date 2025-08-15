@@ -1,6 +1,8 @@
 ### reviews:
 - [Middleton 1966](https://books.google.pl/books/?id=_jNRAAAAMAAJ)   
   "_A History of the theories of rain_"
+- [Mason 1971 (The Bakerian Lecture)](https://doi.org/10.1098/rspa.1972.0056)
+  "_The physics of the thunderstorm_"
 - [Bohm 1985 (Acta Physica Hungarica, 57)](https://link.springer.com/content/pdf/10.1007/BF03158886.pdf)   
   "_The history of crystal growth_"
 - [Hobbs 1989 (BAMS)](http://doi.org/10.1175/1520-0477-70.3.282)   
