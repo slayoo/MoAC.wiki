@@ -215,3 +215,5 @@
   "_Glaciation of liquid clouds, snowfall, and reduced cloud cover at industrial aerosol hot spots_"
 - [Curtius et al. 2024 (Nature 636)](https://doi.org/10.1038/s41586-024-08192-4)   
   "_Isoprene nitrates drive new particle formation in Amazon’s upper troposphere_"
+- [Di Girolamo 2025 (Nature 643)](https://doi.org/10.1038/s41586-025-09242-1)   
+  "_Decadal changes in atmospheric circulation detected in cloud motion vectors_"
