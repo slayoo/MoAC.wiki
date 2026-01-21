@@ -184,3 +184,5 @@
   "_The nuclei of natural cloud formation part II: The supersaturation in natural clouds and the variation of cloud droplet concentration_"
 - [Welander 1959 (Tellus 11)](https://doi.org/10.3402/tellusa.v11i2.9299)   
   "_A theoretical power-law for the size distribution of small particles falling through the atmosphere_" 
+- [Hocking 1959 (QJRMS 85)](https://doi.org/10.1002/qj.49708536305)    
+  "_The collision efficiency of small drops_"
