@@ -29,3 +29,9 @@ https://www.youtube.com/watch?v=dsf-Lqx4gRc
 
 visualizations of flows simulated with MicroHH
 https://vimeo.com/channels/microhh/
+
+Robert Pego on "Dynamics and oscillations in models of coagulation and fragmentation"
+https://youtu.be/3712lImYP84?si=q02-AsKEMip0aKzt
+
+Wojciech Grabowski on "Fizyka chmur" (in Polish)
+https://youtu.be/YMq8Diu5608?si=O932Oe9JKLxEPp-e
